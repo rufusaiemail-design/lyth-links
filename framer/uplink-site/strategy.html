@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free Strategy Session — Uplink Ads</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root { --navy: #01385F; --blue: #1258CA; --blue-hover: #0e4aa8; --white: #FFFFFF; --gray: #6C757D; --light: #F8F9FA; --border: #DEE2E6; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Plus Jakarta Sans', sans-serif; color: var(--navy); background: var(--white); }
+
+  .nav-wrap { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,0.95); backdrop-filter: blur(10px); border-bottom: 1px solid var(--border); }
+  nav { max-width: 1200px; margin: 0 auto; padding: 16px 24px; display: flex; align-items: center; justify-content: space-between; }
+  .logo { font-size: 20px; font-weight: 800; color: var(--navy); text-decoration: none; }
+  .logo span { color: var(--blue); }
+  .nav-cta { background: var(--blue); color: white; padding: 10px 24px; border-radius: 6px; text-decoration: none; font-weight: 700; font-size: 14px; transition: background 0.2s; }
+  .nav-cta:hover { background: var(--blue-hover); }
+
+  .hero { background: var(--navy); padding: 80px 24px; text-align: center; position: relative; overflow: hidden; }
+  .hero::before { content:''; position:absolute; top:0; left:0; right:0; bottom:0; background: radial-gradient(ellipse at 50% 0%, rgba(18,88,202,0.15) 0%, transparent 70%); }
+  .hero-inner { max-width: 680px; margin: 0 auto; position: relative; z-index: 1; }
+  .hero h1 { font-size: clamp(32px, 5vw, 52px); font-weight: 900; color: var(--white); line-height: 1.1; margin-bottom: 20px; }
+  .hero h1 span { color: var(--blue); }
+  .hero p { font-size: 20px; color: rgba(255,255,255,0.7); line-height: 1.6; margin-bottom: 32px; }
+  .hero-features { display: flex; justify-content: center; gap: 32px; flex-wrap: wrap; }
+  .hero-feat { display: flex; align-items: center; gap: 10px; }
+  .hero-feat .check { width: 28px; height: 28px; border-radius: 50%; background: rgba(18,88,202,0.3); color: var(--blue); display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 14px; }
+  .hero-feat span { color: rgba(255,255,255,0.8); font-size: 16px; font-weight: 500; }
+
+  .split { padding: 80px 24px; }
+  .split-inner { max-width: 960px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; }
+  .split h2 { font-size: clamp(28px, 3.5vw, 36px); font-weight: 900; margin-bottom: 16px; line-height: 1.2; }
+  .split p { font-size: 18px; color: var(--gray); line-height: 1.7; margin-bottom: 16px; }
+  .split-list { list-style: none; margin: 24px 0; }
+  .split-list li { display: flex; gap: 12px; padding: 10px 0; font-size: 16px; color: var(--navy); }
+  .split-list li::before { content: '✓'; color: var(--blue); font-weight: 700; flex-shrink: 0; }
+
+  .form-section { padding: 80px 24px; background: var(--light); }
+  .form-inner { max-width: 600px; margin: 0 auto; }
+  .form-inner h2 { font-size: clamp(28px, 4vw, 36px); font-weight: 900; text-align: center; margin-bottom: 8px; }
+  .form-inner .sub { text-align: center; color: var(--gray); font-size: 18px; margin-bottom: 40px; }
+  .form-card { background: var(--white); border: 1px solid var(--border); border-radius: 16px; padding: 40px 32px; box-shadow: 0 4px 24px rgba(0,0,0,0.06); }
+  .form-group { margin-bottom: 16px; }
+  .form-group label { display: block; font-size: 14px; font-weight: 600; margin-bottom: 6px; }
+  .form-group input, .form-group select, .form-group textarea { width: 100%; padding: 12px 14px; border: 1px solid var(--border); border-radius: 8px; font-family: inherit; font-size: 15px; outline: none; }
+  .form-group textarea { height: 80px; resize: vertical; }
+  .form-group input:focus, .form-group select:focus, .form-group textarea:focus { border-color: var(--blue); box-shadow: 0 0 0 3px rgba(18,88,202,0.1); }
+  .btn { width: 100%; padding: 16px; background: var(--blue); color: white; border: none; border-radius: 8px; font-family: inherit; font-size: 18px; font-weight: 700; cursor: pointer; transition: all 0.2s; }
+  .btn:hover { background: var(--blue-hover); transform: translateY(-1px); }
+  .form-note { font-size: 13px; color: var(--gray); text-align: center; margin-top: 16px; }
+
+  .proof { padding: 60px 24px; background: var(--white); }
+  .proof-inner { max-width: 800px; margin: 0 auto; display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; text-align: center; }
+  .proof-item .num { font-size: 42px; font-weight: 900; color: var(--blue); }
+  .proof-item .label { font-size: 15px; color: var(--gray); margin-top: 4px; }
+
+  .testimonials { padding: 80px 24px; background: var(--light); }
+  .test-inner { max-width: 800px; margin: 0 auto; }
+  .test-inner h2 { font-size: clamp(28px, 4vw, 36px); font-weight: 900; text-align: center; margin-bottom: 40px; }
+  .test-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 24px; }
+  .test-card { background: var(--white); border: 1px solid var(--border); border-radius: 12px; padding: 32px; }
+  .test-card .stars { color: #F59E0B; font-size: 18px; margin-bottom: 12px; }
+  .test-card .quote { font-size: 16px; line-height: 1.6; color: var(--navy); margin-bottom: 16px; font-style: italic; }
+  .test-card .author { font-size: 14px; color: var(--gray); font-weight: 600; }
+
+  footer { background: #1a2a3e; padding: 32px 24px; text-align: center; }
+  footer p { color: rgba(255,255,255,0.4); font-size: 14px; }
+
+  @media (max-width: 768px) {
+    .split-inner { grid-template-columns: 1fr; gap: 32px; }
+    .proof-inner { grid-template-columns: 1fr; gap: 24px; }
+    .hero-features { flex-direction: column; align-items: center; gap: 16px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="nav-wrap">
+  <nav>
+    <a href="https://uplinkads.com" class="logo">UPLINK <span>ADS</span></a>
+    <a href="#book" class="nav-cta">Book Free Call</a>
+  </nav>
+</div>
+
+<section class="hero">
+  <div class="hero-inner">
+    <h1>Let's Fix Your <span>Marketing</span></h1>
+    <p>30 minutes. 3 specific fixes. Free. No pitch, no obligation — just a strategist looking at your numbers and telling you what to change.</p>
+    <div class="hero-features">
+      <div class="hero-feat"><div class="check">✓</div><span>30-minute call</span></div>
+      <div class="hero-feat"><div class="check">✓</div><span>Personalized review</span></div>
+      <div class="hero-feat"><div class="check">✓</div><span>3 action items</span></div>
+      <div class="hero-feat"><div class="check">✓</div><span>Zero obligation</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="split">
+  <div class="split-inner">
+    <div>
+      <h2>What Happens on the Call</h2>
+      <p>This isn't a sales pitch disguised as a consultation. It's a real working session where we look at your marketing and find what's broken.</p>
+      <ul class="split-list">
+        <li>We review your current ads, website, and funnel</li>
+        <li>We identify the 2-3 biggest leaks in your pipeline</li>
+        <li>We give you specific, actionable fixes you can implement this week</li>
+        <li>We benchmark your performance against industry averages</li>
+        <li>You walk away with a clear next-step plan — no strings attached</li>
+      </ul>
+    </div>
+    <div>
+      <h2>Who This Is For</h2>
+      <p>Houston business owners who are:</p>
+      <ul class="split-list">
+        <li>Spending on ads but unsure if they're working</li>
+        <li>Getting leads that don't convert to customers</li>
+        <li>Watching competitors grow while they plateau</li>
+        <li>Ready to invest in marketing but want a plan first</li>
+        <li>Doing $500K+ in annual revenue</li>
+      </ul>
+      <p style="font-size:15px;"><strong>Industries we specialize in:</strong> Med spas, restaurants, nightlife, home services, healthcare, luxury brands.</p>
+    </div>
+  </div>
+</section>
+
+<section class="proof">
+  <div class="proof-inner">
+    <div class="proof-item"><div class="num">50+</div><div class="label">Strategy sessions completed</div></div>
+    <div class="proof-item"><div class="num">$2.4M</div><div class="label">Revenue generated for clients</div></div>
+    <div class="proof-item"><div class="num">5.2x</div><div class="label">Average client ROAS</div></div>
+  </div>
+</section>
+
+<section class="testimonials">
+  <div class="test-inner">
+    <h2>What Clients Say</h2>
+    <div class="test-grid">
+      <div class="test-card">
+        <div class="stars">★★★★★</div>
+        <div class="quote">"The strategy session alone was worth more than what we paid our last agency in 3 months. They found $2,400/month in wasted ad spend in the first 10 minutes."</div>
+        <div class="author">— Med Spa Owner, Galleria Area</div>
+      </div>
+      <div class="test-card">
+        <div class="stars">★★★★★</div>
+        <div class="quote">"No pressure, no upsell — just honest advice. We implemented 2 of the 3 recommendations and saw a 40% increase in reservations within 3 weeks."</div>
+        <div class="author">— Restaurant Owner, Heights</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="form-section" id="book">
+  <div class="form-inner">
+    <h2>Book Your Free Strategy Session</h2>
+    <p class="sub">Pick a time that works. We'll review your marketing before the call so we can hit the ground running.</p>
+    <div class="form-card">
+      <form id="strategyForm">
+        <div class="form-group"><label>Your Name</label><input type="text" name="name" placeholder="First and last name" required></div>
+        <div class="form-group"><label>Email</label><input type="email" name="email" placeholder="you@business.com" required></div>
+        <div class="form-group"><label>Phone</label><input type="tel" name="phone" placeholder="(713) 555-0123" required></div>
+        <div class="form-group"><label>Business Website</label><input type="text" name="website" placeholder="https://yourbusiness.com"></div>
+        <div class="form-group"><label>Industry</label>
+          <select name="industry" required>
+            <option value="">Select your industry</option>
+            <option>Med Spa / Aesthetics</option>
+            <option>Restaurant / Food & Beverage</option>
+            <option>Nightlife / Bar / Lounge</option>
+            <option>Healthcare / Urgent Care</option>
+            <option>Home Services</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="form-group"><label>What's your biggest marketing challenge?</label><textarea name="challenge" placeholder="Tell us what's not working — we'll come prepared with solutions."></textarea></div>
+        <button type="submit" class="btn">Book My Free Session →</button>
+        <p class="form-note">Limited spots available each week. We review every application to ensure we can actually help.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer><p>&copy; 2026 Uplink Ads, LLC &middot; <a href="https://uplinkads.com" style="color:rgba(255,255,255,0.6);text-decoration:none;">uplinkads.com</a> &middot; Houston, TX</p></footer>
+
+<script>
+document.getElementById('strategyForm').addEventListener('submit', function(e) {
+  e.preventDefault();
+  var form = e.target;
+  var formData = new FormData(form);
+  var data = {source: 'Strategy Session'};
+  formData.forEach(function(v, k) { data[k] = v; });
+  data.details = 'Website: ' + (data.website || '') + ', Challenge: ' + (data.challenge || '');
+  var GAS_URL = 'https://script.google.com/macros/s/AKfycbz5AH1M4rqhpSpJye27mxA8y-B1LRw1tlGrso5QZyVNP2MpiLGxBg9_U7Gxf7EiyUga/exec';
+  fetch('/lead-webhook.php', {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify(data)}).catch(function(){});
+  fetch(GAS_URL, {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify(data)}).catch(function(){});
+  document.querySelector('.form-card').innerHTML = '<div style="text-align:center;padding:32px 0;"><h3 style="margin-bottom:12px;">You\'re Booked!</h3><p style="color:#6C757D;font-size:16px;margin-bottom:8px;">Check your inbox — we\'ll send you a calendar invite and a short questionnaire.</p><p style="color:#6C757D;font-size:14px;">We\'ll review your website and marketing before the call so we can dive straight into strategy.</p></div>';
+});
+</script>
+</body>
+<script>'undefined'=== typeof _trfq || (window._trfq = []);'undefined'=== typeof _trfd && (window._trfd=[]),_trfd.push({'tccl.baseHost':'secureserver.net'},{'ap':'cpsh-oh'},{'server':'p3plzcpnl508695'},{'dcenter':'p3'},{'cp_id':'10182158'},{'cp_cl':'8'}) // Monitoring performance to make your website faster. If you want to opt-out, please contact web hosting support.</script><script src='https://img1.wsimg.com/traffic-assets/js/tccl.min.js'></script></html>

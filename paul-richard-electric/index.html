@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Paul Richard Electric | Houston's Premier Electrician Since 2014</title>
+<meta name="description" content="Licensed, certified Houston electricians serving residential and commercial clients since 2014. Emergency services available. Call (832) 206-7990.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --bg:#ffffff;--bg-warm:#f8f7f4;--bg-cream:#f3f1ec;
+  --surface:#ffffff;--surface-border:#e8e5df;
+  --text:#1a1a1a;--text-sec:#5a5a5a;--text-tert:#8a8a8a;
+  --accent:#d97706;--accent-dark:#b45309;--accent-light:#f59e0b;--accent-glow:rgba(217,119,6,0.08);
+  --blue:#1e40af;--blue-light:#3b82f6;
+  --green:#059669;--green-soft:#ecfdf5;
+  --shadow-sm:0 1px 3px rgba(0,0,0,0.06);
+  --shadow:0 4px 20px rgba(0,0,0,0.08);
+  --shadow-lg:0 12px 40px rgba(0,0,0,0.1);
+  --radius:12px;--radius-lg:20px;
+}
+html{scroll-behavior:smooth;font-size:16px}
+body{font-family:'Inter',-apple-system,sans-serif;background:var(--bg);color:var(--text);line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3,h4{font-family:'Plus Jakarta Sans',sans-serif;line-height:1.2;color:var(--text)}
+a{text-decoration:none;color:inherit}
+img{max-width:100%;display:block}
+.container{max-width:1200px;margin:0 auto;padding:0 24px}
+
+/* NAV */
+nav{position:fixed;top:0;width:100%;z-index:100;background:rgba(255,255,255,0.95);backdrop-filter:blur(20px);border-bottom:1px solid var(--surface-border);transition:box-shadow .3s}
+nav.scrolled{box-shadow:var(--shadow-sm)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+.nav-brand{display:flex;align-items:center;gap:10px}
+.nav-logo{width:38px;height:38px;background:linear-gradient(135deg,var(--accent),var(--accent-dark));border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:20px}
+.nav-name{font-family:'Plus Jakarta Sans',sans-serif;font-size:1.05rem;font-weight:700}
+.nav-name span{color:var(--accent)}
+.nav-links{display:flex;align-items:center;gap:28px}
+.nav-links a{font-size:.875rem;font-weight:500;color:var(--text-sec);transition:color .2s}
+.nav-links a:hover{color:var(--accent)}
+.nav-cta{background:linear-gradient(135deg,var(--accent),var(--accent-dark));color:#fff;padding:10px 22px;border-radius:100px;font-weight:700;font-size:.875rem;transition:all .2s;box-shadow:0 2px 8px rgba(217,119,6,0.25)}
+.nav-cta:hover{transform:translateY(-1px);box-shadow:0 4px 16px rgba(217,119,6,0.3)}
+
+/* HERO */
+.hero{padding:130px 0 80px;background:linear-gradient(180deg,var(--bg-warm) 0%,var(--bg) 100%)}
+.hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;background:var(--green-soft);border:1px solid rgba(5,150,105,0.2);padding:6px 16px;border-radius:100px;font-size:.78rem;font-weight:600;color:var(--green);margin-bottom:20px}
+.hero-badge .dot{width:6px;height:6px;background:var(--green);border-radius:50%;animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.4}}
+.hero h1{font-size:3rem;font-weight:800;letter-spacing:-1px;margin-bottom:16px;color:var(--text)}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p{font-size:1.1rem;color:var(--text-sec);margin-bottom:28px;max-width:480px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:32px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 28px;border-radius:100px;font-size:.95rem;font-weight:700;cursor:pointer;border:none;font-family:inherit;transition:all .25s}
+.btn-primary{background:linear-gradient(135deg,var(--accent),var(--accent-dark));color:#fff;box-shadow:0 4px 16px rgba(217,119,6,0.2)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 6px 24px rgba(217,119,6,0.3)}
+.btn-outline{background:var(--bg);color:var(--text);border:1.5px solid var(--surface-border)}
+.btn-outline:hover{border-color:var(--accent);color:var(--accent)}
+.hero-trust{display:flex;gap:24px;flex-wrap:wrap}
+.hero-trust-item{display:flex;align-items:center;gap:6px;font-size:.82rem;color:var(--text-sec);font-weight:500}
+.hero-trust-item svg{width:16px;height:16px;color:var(--green)}
+.hero-images{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.hero-img{border-radius:var(--radius-lg);overflow:hidden;box-shadow:var(--shadow);aspect-ratio:4/3;background:#eee}
+.hero-img img{width:100%;height:100%;object-fit:cover}
+.hero-img:first-child{grid-row:span 2;aspect-ratio:auto}
+
+/* STATS BAR */
+.stats-bar{padding:48px 0;background:var(--bg-warm);border-top:1px solid var(--surface-border);border-bottom:1px solid var(--surface-border)}
+.stats-inner{display:grid;grid-template-columns:repeat(4,1fr);gap:32px;text-align:center}
+.stat-num{font-family:'Plus Jakarta Sans',sans-serif;font-size:2.2rem;font-weight:800;color:var(--accent);display:block}
+.stat-label{font-size:.82rem;color:var(--text-tert);font-weight:500;margin-top:4px}
+
+/* SERVICES */
+.services{padding:100px 0}
+.section-label{font-size:.78rem;font-weight:700;text-transform:uppercase;letter-spacing:.15em;color:var(--accent);margin-bottom:10px}
+.section-title{font-size:2.2rem;font-weight:800;letter-spacing:-.5px;margin-bottom:14px}
+.section-desc{font-size:1.02rem;color:var(--text-sec);max-width:540px;margin-bottom:48px}
+.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.service-card{background:var(--bg-warm);border:1px solid var(--surface-border);border-radius:var(--radius-lg);padding:32px 24px;transition:all .3s}
+.service-card:hover{box-shadow:var(--shadow);transform:translateY(-3px);border-color:rgba(217,119,6,0.2)}
+.service-icon{width:48px;height:48px;background:var(--accent-glow);border-radius:12px;display:flex;align-items:center;justify-content:center;margin-bottom:18px;font-size:24px}
+.service-card h3{font-size:1.1rem;font-weight:700;margin-bottom:8px}
+.service-card p{font-size:.88rem;color:var(--text-sec);line-height:1.6}
+
+/* GALLERY */
+.gallery{padding:100px 0;background:var(--bg-warm)}
+.gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.gallery-item{border-radius:var(--radius);overflow:hidden;aspect-ratio:1;background:#e0e0e0;transition:transform .3s}
+.gallery-item:hover{transform:scale(1.03)}
+.gallery-item img{width:100%;height:100%;object-fit:cover}
+.gallery-item:nth-child(1){grid-column:span 2;grid-row:span 2;aspect-ratio:1}
+
+/* CLIENTS */
+.clients{padding:60px 0;border-top:1px solid var(--surface-border)}
+.clients-label{text-align:center;font-size:.78rem;font-weight:700;text-transform:uppercase;letter-spacing:.15em;color:var(--text-tert);margin-bottom:28px}
+.clients-grid{display:flex;justify-content:center;align-items:center;gap:40px;flex-wrap:wrap;opacity:.6}
+.clients-grid img{height:40px;width:auto;object-fit:contain;filter:grayscale(100%);transition:filter .3s}
+.clients-grid img:hover{filter:grayscale(0%)}
+
+/* WHY US */
+.why{padding:100px 0}
+.why-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.why-img{border-radius:var(--radius-lg);overflow:hidden;box-shadow:var(--shadow-lg);aspect-ratio:4/3;background:#e0e0e0}
+.why-img img{width:100%;height:100%;object-fit:cover}
+.why-list{display:flex;flex-direction:column;gap:20px}
+.why-item{display:flex;gap:14px;align-items:flex-start}
+.why-check{width:28px;height:28px;background:var(--green-soft);border-radius:8px;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:2px}
+.why-check svg{width:16px;height:16px;color:var(--green)}
+.why-item h4{font-size:.95rem;font-weight:700;margin-bottom:4px}
+.why-item p{font-size:.85rem;color:var(--text-sec)}
+
+/* REVIEWS */
+.reviews{padding:100px 0;background:var(--bg-warm)}
+.reviews-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.review-card{background:var(--bg);border:1px solid var(--surface-border);border-radius:var(--radius-lg);padding:32px;box-shadow:var(--shadow-sm)}
+.review-stars{color:var(--accent);font-size:1.1rem;margin-bottom:14px;letter-spacing:2px}
+.review-text{font-size:.92rem;color:var(--text-sec);line-height:1.7;margin-bottom:16px;font-style:italic}
+.review-author{font-size:.85rem;font-weight:700;color:var(--text)}
+
+/* CTA */
+.cta-section{padding:100px 0}
+.cta-box{background:linear-gradient(135deg,var(--accent-glow),rgba(217,119,6,0.04));border:1px solid rgba(217,119,6,0.15);border-radius:var(--radius-lg);padding:64px;text-align:center}
+.cta-box h2{font-size:2.2rem;font-weight:800;margin-bottom:12px}
+.cta-box p{font-size:1.02rem;color:var(--text-sec);margin-bottom:28px;max-width:480px;margin-left:auto;margin-right:auto}
+.cta-phone{font-family:'Plus Jakarta Sans',sans-serif;font-size:2rem;font-weight:800;color:var(--accent);margin-bottom:24px;display:block}
+
+/* FOOTER */
+footer{padding:48px 0;border-top:1px solid var(--surface-border);background:var(--bg-warm)}
+.footer-inner{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px}
+.footer-left{font-size:.82rem;color:var(--text-tert)}
+.footer-right{font-size:.82rem;color:var(--text-tert)}
+.footer-right a{color:var(--accent);font-weight:600}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+  .hero-grid,.why-grid{grid-template-columns:1fr;gap:32px}
+  .services-grid,.reviews-grid{grid-template-columns:1fr}
+  .stats-inner{grid-template-columns:1fr 1fr;gap:20px}
+  .gallery-grid{grid-template-columns:1fr 1fr;gap:8px}
+  .hero h1{font-size:2.1rem}
+  .nav-links{display:none}
+  .cta-box{padding:40px 20px}
+  .hero-images{grid-template-columns:1fr 1fr}
+  .hero-img:first-child{grid-row:auto}
+  .clients-grid{gap:24px}
+  .clients-grid img{height:30px}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+<div class="container nav-inner">
+  <div class="nav-brand">
+    <div class="nav-logo">⚡</div>
+    <div class="nav-name">Paul Richard <span>Electric</span></div>
+  </div>
+  <div class="nav-links">
+    <a href="#services">Services</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#why">Why Us</a>
+    <a href="#reviews">Reviews</a>
+    <a href="tel:+18322067990" class="nav-cta">📞 (832) 206-7990</a>
+  </div>
+</div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+<div class="container hero-grid">
+  <div>
+    <div class="hero-badge"><span class="dot"></span> Emergency Services Available 24/7</div>
+    <h1>Houston's Most <em>Trusted Electricians</em> Since 2014</h1>
+    <p>Licensed, certified, and insured. Residential and commercial electrical services with 100% satisfaction guaranteed. Done right the first time.</p>
+    <div class="hero-actions">
+      <a href="tel:+18322067990" class="btn btn-primary">📞 Call Now — Free Estimate</a>
+      <a href="#services" class="btn btn-outline">View Services →</a>
+    </div>
+    <div class="hero-trust">
+      <div class="hero-trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>Licensed & Insured</div>
+      <div class="hero-trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Certified Electricians</div>
+      <div class="hero-trust-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>Same-Day Service</div>
+    </div>
+  </div>
+  <div class="hero-images">
+    <div class="hero-img"><img src="https://paulrichardelectric.com/wp-content/uploads/2024/08/New-Project-8.jpg" alt="Paul Richard Electric project" loading="eager"></div>
+    <div class="hero-img"><img src="https://paulrichardelectric.com/wp-content/uploads/2024/08/New-Project-5.jpg" alt="Electrical installation" loading="eager"></div>
+    <div class="hero-img"><img src="https://paulrichardelectric.com/wp-content/uploads/2024/08/New-Project-7.jpg" alt="Commercial electrical work" loading="eager"></div>
+  </div>
+</div>
+</section>
+
+<!-- STATS -->
+<section class="stats-bar">
+<div class="container stats-inner">
+  <div><span class="stat-num">10+</span><span class="stat-label">Years in Business</span></div>
+  <div><span class="stat-num">100%</span><span class="stat-label">Satisfaction Guaranteed</span></div>
+  <div><span class="stat-num">24/7</span><span class="stat-label">Emergency Service</span></div>
+  <div><span class="stat-num">5★</span><span class="stat-label">Google Reviews</span></div>
+</div>
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+<div class="container">
+  <div class="section-label">What We Do</div>
+  <div class="section-title">Expert Electrical Services</div>
+  <div class="section-desc">From simple repairs to full commercial installations, our certified team handles it all with precision and care.</div>
+  <div class="services-grid">
+    <div class="service-card">
+      <div class="service-icon">💡</div>
+      <h3>Lighting Installation & Repair</h3>
+      <p>Custom lighting design, LED upgrades, recessed lighting, and fixture installations for homes and businesses.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">⚡</div>
+      <h3>Electrical Panels</h3>
+      <p>Panel upgrades, replacements, and new installations. Keep your home safe with modern electrical infrastructure.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🔌</div>
+      <h3>Outlets & Switches</h3>
+      <p>GFCI installations, USB outlets, smart switches, and complete rewiring for older homes.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🏗️</div>
+      <h3>Commercial Electrical</h3>
+      <p>Tenant remodels, facility expansions, network cabling, signage maintenance, and design-build services.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🔋</div>
+      <h3>Generator Installation</h3>
+      <p>Whole-home and commercial generators. Never lose power during Houston storms again.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🌙</div>
+      <h3>Outdoor Lighting</h3>
+      <p>Landscape lighting, security lighting, and architectural accent lighting to transform your property.</p>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery" id="gallery">
+<div class="container">
+  <div class="section-label">Our Work</div>
+  <div class="section-title">Project Gallery</div>
+  <div class="section-desc">Real projects. Real results. See the quality of our craftsmanship across Houston homes and businesses.</div>
+  <div class="gallery-grid">
+    <div class="gallery-item"><img src="https://paulrichardelectric.com/wp-content/uploads/2024/08/New-Project-1.jpg" alt="Residential electrical project" loading="lazy"></div>
+    <div class="gallery-item"><img src="https://paulrichardelectric.com/wp-content/uploads/2024/08/New-Project-11.jpg" alt="Electrical panel installation" loading="lazy"></div>
+    <div class="gallery-item"><img src="https://paulrichardelectric.com/wp-content/uploads/2024/08/New-Project-10.jpg" alt="Commercial lighting project" loading="lazy"></div>
+    <div class="gallery-item"><img src="https://paulrichardelectric.com/wp-content/uploads/2024/08/New-Project-3.jpg" alt="Elevator disconnect switches" loading="lazy"></div>
+    <div class="gallery-item"><img src="https://paulrichardelectric.com/wp-content/uploads/2024/08/New-Project-9.jpg" alt="Outdoor lighting installation" loading="lazy"></div>
+    <div class="gallery-item"><img src="https://paulrichardelectric.com/wp-content/uploads/2024/08/New-Project-13.jpg" alt="Generator installation" loading="lazy"></div>
+    <div class="gallery-item"><img src="https://paulrichardelectric.com/wp-content/uploads/2024/08/New-Project-6.jpg" alt="Commercial ceiling lighting" loading="lazy"></div>
+    <div class="gallery-item"><img src="https://paulrichardelectric.com/wp-content/uploads/2024/08/New-Project-4.jpg" alt="Panel upgrade project" loading="lazy"></div>
+    <div class="gallery-item"><img src="https://paulrichardelectric.com/wp-content/uploads/2024/08/service-electrical-repair.2111300749471-2.jpg" alt="Industrial control panel wiring" loading="lazy"></div>
+    <div class="gallery-item"><img src="https://paulrichardelectric.com/wp-content/uploads/2024/08/New-Project-12.jpg" alt="Wiring installation" loading="lazy"></div>
+    <div class="gallery-item"><img src="https://paulrichardelectric.com/wp-content/uploads/2024/08/service-electrical-repair.2111300749471-1.jpg" alt="Decorative pendant lighting" loading="lazy"></div>
+    <div class="gallery-item"><img src="https://paulrichardelectric.com/wp-content/uploads/2024/08/New-Project-2.jpg" alt="Residential service call" loading="lazy"></div>
+    <div class="gallery-item"><img src="https://paulrichardelectric.com/wp-content/uploads/2024/08/New-Project-14.jpg" alt="Electrical repair" loading="lazy"></div>
+    <div class="gallery-item"><img src="https://paulrichardelectric.com/wp-content/uploads/2024/08/service-electrical-repair.2111300749471-3.jpg" alt="Commercial exterior lighting" loading="lazy"></div>
+    <div class="gallery-item"><img src="https://paulrichardelectric.com/wp-content/uploads/2024/08/Untitled-design-10.jpg" alt="Fire alarm system installation" loading="lazy"></div>
+    <div class="gallery-item"><img src="https://paulrichardelectric.com/wp-content/uploads/2024/08/Capture29.jpg" alt="Paul Richard Electric service van" loading="lazy"></div>
+  </div>
+</div>
+</section>
+
+<!-- CLIENTS -->
+<section class="clients">
+<div class="container">
+  <div class="clients-label">Trusted By Houston Businesses</div>
+  <div class="clients-grid">
+    <img src="https://paulrichardelectric.com/wp-content/uploads/2024/08/23.jpg" alt="Gulf" loading="lazy">
+    <img src="https://paulrichardelectric.com/wp-content/uploads/2024/08/11.jpg" alt="Moody Rambin" loading="lazy">
+    <img src="https://paulrichardelectric.com/wp-content/uploads/2024/08/26.jpg" alt="Pearland Town Center" loading="lazy">
+    <img src="https://paulrichardelectric.com/wp-content/uploads/2024/08/17.jpg" alt="Champion Forest Baptist Church" loading="lazy">
+    <img src="https://paulrichardelectric.com/wp-content/uploads/2024/08/20.jpg" alt="Cedar Ridge Property Management" loading="lazy">
+    <img src="https://paulrichardelectric.com/wp-content/uploads/2024/08/14.jpg" alt="OMICRON" loading="lazy">
+  </div>
+</div>
+</section>
+
+<!-- WHY US -->
+<section class="why" id="why">
+<div class="container why-grid">
+  <div class="why-img"><img src="https://paulrichardelectric.com/wp-content/uploads/2022/06/1.webp" alt="Paul Richard Electric team" loading="lazy"></div>
+  <div>
+    <div class="section-label">Why Choose Us</div>
+    <div class="section-title">Not Just Any Electrician</div>
+    <div class="section-desc" style="margin-bottom:28px">We've been Houston's trusted electrical partner for over a decade.</div>
+    <div class="why-list">
+      <div class="why-item">
+        <div class="why-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 13l4 4L19 7"/></svg></div>
+        <div><h4>Done Right the First Time</h4><p>Certified electricians with years of experience. No callbacks, no shortcuts.</p></div>
+      </div>
+      <div class="why-item">
+        <div class="why-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 13l4 4L19 7"/></svg></div>
+        <div><h4>Daily Safety Meetings</h4><p>Every job starts with a safety briefing. Your family's safety comes first.</p></div>
+      </div>
+      <div class="why-item">
+        <div class="why-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 13l4 4L19 7"/></svg></div>
+        <div><h4>100% Satisfaction Guaranteed</h4><p>We treat every customer like family. Not happy? We make it right.</p></div>
+      </div>
+      <div class="why-item">
+        <div class="why-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 13l4 4L19 7"/></svg></div>
+        <div><h4>Emergency Services 24/7</h4><p>Electrical problems don't wait for business hours. Neither do we.</p></div>
+      </div>
+      <div class="why-item">
+        <div class="why-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 13l4 4L19 7"/></svg></div>
+        <div><h4>Financing Available</h4><p>Third-party financing options to fit your budget on bigger projects.</p></div>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- REVIEWS -->
+<section class="reviews" id="reviews">
+<div class="container">
+  <div class="section-label">Client Reviews</div>
+  <div class="section-title">What Houston Says About Us</div>
+  <div class="section-desc">Don't take our word for it — hear from the families and businesses we've served.</div>
+  <div class="reviews-grid">
+    <div class="review-card">
+      <div class="review-stars">★★★★★</div>
+      <div class="review-text">"I called on Paul Richard Electric during each phase of restoring my home. Professional, reliable, and always on time. They made a stressful renovation so much easier."</div>
+      <div class="review-author">— Patricia L.</div>
+    </div>
+    <div class="review-card">
+      <div class="review-stars">★★★★★</div>
+      <div class="review-text">"Paul & Juan were very kind and courteous. Thank you gentlemen for your commitment to excellent service! Will definitely call again for our next project."</div>
+      <div class="review-author">— Kim W.</div>
+    </div>
+    <div class="review-card">
+      <div class="review-stars">★★★★★</div>
+      <div class="review-text">"It's absolutely wonderful to see such an incredible family-owned company do so well. Quality work, fair prices, and genuine people. Highly recommend."</div>
+      <div class="review-author">— Curtis L.</div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+<div class="container">
+  <div class="cta-box">
+    <div class="section-label">Get Started</div>
+    <h2>Ready For a Free Estimate?</h2>
+    <p>Whether it's a quick repair or a full commercial build-out, we're here to help. Call now for a free, no-obligation estimate.</p>
+    <a href="tel:+18322067990" class="cta-phone">(832) 206-7990</a>
+    <a href="tel:+18322067990" class="btn btn-primary">📞 Call Now</a>
+  </div>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+<div class="container footer-inner">
+  <div class="footer-left">© 2026 Paul Richard Electric · 7536 Harms Rd, Houston, TX 77041</div>
+  <div class="footer-right">Website by <a href="https://uplinkads.com">Uplink Ads</a></div>
+</div>
+</footer>
+
+<script>
+window.addEventListener('scroll',()=>{document.querySelector('nav').classList.toggle('scrolled',window.scrollY>20)});
+</script>
+
+</body></html>
