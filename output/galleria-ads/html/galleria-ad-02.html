@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1080">
+<title>Galleria Aesthetics - AD 02</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600;700&display=swap');
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  width: 1080px;
+  height: 1350px;
+  overflow: hidden;
+  font-family: 'Inter', sans-serif;
+  background: #fafaf8;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+/* Subtle texture lines */
+.texture-bg {
+  position: absolute;
+  inset: 0;
+  background-image: repeating-linear-gradient(
+    0deg,
+    transparent,
+    transparent 48px,
+    rgba(200,185,175,0.07) 48px,
+    rgba(200,185,175,0.07) 49px
+  );
+  pointer-events: none;
+}
+
+/* Top navy accent bar */
+.top-bar {
+  width: 100%;
+  height: 8px;
+  background: linear-gradient(90deg, #1e2a3a, #2e3f56, #1e2a3a);
+  flex-shrink: 0;
+}
+
+/* Main content area */
+.main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 70px 80px 60px;
+  position: relative;
+  z-index: 10;
+}
+
+/* Syringe graphic (CSS-drawn) */
+.syringe-wrap {
+  position: absolute;
+  right: 70px;
+  top: 50%;
+  transform: translateY(-50%) rotate(-30deg);
+  opacity: 0.08;
+}
+
+.syringe {
+  position: relative;
+  width: 40px;
+  height: 240px;
+}
+
+.syringe-body {
+  position: absolute;
+  top: 40px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 36px;
+  height: 160px;
+  border: 3px solid #1e2a3a;
+  border-radius: 4px;
+  background: transparent;
+}
+
+.syringe-plunger {
+  position: absolute;
+  top: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 42px;
+  height: 12px;
+  background: #1e2a3a;
+  border-radius: 2px;
+}
+
+.syringe-plunger-rod {
+  position: absolute;
+  top: 42px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 6px;
+  height: 100px;
+  background: #1e2a3a;
+}
+
+.syringe-needle-hub {
+  position: absolute;
+  bottom: 40px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 20px;
+  height: 16px;
+  background: #1e2a3a;
+  border-radius: 2px;
+}
+
+.syringe-needle {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 3px;
+  height: 40px;
+  background: #1e2a3a;
+}
+
+.syringe-fill {
+  position: absolute;
+  bottom: 4px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 26px;
+  height: 80px;
+  background: rgba(30,42,58,0.15);
+  border-radius: 2px;
+}
+
+/* Eyebrow */
+.eyebrow {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+  color: #c9a28a;
+  margin-bottom: 48px;
+}
+
+/* Hook line */
+.hook {
+  font-family: 'Playfair Display', serif;
+  font-size: 82px;
+  font-weight: 700;
+  line-height: 1.05;
+  color: #1a1a1a;
+  margin-bottom: 16px;
+  letter-spacing: -1.5px;
+  max-width: 820px;
+}
+
+.hook .not {
+  font-style: italic;
+  color: #1e2a3a;
+  font-weight: 600;
+}
+
+.hook .like-botox {
+  position: relative;
+  display: inline-block;
+}
+
+.hook .like-botox::after {
+  content: '';
+  position: absolute;
+  bottom: 4px;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: #c9a28a;
+  opacity: 0.7;
+}
+
+/* Subtext */
+.subtext {
+  font-size: 22px;
+  font-weight: 300;
+  color: #555;
+  line-height: 1.65;
+  max-width: 680px;
+  margin-bottom: 56px;
+  margin-top: 20px;
+}
+
+/* CTA box */
+.cta-box {
+  display: inline-flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.free-consult {
+  display: inline-block;
+  background: #1e2a3a;
+  color: #fff;
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  padding: 18px 44px;
+  border-radius: 2px;
+}
+
+.consult-note {
+  font-size: 13px;
+  color: #999;
+  letter-spacing: 1px;
+  text-align: center;
+}
+
+/* Bottom bar */
+.bottom-bar {
+  border-top: 1px solid #e8e0d8;
+  padding: 28px 80px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #fff;
+  position: relative;
+  z-index: 10;
+}
+
+.bottom-logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 22px;
+  font-weight: 600;
+  color: #1a1a1a;
+  letter-spacing: 1px;
+}
+
+.bottom-contact {
+  text-align: right;
+}
+
+.phone {
+  font-size: 20px;
+  font-weight: 600;
+  color: #1e2a3a;
+  display: block;
+  letter-spacing: 1px;
+}
+
+.url {
+  font-size: 14px;
+  color: #999;
+  letter-spacing: 0.5px;
+}
+
+/* Needle emoji accent */
+.needle-accent {
+  position: absolute;
+  right: 200px;
+  top: 160px;
+  font-size: 80px;
+  opacity: 0.06;
+  transform: rotate(-45deg);
+  pointer-events: none;
+  z-index: 1;
+}
+</style>
+</head>
+<body>
+  <div class="texture-bg"></div>
+  <div class="top-bar"></div>
+
+  <!-- CSS Syringe graphic -->
+  <div class="syringe-wrap">
+    <div class="syringe">
+      <div class="syringe-plunger"></div>
+      <div class="syringe-plunger-rod"></div>
+      <div class="syringe-body">
+        <div class="syringe-fill"></div>
+      </div>
+      <div class="syringe-needle-hub"></div>
+      <div class="syringe-needle"></div>
+    </div>
+  </div>
+
+  <!-- Large needle hint in background -->
+  <div class="needle-accent">💉</div>
+
+  <div class="main">
+    <div class="eyebrow">Botox · Natural Results · Houston TX</div>
+
+    <h1 class="hook">
+      Botox that<br>
+      doesn't look<br>
+      <span class="not">like Botox.</span>
+    </h1>
+
+    <p class="subtext">
+      Our injectors are certified experts who specialize<br>
+      in natural, refreshed results — never frozen.
+    </p>
+
+    <div class="cta-box">
+      <div class="free-consult">Free Consultation</div>
+      <div class="consult-note">No commitment required</div>
+    </div>
+  </div>
+
+  <div class="bottom-bar">
+    <div class="bottom-logo">Galleria Aesthetics</div>
+    <div class="bottom-contact">
+      <span class="phone">713-552-1112</span>
+      <span class="url">galleriaesthetics.com</span>
+    </div>
+  </div>
+</body>
+</html>

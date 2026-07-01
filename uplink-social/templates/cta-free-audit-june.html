@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  @import url('https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap');
+  html, body { width: 1080px; height: 1130px; background: #070b14; font-family: 'Inter', sans-serif; color: #f8fafc; overflow: hidden; position: relative; }
+  .bg-glow { position: absolute; width: 500px; height: 500px; border-radius: 50%; filter: blur(130px); opacity: 0.12; }
+  .bg-glow-1 { top: -150px; right: -100px; background: #8b5cf6; }
+  .bg-glow-2 { bottom: -150px; left: -100px; background: #6366f1; }
+  .magnify { position: absolute; top: 60px; right: 72px; width: 120px; height: 120px; border: 3px solid rgba(232,198,86,0.3); border-radius: 50%; }
+  .magnify::after { content: ''; position: absolute; bottom: -40px; right: -10px; width: 3px; height: 45px; background: rgba(232,198,86,0.3); transform: rotate(45deg); }
+  .gold-underline { height: 3px; background: linear-gradient(90deg, #e8c656, transparent); width: 200px; margin-bottom: 32px; }
+  .container { position: relative; z-index: 1; padding: 72px; height: 100%; display: flex; flex-direction: column; justify-content: space-between; }
+  .eyebrow { font-size: 14px; font-weight: 600; letter-spacing: 0.15em; text-transform: uppercase; color: #e8c656; margin-bottom: 16px; }
+  .headline { font-family: 'Sora', sans-serif; font-size: 52px; font-weight: 800; line-height: 1.12; color: #ffffff; margin-bottom: 16px; }
+  .subtext { font-size: 22px; color: rgba(255,255,255,0.55); margin-bottom: 32px; font-weight: 500; }
+  .bullets { display: flex; flex-direction: column; gap: 18px; }
+  .bullet { font-size: 20px; color: rgba(255,255,255,0.8); display: flex; align-items: center; gap: 14px; font-weight: 500; }
+  .bullet-dot { color: #e8c656; font-weight: 700; font-size: 22px; }
+  .cta-box { margin-top: 40px; border: 1px solid rgba(232,198,86,0.4); border-radius: 8px; padding: 28px 32px; background: rgba(232,198,86,0.05); }
+  .cta-text { font-family: 'Sora', sans-serif; font-size: 24px; font-weight: 700; color: #e8c656; }
+  .cta-sub { font-size: 16px; color: rgba(255,255,255,0.5); margin-top: 6px; }
+  .footer-bar { position: absolute; bottom: 50px; left: 72px; right: 72px; display: flex; justify-content: space-between; align-items: center; border-top: 1px solid rgba(255,255,255,0.12); padding-top: 24px; }
+  .footer-logo-text { font-family: 'Sora', sans-serif; font-size: 24px; font-weight: 800; color: #ffffff; letter-spacing: 2px; text-transform: uppercase; }
+  .footer-logo-text span { color: #8b5cf6; }
+  .footer-right { text-align: right; }
+  .footer-url { font-family: 'Sora', sans-serif; font-size: 20px; font-weight: 700; color: rgba(255,255,255,0.9); }
+  .footer-loc { font-size: 14px; color: rgba(255,255,255,0.5); margin-top: 4px; }
+</style></head>
+<body>
+  <div class="bg-glow bg-glow-1"></div>
+  <div class="bg-glow bg-glow-2"></div>
+  <div class="magnify"></div>
+  <div class="container">
+    <div>
+      <div class="eyebrow">Uplink Ads</div>
+      <div class="headline">WHAT'S ACTUALLY BROKEN IN YOUR AD ACCOUNT.</div>
+      <div class="subtext">Not a sales call. An actual audit.</div>
+      <div class="gold-underline"></div>
+      <div class="bullets">
+        <div class="bullet"><span class="bullet-dot">→</span> Campaign structure & budget allocation</div>
+        <div class="bullet"><span class="bullet-dot">→</span> Creative fatigue & frequency issues</div>
+        <div class="bullet"><span class="bullet-dot">→</span> Audience overlap & targeting gaps</div>
+        <div class="bullet"><span class="bullet-dot">→</span> Pixel health & conversion tracking</div>
+      </div>
+      <div class="cta-box">
+        <div class="cta-text">Free audit — June only</div>
+        <div class="cta-sub">Houston businesses. Limited spots. No obligation.</div>
+      </div>
+    </div>
+    <div class="footer-bar">
+      <div class="footer-logo-text">UPLINK <span>ADS</span></div>
+      <div class="footer-right">
+        <div class="footer-url">uplinkads.com</div>
+        <div class="footer-loc">📍 Houston, TX</div>
+      </div>
+    </div>
+  </div>
+</body></html>

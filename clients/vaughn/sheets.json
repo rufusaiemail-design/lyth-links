@@ -1,0 +1,10 @@
+{
+  "client": "vaughn",
+  "client_name": "The Shop Houston — Vaughn Simon",
+  "account": "lyth@uplinkads.com",
+  "sheets": {
+    "prospect_tracker": null,
+    "campaign_log": null,
+    "notes": "No dedicated sheet yet. Vaughn campaign tracked in outreach/sent-log.json. Add sheet ID here when created."
+  }
+}

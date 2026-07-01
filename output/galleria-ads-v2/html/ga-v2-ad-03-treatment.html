@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1080">
+<title>Galleria Aesthetics - Ad v2 03</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600;700&display=swap');
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  width: 1080px;
+  height: 1350px;
+  overflow: hidden;
+  font-family: 'Inter', sans-serif;
+  position: relative;
+  background: #1a0f0c;
+}
+.bg {
+  position: absolute;
+  inset: 0;
+  background-image: url('../assets/ga-bg-treatment.png');
+  background-size: cover;
+  background-position: center;
+}
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    160deg,
+    rgba(10,5,3,0.72) 0%,
+    rgba(10,5,3,0.3) 45%,
+    rgba(10,5,3,0.75) 100%
+  );
+}
+/* Centered layout */
+.content {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 0 80px;
+}
+.tag {
+  font-family: 'Inter', sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 6px;
+  text-transform: uppercase;
+  color: #c9a28a;
+  margin-bottom: 32px;
+}
+.headline {
+  font-family: 'Playfair Display', serif;
+  font-size: 86px;
+  font-weight: 600;
+  line-height: 1.05;
+  color: #fdf6f0;
+  letter-spacing: -1px;
+  margin-bottom: 32px;
+}
+.headline em {
+  font-style: italic;
+  color: #d4a892;
+}
+.divider {
+  width: 60px;
+  height: 1.5px;
+  background: linear-gradient(90deg, transparent, #c9a28a, transparent);
+  margin: 0 auto 32px;
+}
+.sub {
+  font-family: 'Inter', sans-serif;
+  font-size: 20px;
+  font-weight: 300;
+  color: rgba(253,246,240,0.7);
+  letter-spacing: 0.5px;
+  line-height: 1.65;
+  margin-bottom: 52px;
+  max-width: 700px;
+}
+.cta-btn {
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 3.5px;
+  text-transform: uppercase;
+  color: #1a0f0c;
+  background: #c9a28a;
+  padding: 20px 52px;
+  margin-bottom: 16px;
+  display: inline-block;
+}
+.cta-sub {
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: rgba(253,246,240,0.45);
+}
+/* Bottom logo */
+.logo-block {
+  position: absolute;
+  bottom: 56px;
+  left: 0;
+  right: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding-top: 28px;
+  border-top: 1px solid rgba(201,162,138,0.18);
+  margin: 0 72px;
+}
+.logo-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.logo-mark {
+  width: 38px;
+  height: 38px;
+  border: 1.5px solid #c9a28a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Playfair Display', serif;
+  font-size: 19px;
+  font-weight: 600;
+  color: #c9a28a;
+}
+.logo-name {
+  font-family: 'Playfair Display', serif;
+  font-size: 20px;
+  font-weight: 600;
+  color: #fdf6f0;
+  letter-spacing: 1.5px;
+}
+.logo-detail {
+  font-family: 'Inter', sans-serif;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: #c9a28a;
+}
+</style>
+</head>
+<body>
+  <div class="bg"></div>
+  <div class="overlay"></div>
+  <div class="content">
+    <div class="tag">Houston Med Spa</div>
+    <h1 class="headline">
+      Glow that<br>speaks for<br><em>itself.</em>
+    </h1>
+    <div class="divider"></div>
+    <p class="sub">Facials, microneedling, laser, and injectables — all under one roof. Your skin's best era starts here.</p>
+    <div class="cta-btn">Schedule Your Visit</div>
+    <div class="cta-sub">galleriaesthetics.com</div>
+  </div>
+  <div class="logo-block">
+    <div class="logo-row">
+      <div class="logo-mark">G</div>
+      <div class="logo-name">Galleria Aesthetics</div>
+    </div>
+    <div class="logo-detail">Houston, TX &nbsp;·&nbsp; Galleria Area</div>
+  </div>
+</body>
+</html>

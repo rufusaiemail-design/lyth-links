@@ -1,0 +1,44 @@
+{
+  "_schema": "batch_v1",
+  "_created": "2026-06-29T20:00:00Z",
+  "_note": "Week of Jun 29 – Jul 3. Jun 29 already published (authority-ad-problem). Remaining 4 posts queued.",
+  "week": "2026-06-29",
+  "posts": [
+    {
+      "date": "2026-06-30",
+      "filename": "educational-lookalike-strategy",
+      "pillar": "educational",
+      "title": "Here's what premium brands understand that others miss",
+      "caption": "Most businesses target cold audiences and wonder why costs are high.\n\nThe brands that scale profitably use lookalike audiences — people who already look and behave like their best customers.\n\nHere's how it works:\n\nYou feed your existing customer list into Meta. It finds 1–2 million people who share the same patterns — age, behavior, interests, buying signals.\n\nThen you run ads to that list.\n\nThe result? Lower CPL, higher intent, faster scaling.\n\nAt Uplink, we build lookalike audiences before we launch ads. Not after. It's the difference between guessing and knowing.\n\nDM us if you want to see what this looks like for your business.",
+      "image_path": "uplink-social/rendered/educational-lookalike-strategy.png",
+      "platform": ["fb", "ig"]
+    },
+    {
+      "date": "2026-07-01",
+      "filename": "bts-creative-process",
+      "pillar": "brand_personality",
+      "title": "How we build ad creative that actually converts",
+      "caption": "Most agencies start with the design. We start with the offer.\n\nBefore we touch a template, we answer three questions:\n— What problem does this solve?\n— Why would someone stop scrolling?\n— What should they do next?\n\nIf we can't answer all three clearly, the creative isn't ready.\n\nThis is why our ads look different. The visual is built around a message — not the other way around.\n\nBehind every clean ad is an hour of strategic thinking you never see.\n\nThat's the process.",
+      "image_path": "uplink-social/rendered/bts-creative-process.png",
+      "platform": ["fb", "ig"]
+    },
+    {
+      "date": "2026-07-02",
+      "filename": "testimonial-client-voice",
+      "pillar": "proof",
+      "title": "What a client said after 90 days with us",
+      "caption": "90 days in, a Houston client reached out unprompted.\n\nNot to ask about the campaign. To say thank you.\n\nThe ads were running. The leads were coming in. The team was finally focused on fulfillment instead of chasing attention.\n\nThat's what a real marketing partner looks like.\n\nNot an agency that sends monthly reports and bills you either way. A partner who's accountable to results.\n\nIf that's what you're looking for, message us.",
+      "image_path": "uplink-social/rendered/testimonial-client-voice.png",
+      "platform": ["fb", "ig"]
+    },
+    {
+      "date": "2026-07-03",
+      "filename": "cta-audit",
+      "pillar": "conversion",
+      "title": "We're taking on 3 new Houston businesses this month",
+      "caption": "July is open.\n\nWe take on a small number of clients each month — businesses in Houston running $5K–$50K/month in ad spend who want real growth, not just activity.\n\nHere's what you get in the first 30 days:\n— Full account audit\n— Campaign rebuild or optimization\n— Creative strategy and copy\n— Weekly performance reviews\n— Direct access to our team\n\nNo junior account managers. No automated reports. Just results.\n\nIf your ads aren't performing the way they should, that's a solvable problem.\n\nMessage us or visit uplinkads.com to get started.",
+      "image_path": "uplink-social/rendered/cta-audit.png",
+      "platform": ["fb", "ig"]
+    }
+  ]
+}

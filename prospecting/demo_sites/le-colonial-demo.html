@@ -1,0 +1,1214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Le Colonial Houston — French Colonial Fine Dining</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+  <style>
+    /* ─── RESET & BASE ─── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --green:  #1B3A2D;
+      --green-light: #254D3C;
+      --cream:  #F5EFE0;
+      --cream-dark: #EDE4CE;
+      --gold:   #C9A84C;
+      --gold-light: #E2C070;
+      --text-dark: #1A1A1A;
+      --text-mid: #4A4A3A;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Lato', sans-serif;
+      background: var(--cream);
+      color: var(--text-dark);
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4 { font-family: 'Playfair Display', serif; }
+
+    a { color: inherit; text-decoration: none; }
+
+    /* ─── DEMO BANNER ─── */
+    #demo-banner {
+      background: var(--green);
+      color: var(--gold);
+      text-align: center;
+      padding: 9px 20px;
+      font-size: 12px;
+      font-family: 'Lato', sans-serif;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      position: relative;
+      z-index: 1000;
+    }
+
+    #demo-banner a {
+      color: var(--gold-light);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    #dismiss-banner {
+      position: absolute;
+      right: 16px;
+      top: 50%;
+      transform: translateY(-50%);
+      background: none;
+      border: none;
+      color: var(--gold);
+      font-size: 18px;
+      cursor: pointer;
+      line-height: 1;
+      padding: 0 4px;
+      opacity: 0.8;
+      transition: opacity 0.2s;
+    }
+
+    #dismiss-banner:hover { opacity: 1; }
+
+    /* ─── NAV ─── */
+    nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 900;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 40px;
+      height: 72px;
+      background: rgba(27, 58, 45, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(201, 168, 76, 0.25);
+      transition: top 0.3s;
+    }
+
+    .nav-logo {
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      font-size: 20px;
+      color: var(--gold);
+      letter-spacing: 0.05em;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 32px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: var(--cream);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      opacity: 0.85;
+      transition: opacity 0.2s, color 0.2s;
+    }
+
+    .nav-links a:hover { opacity: 1; color: var(--gold); }
+
+    .nav-cta {
+      background: transparent;
+      border: 1px solid var(--gold);
+      color: var(--gold) !important;
+      padding: 9px 20px;
+      font-size: 11px !important;
+      font-weight: 700 !important;
+      letter-spacing: 0.14em !important;
+      text-transform: uppercase;
+      border-radius: 2px;
+      transition: background 0.25s, color 0.25s !important;
+    }
+
+    .nav-cta:hover {
+      background: var(--gold) !important;
+      color: var(--green) !important;
+      opacity: 1 !important;
+    }
+
+    /* ─── HERO ─── */
+    #hero {
+      position: relative;
+      height: 100vh;
+      min-height: 620px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      overflow: hidden;
+      background: var(--green);
+    }
+
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(ellipse at 30% 60%, rgba(201,168,76,0.08) 0%, transparent 60%),
+        radial-gradient(ellipse at 75% 30%, rgba(201,168,76,0.06) 0%, transparent 50%),
+        linear-gradient(160deg, #0E2318 0%, #1B3A2D 45%, #0F2A1E 100%);
+      z-index: 0;
+    }
+
+    /* Decorative foliage silhouettes */
+    .hero-bg::before {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 220px;
+      background:
+        radial-gradient(ellipse 180px 120px at 5% 100%, rgba(27,58,45,0.9) 60%, transparent 100%),
+        radial-gradient(ellipse 140px 100px at 15% 100%, rgba(37,77,60,0.7) 60%, transparent 100%),
+        radial-gradient(ellipse 160px 130px at 88% 100%, rgba(27,58,45,0.85) 60%, transparent 100%),
+        radial-gradient(ellipse 120px 90px at 97% 100%, rgba(20,45,33,0.9) 60%, transparent 100%);
+      z-index: 1;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 820px;
+      padding: 20px 40px;
+    }
+
+    .hero-eyebrow {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 22px;
+      opacity: 0;
+      animation: fadeUp 0.9s 0.2s ease forwards;
+    }
+
+    .hero-title {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(54px, 8vw, 96px);
+      font-style: italic;
+      color: var(--cream);
+      line-height: 1.05;
+      letter-spacing: -0.01em;
+      margin-bottom: 16px;
+      opacity: 0;
+      animation: fadeUp 0.9s 0.4s ease forwards;
+    }
+
+    .hero-subtitle {
+      font-size: 13px;
+      font-weight: 300;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      color: rgba(245,239,224,0.7);
+      margin-bottom: 40px;
+      opacity: 0;
+      animation: fadeUp 0.9s 0.6s ease forwards;
+    }
+
+    .hero-divider {
+      width: 48px;
+      height: 1px;
+      background: var(--gold);
+      margin: 0 auto 40px;
+      opacity: 0;
+      animation: fadeIn 0.9s 0.7s ease forwards;
+    }
+
+    .btn-primary {
+      display: inline-block;
+      background: var(--gold);
+      color: var(--green);
+      font-family: 'Lato', sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      padding: 18px 44px;
+      border-radius: 2px;
+      border: none;
+      cursor: pointer;
+      transition: background 0.25s, transform 0.2s, box-shadow 0.25s;
+      opacity: 0;
+      animation: fadeUp 0.9s 0.8s ease forwards;
+    }
+
+    .btn-primary:hover {
+      background: var(--gold-light);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 28px rgba(201,168,76,0.35);
+    }
+
+    .hero-scroll-hint {
+      position: absolute;
+      bottom: 32px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 2;
+      opacity: 0;
+      animation: fadeIn 1s 1.2s ease forwards;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      color: rgba(245,239,224,0.4);
+      font-size: 10px;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+    }
+
+    .scroll-line {
+      width: 1px;
+      height: 36px;
+      background: linear-gradient(to bottom, var(--gold), transparent);
+      animation: scrollPulse 2s infinite;
+    }
+
+    /* ─── SECTION SHARED ─── */
+    section { padding: 100px 40px; }
+
+    .section-eyebrow {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 14px;
+    }
+
+    .section-title {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(32px, 4vw, 52px);
+      color: var(--green);
+      line-height: 1.1;
+      margin-bottom: 20px;
+    }
+
+    .section-divider {
+      width: 40px;
+      height: 2px;
+      background: var(--gold);
+      margin-bottom: 28px;
+    }
+
+    .section-body {
+      font-size: 16px;
+      line-height: 1.8;
+      color: var(--text-mid);
+      font-weight: 300;
+    }
+
+    /* ─── FADE-IN ON SCROLL ─── */
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.75s ease, transform 0.75s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .reveal-delay-1 { transition-delay: 0.1s; }
+    .reveal-delay-2 { transition-delay: 0.22s; }
+    .reveal-delay-3 { transition-delay: 0.34s; }
+    .reveal-delay-4 { transition-delay: 0.46s; }
+
+    /* ─── ABOUT ─── */
+    #about {
+      background: var(--green);
+      color: var(--cream);
+    }
+
+    #about .section-title { color: var(--cream); }
+    #about .section-divider { background: var(--gold); }
+    #about .section-body { color: rgba(245,239,224,0.8); }
+
+    .about-grid {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      align-items: start;
+    }
+
+    .about-visual {
+      position: relative;
+      height: 460px;
+      background: linear-gradient(135deg, #254D3C 0%, #0E2318 100%);
+      border-radius: 3px;
+      overflow: hidden;
+      border: 1px solid rgba(201,168,76,0.2);
+    }
+
+    .about-visual::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(ellipse 200px 200px at 25% 70%, rgba(201,168,76,0.12) 0%, transparent 70%),
+        radial-gradient(ellipse 120px 160px at 80% 20%, rgba(245,239,224,0.04) 0%, transparent 60%);
+    }
+
+    .about-ornament {
+      position: absolute;
+      inset: 30px;
+      border: 1px solid rgba(201,168,76,0.25);
+      border-radius: 2px;
+    }
+
+    .about-monogram {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      font-size: 72px;
+      color: rgba(201,168,76,0.35);
+      letter-spacing: -0.02em;
+      white-space: nowrap;
+    }
+
+    .about-caption {
+      position: absolute;
+      bottom: 24px;
+      left: 0;
+      right: 0;
+      text-align: center;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      color: rgba(201,168,76,0.6);
+    }
+
+    .about-content { display: flex; flex-direction: column; gap: 24px; }
+
+    .about-quote {
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      font-size: 22px;
+      color: var(--gold);
+      line-height: 1.4;
+      padding-left: 20px;
+      border-left: 2px solid var(--gold);
+    }
+
+    .about-detail {
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+      padding: 14px 0;
+      border-bottom: 1px solid rgba(245,239,224,0.1);
+    }
+
+    .about-detail-icon {
+      width: 28px;
+      height: 28px;
+      flex-shrink: 0;
+      background: rgba(201,168,76,0.15);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13px;
+      margin-top: 2px;
+    }
+
+    .about-detail-text strong {
+      display: block;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 3px;
+    }
+
+    .about-detail-text span {
+      font-size: 14px;
+      font-weight: 300;
+      color: rgba(245,239,224,0.75);
+    }
+
+    /* ─── SPACES ─── */
+    #spaces {
+      background: var(--cream);
+      text-align: center;
+    }
+
+    #spaces .section-title { color: var(--green); }
+    #spaces .section-divider { margin: 0 auto 28px; }
+
+    .spaces-grid {
+      max-width: 1140px;
+      margin: 60px auto 0;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+    }
+
+    .space-card {
+      background: #fff;
+      border-radius: 3px;
+      overflow: hidden;
+      border: 1px solid rgba(27,58,45,0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      cursor: default;
+    }
+
+    .space-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 20px 50px rgba(27,58,45,0.15);
+    }
+
+    .space-img {
+      height: 220px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .space-img-porch {
+      background: linear-gradient(145deg, #1B3A2D 0%, #2A5040 50%, #1B3A2D 100%);
+    }
+
+    .space-img-lotus {
+      background: linear-gradient(145deg, #2C1A0E 0%, #4A2E18 50%, #2C1A0E 100%);
+    }
+
+    .space-img-patio {
+      background: linear-gradient(145deg, #1A2E1A 0%, #2A4A2A 50%, #1A2E1A 100%);
+    }
+
+    .space-img::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse at 50% 50%, rgba(201,168,76,0.12) 0%, transparent 70%);
+    }
+
+    .space-icon {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      font-size: 48px;
+      opacity: 0.35;
+      z-index: 1;
+    }
+
+    .space-label {
+      position: absolute;
+      bottom: 16px;
+      left: 0;
+      right: 0;
+      text-align: center;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      color: rgba(201,168,76,0.65);
+      z-index: 1;
+    }
+
+    .space-body {
+      padding: 28px 26px 32px;
+      text-align: left;
+    }
+
+    .space-body h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 22px;
+      color: var(--green);
+      margin-bottom: 10px;
+    }
+
+    .space-body p {
+      font-size: 14px;
+      line-height: 1.75;
+      color: var(--text-mid);
+      font-weight: 300;
+    }
+
+    .space-tag {
+      display: inline-block;
+      margin-top: 16px;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--gold);
+      border-bottom: 1px solid var(--gold);
+      padding-bottom: 2px;
+    }
+
+    /* ─── CUISINE ─── */
+    #cuisine {
+      background: var(--green);
+      text-align: center;
+      color: var(--cream);
+    }
+
+    #cuisine .section-title { color: var(--cream); }
+    #cuisine .section-divider { margin: 0 auto 32px; background: var(--gold); }
+    #cuisine .section-eyebrow { color: var(--gold-light); }
+
+    .cuisine-inner {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+
+    .chef-callout {
+      margin-top: 52px;
+      padding: 36px 40px;
+      border: 1px solid rgba(201,168,76,0.3);
+      border-radius: 3px;
+      background: rgba(201,168,76,0.05);
+      display: flex;
+      align-items: center;
+      gap: 32px;
+      text-align: left;
+    }
+
+    .chef-avatar {
+      width: 76px;
+      height: 76px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #254D3C 0%, var(--gold) 100%);
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 30px;
+      border: 2px solid rgba(201,168,76,0.4);
+    }
+
+    .chef-info small {
+      display: block;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 6px;
+    }
+
+    .chef-info strong {
+      display: block;
+      font-family: 'Playfair Display', serif;
+      font-size: 22px;
+      color: var(--cream);
+      margin-bottom: 8px;
+    }
+
+    .chef-info p {
+      font-size: 14px;
+      font-weight: 300;
+      color: rgba(245,239,224,0.7);
+      line-height: 1.65;
+    }
+
+    .cuisine-pillars {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      margin-top: 52px;
+    }
+
+    .pillar {
+      padding: 28px 20px;
+      border-top: 1px solid rgba(201,168,76,0.2);
+    }
+
+    .pillar-icon { font-size: 26px; margin-bottom: 12px; }
+
+    .pillar h4 {
+      font-family: 'Playfair Display', serif;
+      font-size: 17px;
+      color: var(--gold);
+      margin-bottom: 10px;
+    }
+
+    .pillar p {
+      font-size: 13px;
+      font-weight: 300;
+      color: rgba(245,239,224,0.65);
+      line-height: 1.7;
+    }
+
+    /* ─── PRIVATE DINING ─── */
+    #private-dining {
+      background: var(--cream-dark);
+    }
+
+    .private-grid {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      align-items: center;
+    }
+
+    .private-visual {
+      height: 400px;
+      background: linear-gradient(150deg, var(--green) 0%, #254D3C 100%);
+      border-radius: 3px;
+      position: relative;
+      overflow: hidden;
+      border: 1px solid rgba(201,168,76,0.2);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .private-visual::before {
+      content: '';
+      position: absolute;
+      inset: 24px;
+      border: 1px solid rgba(201,168,76,0.2);
+      border-radius: 2px;
+    }
+
+    .private-visual-text {
+      position: relative;
+      z-index: 1;
+      text-align: center;
+      color: var(--cream);
+    }
+
+    .private-visual-text .big-icon { font-size: 56px; display: block; margin-bottom: 16px; opacity: 0.5; }
+
+    .private-visual-text span {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      color: rgba(201,168,76,0.6);
+    }
+
+    .private-content { display: flex; flex-direction: column; gap: 22px; }
+
+    .private-features {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-top: 8px;
+    }
+
+    .private-features li {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 14px;
+      font-weight: 300;
+      color: var(--text-mid);
+    }
+
+    .private-features li::before {
+      content: '';
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--gold);
+      flex-shrink: 0;
+    }
+
+    .btn-outline {
+      display: inline-block;
+      border: 1.5px solid var(--green);
+      color: var(--green);
+      font-family: 'Lato', sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      padding: 15px 36px;
+      border-radius: 2px;
+      margin-top: 10px;
+      transition: background 0.25s, color 0.25s, transform 0.2s;
+      align-self: flex-start;
+    }
+
+    .btn-outline:hover {
+      background: var(--green);
+      color: var(--cream);
+      transform: translateY(-2px);
+    }
+
+    /* ─── INFO BAR ─── */
+    #info-bar {
+      background: var(--green);
+      padding: 60px 40px;
+    }
+
+    .info-grid {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 32px;
+      border-top: 1px solid rgba(201,168,76,0.25);
+      padding-top: 48px;
+    }
+
+    .info-item { text-align: center; }
+
+    .info-icon {
+      font-size: 24px;
+      margin-bottom: 14px;
+      display: block;
+      opacity: 0.7;
+    }
+
+    .info-label {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 10px;
+      display: block;
+    }
+
+    .info-value {
+      font-size: 14px;
+      font-weight: 300;
+      color: rgba(245,239,224,0.8);
+      line-height: 1.7;
+    }
+
+    .info-bar-heading {
+      text-align: center;
+      max-width: 1100px;
+      margin: 0 auto 0;
+    }
+
+    .info-bar-heading .section-eyebrow { margin-bottom: 8px; }
+
+    .info-bar-heading .section-title { color: var(--cream); font-size: 38px; }
+
+    /* ─── FOOTER ─── */
+    footer {
+      background: #0A1A10;
+      padding: 64px 40px 40px;
+      text-align: center;
+      color: var(--cream);
+    }
+
+    .footer-logo {
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      font-size: 36px;
+      color: var(--gold);
+      margin-bottom: 8px;
+    }
+
+    .footer-sub {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      color: rgba(245,239,224,0.4);
+      margin-bottom: 36px;
+    }
+
+    .footer-divider {
+      width: 40px;
+      height: 1px;
+      background: rgba(201,168,76,0.3);
+      margin: 0 auto 36px;
+    }
+
+    .footer-address {
+      font-size: 13px;
+      font-weight: 300;
+      color: rgba(245,239,224,0.5);
+      line-height: 1.8;
+      margin-bottom: 36px;
+    }
+
+    .footer-address a:hover { color: var(--gold); transition: color 0.2s; }
+
+    .footer-cta-wrap { margin-bottom: 52px; }
+
+    .footer-legal {
+      font-size: 11px;
+      color: rgba(245,239,224,0.25);
+      letter-spacing: 0.05em;
+    }
+
+    .footer-legal a {
+      color: rgba(201,168,76,0.45);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    /* ─── ANIMATIONS ─── */
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(22px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to   { opacity: 1; }
+    }
+
+    @keyframes scrollPulse {
+      0%, 100% { opacity: 0.4; }
+      50%       { opacity: 1; }
+    }
+
+    /* ─── MOBILE ─── */
+    @media (max-width: 900px) {
+      nav { padding: 0 20px; }
+      .nav-links { display: none; }
+
+      section { padding: 72px 24px; }
+
+      .about-grid,
+      .private-grid { grid-template-columns: 1fr; gap: 40px; }
+
+      .about-visual { height: 260px; }
+
+      .spaces-grid { grid-template-columns: 1fr; }
+
+      .cuisine-pillars { grid-template-columns: 1fr; gap: 0; }
+      .pillar { border-top: none; border-bottom: 1px solid rgba(201,168,76,0.15); padding: 20px 0; }
+
+      .chef-callout { flex-direction: column; text-align: center; }
+
+      .info-grid { grid-template-columns: 1fr 1fr; }
+
+      .hero-title { font-size: 46px; }
+
+      .private-visual { display: none; }
+    }
+
+    @media (max-width: 500px) {
+      .info-grid { grid-template-columns: 1fr; }
+      .btn-primary { padding: 16px 32px; font-size: 11px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ① DEMO BANNER -->
+  <div id="demo-banner">
+    Demo site created by <strong>Uplink Ads</strong> — 
+    <a href="https://uplinkads.com" target="_blank" rel="noopener">uplinkads.com</a>
+    <button id="dismiss-banner" aria-label="Dismiss banner">×</button>
+  </div>
+
+  <!-- NAV -->
+  <nav id="main-nav">
+    <div class="nav-logo">Le Colonial</div>
+    <ul class="nav-links">
+      <li><a href="#about">Our Story</a></li>
+      <li><a href="#spaces">Spaces</a></li>
+      <li><a href="#cuisine">Cuisine</a></li>
+      <li><a href="#private-dining">Private Dining</a></li>
+      <li><a href="#info-bar">Visit</a></li>
+      <li><a href="#reserve" class="nav-cta">Reserve</a></li>
+    </ul>
+  </nav>
+
+  <!-- ② HERO -->
+  <section id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">River Oaks District · Houston, Texas</p>
+      <h1 class="hero-title">Le Colonial</h1>
+      <div class="hero-divider"></div>
+      <p class="hero-subtitle">French Colonial Fine Dining &nbsp;·&nbsp; Houston</p>
+      <a href="#reserve" class="btn-primary">Reserve a Table</a>
+    </div>
+    <div class="hero-scroll-hint">
+      <div class="scroll-line"></div>
+      <span>Explore</span>
+    </div>
+  </section>
+
+  <!-- ③ ABOUT -->
+  <section id="about">
+    <div class="about-grid">
+      <div class="about-visual reveal">
+        <div class="about-ornament"></div>
+        <div class="about-monogram">LC</div>
+        <div class="about-caption">Est. — River Oaks District</div>
+      </div>
+      <div class="about-content">
+        <p class="section-eyebrow reveal reveal-delay-1">Our Story</p>
+        <h2 class="section-title reveal reveal-delay-1">An Era<br/><em>of Romance</em></h2>
+        <div class="section-divider reveal reveal-delay-2"></div>
+        <blockquote class="about-quote reveal reveal-delay-2">
+          "Where Saigon's warmth meets the elegance of a French Colonial era long past."
+        </blockquote>
+        <p class="section-body reveal reveal-delay-3">
+          Nestled in Houston's prestigious River Oaks District, Le Colonial transports guests to the romance of 1920s French Indochina. From the moment you ascend the grand staircase, the world outside fades — replaced by the gentle hum of ceiling fans, the rustle of tropical palms, and the quiet ritual of fine dining elevated to art.
+        </p>
+        <p class="section-body reveal reveal-delay-3">
+          Our two-story setting wraps around a sun-drenched wraparound terrace — perfect for unhurried Sunday brunch or an evening aperitif as Houston's skyline glitters below. Every room tells a story; every table, an invitation.
+        </p>
+        <div class="about-detail reveal reveal-delay-4">
+          <div class="about-detail-icon">🏛️</div>
+          <div class="about-detail-text">
+            <strong>Setting</strong>
+            <span>Two-story French Colonial interior with wraparound terrace, River Oaks District</span>
+          </div>
+        </div>
+        <div class="about-detail reveal reveal-delay-4">
+          <div class="about-detail-icon">🌿</div>
+          <div class="about-detail-text">
+            <strong>Dress Code</strong>
+            <span>Refined dinner attire required — a reflection of the era we honour</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ④ SPACES -->
+  <section id="spaces">
+    <p class="section-eyebrow reveal">Our Spaces</p>
+    <h2 class="section-title reveal reveal-delay-1">Every Corner,<br/><em>a Different Story</em></h2>
+    <div class="section-divider reveal reveal-delay-2"></div>
+    <div class="spaces-grid">
+      <!-- Porch -->
+      <div class="space-card reveal reveal-delay-1">
+        <div class="space-img space-img-porch">
+          <div class="space-icon">🌿</div>
+          <div class="space-label">The Porch</div>
+        </div>
+        <div class="space-body">
+          <h3>The Porch</h3>
+          <p>An open, airy veranda where afternoon light streams through latticed shutters. Ideal for languid lunches and pre-dinner cocktails, The Porch evokes the breezy verandas of colonial Saigon.</p>
+          <span class="space-tag">Casual & Social</span>
+        </div>
+      </div>
+      <!-- Lotus Room -->
+      <div class="space-card reveal reveal-delay-2">
+        <div class="space-img space-img-lotus">
+          <div class="space-icon">🌸</div>
+          <div class="space-label">The Lotus Room</div>
+        </div>
+        <div class="space-body">
+          <h3>The Lotus Room</h3>
+          <p>An intimate sanctuary draped in warm amber light. The Lotus Room is our premier private dining experience — designed for moments that deserve to be remembered in complete elegance and privacy.</p>
+          <span class="space-tag">Private Dining</span>
+        </div>
+      </div>
+      <!-- Outdoor Patio -->
+      <div class="space-card reveal reveal-delay-3">
+        <div class="space-img space-img-patio">
+          <div class="space-icon">🌙</div>
+          <div class="space-label">Outdoor Patio</div>
+        </div>
+        <div class="space-body">
+          <h3>Outdoor Patio</h3>
+          <p>Beneath open Houston skies, our Outdoor Patio offers alfresco dining framed by lush greenery. Come evening, candlelight dances across the tables as the city hums softly in the distance.</p>
+          <span class="space-tag">Alfresco Dining</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ⑤ CUISINE -->
+  <section id="cuisine">
+    <div class="cuisine-inner">
+      <p class="section-eyebrow reveal">The Menu</p>
+      <h2 class="section-title reveal reveal-delay-1">Vietnamese Fare with<br/><em>a French Colonial Soul</em></h2>
+      <div class="section-divider reveal reveal-delay-2"></div>
+      <p class="section-body reveal reveal-delay-2">
+        Our kitchen honours the culinary dialogue between Vietnam and France — a centuries-long conversation expressed through silken pho, crispy spring rolls, and tender lemongrass-kissed entrées finished with the refinement of classical French technique. Each dish is a bridge between two worlds, crafted with unwavering care.
+      </p>
+
+      <div class="chef-callout reveal reveal-delay-3">
+        <div class="chef-avatar">👨‍🍳</div>
+        <div class="chef-info">
+          <small>Executive Chef</small>
+          <strong>Fredy Cutz</strong>
+          <p>Leading the kitchen with a philosophy rooted in respect for Vietnamese tradition and French culinary discipline, Chef Fredy Cutz brings artistry and intention to every plate that leaves the kitchen.</p>
+        </div>
+      </div>
+
+      <div class="cuisine-pillars">
+        <div class="pillar reveal reveal-delay-1">
+          <div class="pillar-icon">🥢</div>
+          <h4>Vietnamese Tradition</h4>
+          <p>Time-honoured recipes rooted in the streets of Saigon — elevated, never altered.</p>
+        </div>
+        <div class="pillar reveal reveal-delay-2">
+          <div class="pillar-icon">🍷</div>
+          <h4>French Refinement</h4>
+          <p>Classical technique applied with restraint — sauces, presentation, and pacing that honour both cultures.</p>
+        </div>
+        <div class="pillar reveal reveal-delay-3">
+          <div class="pillar-icon">🌺</div>
+          <h4>Seasonal & Intentional</h4>
+          <p>Ingredients chosen by season, by flavour, by story — nothing superfluous, everything purposeful.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ⑥ PRIVATE DINING -->
+  <section id="private-dining">
+    <div class="private-grid">
+      <div class="private-visual reveal">
+        <div class="private-visual-text">
+          <span class="big-icon">🕯️</span>
+          <span>Private Dining Rooms</span>
+        </div>
+      </div>
+      <div class="private-content">
+        <p class="section-eyebrow reveal">Events & Private Dining</p>
+        <h2 class="section-title reveal reveal-delay-1">Host the<br/><em>Unforgettable</em></h2>
+        <div class="section-divider reveal reveal-delay-2"></div>
+        <p class="section-body reveal reveal-delay-2">
+          Whether it is a milestone birthday, an executive dinner, a bridal shower, or a gathering that simply calls for more — Le Colonial's intimate private dining rooms offer a setting unlike anywhere else in Houston.
+        </p>
+        <ul class="private-features reveal reveal-delay-3">
+          <li>Dedicated private dining rooms for groups of all sizes</li>
+          <li>Custom menus crafted with Chef Fredy Cutz</li>
+          <li>Sommelier-curated wine and cocktail pairings</li>
+          <li>Full audio-visual capabilities available</li>
+          <li>Seamless event coordination from enquiry to evening</li>
+          <li>Patio and terrace buyout options available</li>
+        </ul>
+        <a href="#reserve" class="btn-outline reveal reveal-delay-4">Enquire About Private Events</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ⑦ INFO BAR -->
+  <section id="info-bar">
+    <div class="info-bar-heading">
+      <p class="section-eyebrow reveal">Find Us</p>
+      <h2 class="section-title reveal reveal-delay-1">Plan Your Visit</h2>
+    </div>
+    <div class="info-grid">
+      <div class="info-item reveal reveal-delay-1">
+        <span class="info-icon">🕐</span>
+        <span class="info-label">Hours — Sun–Wed</span>
+        <div class="info-value">11:30 AM – 10:00 PM</div>
+      </div>
+      <div class="info-item reveal reveal-delay-2">
+        <span class="info-icon">🕙</span>
+        <span class="info-label">Hours — Thu–Sat</span>
+        <div class="info-value">11:30 AM – 11:00 PM</div>
+      </div>
+      <div class="info-item reveal reveal-delay-3">
+        <span class="info-icon">📍</span>
+        <span class="info-label">Location</span>
+        <div class="info-value">4444 Westheimer Rd<br/>Suite G-140<br/>Houston, TX 77027</div>
+      </div>
+      <div class="info-item reveal reveal-delay-4">
+        <span class="info-icon">📞</span>
+        <span class="info-label">Reservations</span>
+        <div class="info-value">
+          <a href="tel:+17136294444" style="color:rgba(245,239,224,0.8); transition:color 0.2s;">(713) 629-4444</a>
+          <br/><br/>
+          <small style="font-size:11px; color:rgba(201,168,76,0.65); letter-spacing:0.1em; text-transform:uppercase;">Dress Code Required</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ⑧ FOOTER + RESERVE ANCHOR -->
+  <footer id="reserve">
+    <div class="footer-logo">Le Colonial</div>
+    <p class="footer-sub">River Oaks District &nbsp;·&nbsp; Houston, Texas</p>
+    <div class="footer-divider"></div>
+    <div class="footer-cta-wrap">
+      <a href="tel:+17136294444" class="btn-primary" style="animation:none; opacity:1;">Reserve a Table</a>
+    </div>
+    <p class="footer-address">
+      4444 Westheimer Rd, Suite G-140, Houston, TX 77027<br/>
+      <a href="tel:+17136294444">(713) 629-4444</a>
+    </p>
+    <p class="footer-legal">
+      &copy; 2026 Le Colonial Houston. All rights reserved.<br/>
+      <span style="font-size:10px; opacity:0.6;">
+        Demo created by <a href="https://uplinkads.com" target="_blank" rel="noopener">Uplink Ads</a> · For demonstration purposes only
+      </span>
+    </p>
+  </footer>
+
+  <script>
+    // ── DISMISS BANNER ──
+    document.getElementById('dismiss-banner').addEventListener('click', function() {
+      const banner = document.getElementById('demo-banner');
+      banner.style.transition = 'max-height 0.3s ease, opacity 0.3s ease, padding 0.3s ease';
+      banner.style.maxHeight = '0';
+      banner.style.opacity = '0';
+      banner.style.padding = '0';
+      banner.style.overflow = 'hidden';
+      // Adjust nav position after banner dismissed
+      setTimeout(() => { banner.style.display = 'none'; }, 320);
+    });
+
+    // ── SCROLL-REVEAL (IntersectionObserver) ──
+    const reveals = document.querySelectorAll('.reveal');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+
+    reveals.forEach(el => observer.observe(el));
+
+    // ── NAV OFFSET FROM BANNER ──
+    function positionNav() {
+      const banner = document.getElementById('demo-banner');
+      const nav = document.getElementById('main-nav');
+      if (banner && banner.style.display !== 'none') {
+        const h = banner.offsetHeight;
+        nav.style.top = h + 'px';
+      } else {
+        nav.style.top = '0';
+      }
+    }
+
+    positionNav();
+    window.addEventListener('resize', positionNav);
+
+    // ── SMOOTH SCROLL FOR ANCHOR LINKS ──
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          e.preventDefault();
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      });
+    });
+
+    // ── PHONE LINK HOVER ──
+    document.querySelectorAll('a[href^="tel"]').forEach(el => {
+      el.addEventListener('mouseenter', () => el.style.color = 'var(--gold-light, #E2C070)');
+      el.addEventListener('mouseleave', () => el.style.color = '');
+    });
+  </script>
+
+</body>
+</html>

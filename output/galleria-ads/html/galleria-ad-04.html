@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1080">
+<title>Galleria Aesthetics - AD 04</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600;700&display=swap');
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  width: 1080px;
+  height: 1350px;
+  overflow: hidden;
+  font-family: 'Inter', sans-serif;
+  background: linear-gradient(155deg, #fdf0e8 0%, #f8e8dc 40%, #f0ddd0 80%, #e8d0c0 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+/* Texture overlay */
+body::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse at 15% 15%, rgba(255,255,255,0.5) 0%, transparent 50%),
+    radial-gradient(ellipse at 85% 85%, rgba(200,150,120,0.2) 0%, transparent 50%);
+  pointer-events: none;
+}
+
+/* Decorative large quote mark */
+.bg-quote {
+  position: absolute;
+  top: 60px;
+  left: 40px;
+  font-family: 'Playfair Display', serif;
+  font-size: 500px;
+  line-height: 1;
+  color: rgba(200,160,140,0.08);
+  pointer-events: none;
+  user-select: none;
+  z-index: 1;
+}
+
+/* Decorative corner lines */
+.corner-tl, .corner-br {
+  position: absolute;
+  width: 80px;
+  height: 80px;
+}
+
+.corner-tl {
+  top: 50px;
+  left: 50px;
+  border-top: 2px solid rgba(180,130,110,0.3);
+  border-left: 2px solid rgba(180,130,110,0.3);
+}
+
+.corner-br {
+  bottom: 50px;
+  right: 50px;
+  border-bottom: 2px solid rgba(180,130,110,0.3);
+  border-right: 2px solid rgba(180,130,110,0.3);
+}
+
+/* Inner card */
+.card {
+  position: relative;
+  z-index: 10;
+  width: 900px;
+  padding: 80px 80px 70px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 0;
+}
+
+/* Stars */
+.stars {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 44px;
+}
+
+.star {
+  width: 32px;
+  height: 32px;
+  position: relative;
+}
+
+.star svg {
+  width: 32px;
+  height: 32px;
+}
+
+/* Quote ornament */
+.quote-ornament {
+  font-family: 'Playfair Display', serif;
+  font-size: 100px;
+  line-height: 0.6;
+  color: #c9a28a;
+  margin-bottom: 20px;
+  display: block;
+  opacity: 0.7;
+}
+
+/* Pull quote */
+.pull-quote {
+  font-family: 'Playfair Display', serif;
+  font-size: 46px;
+  font-style: italic;
+  font-weight: 400;
+  line-height: 1.35;
+  color: #2a1f1a;
+  letter-spacing: 0.3px;
+  margin-bottom: 48px;
+  max-width: 820px;
+}
+
+.pull-quote strong {
+  font-weight: 600;
+  font-style: italic;
+  color: #8a4a38;
+}
+
+/* Divider */
+.quote-divider {
+  width: 40px;
+  height: 2px;
+  background: #c9a28a;
+  margin: 0 auto 32px;
+}
+
+/* Attribution */
+.attribution {
+  font-family: 'Inter', sans-serif;
+  font-size: 17px;
+  font-weight: 500;
+  color: #6b4f44;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+}
+
+.review-tag {
+  font-size: 13px;
+  font-weight: 400;
+  color: #999;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+/* Bottom brand section */
+.bottom-brand {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 36px 60px 44px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  background: linear-gradient(to top, rgba(220,180,158,0.4), transparent);
+}
+
+.brand-separator {
+  width: 200px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #c9a28a, transparent);
+  margin-bottom: 6px;
+}
+
+.brand-name {
+  font-family: 'Playfair Display', serif;
+  font-size: 30px;
+  font-weight: 600;
+  color: #2a1f1a;
+  letter-spacing: 2px;
+}
+
+.brand-tagline {
+  font-family: 'Inter', sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+  color: #b08878;
+}
+
+.brand-url {
+  font-family: 'Inter', sans-serif;
+  font-size: 15px;
+  color: #8a6055;
+  letter-spacing: 0.5px;
+  margin-top: 4px;
+}
+
+/* Rating badge */
+.rating-badge {
+  position: absolute;
+  top: 80px;
+  right: 70px;
+  background: rgba(255,255,255,0.6);
+  border: 1px solid rgba(200,160,140,0.3);
+  border-radius: 50%;
+  width: 120px;
+  height: 120px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  backdrop-filter: blur(4px);
+}
+
+.rating-num {
+  font-family: 'Playfair Display', serif;
+  font-size: 36px;
+  font-weight: 700;
+  color: #2a1f1a;
+  line-height: 1;
+}
+
+.rating-label {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #b08878;
+}
+
+.rating-reviews {
+  font-size: 11px;
+  color: #aaa;
+}
+</style>
+</head>
+<body>
+  <div class="bg-quote">"</div>
+  <div class="corner-tl"></div>
+  <div class="corner-br"></div>
+
+  <div class="rating-badge">
+    <div class="rating-num">5.0</div>
+    <div class="rating-label">Rating</div>
+    <div class="rating-reviews">157 reviews</div>
+  </div>
+
+  <div class="card">
+    <!-- Stars -->
+    <div class="stars">
+      <div class="star"><svg viewBox="0 0 32 32" fill="#f5a623"><polygon points="16,2 20,11 30,11 22,18 25,28 16,22 7,28 10,18 2,11 12,11"/></svg></div>
+      <div class="star"><svg viewBox="0 0 32 32" fill="#f5a623"><polygon points="16,2 20,11 30,11 22,18 25,28 16,22 7,28 10,18 2,11 12,11"/></svg></div>
+      <div class="star"><svg viewBox="0 0 32 32" fill="#f5a623"><polygon points="16,2 20,11 30,11 22,18 25,28 16,22 7,28 10,18 2,11 12,11"/></svg></div>
+      <div class="star"><svg viewBox="0 0 32 32" fill="#f5a623"><polygon points="16,2 20,11 30,11 22,18 25,28 16,22 7,28 10,18 2,11 12,11"/></svg></div>
+      <div class="star"><svg viewBox="0 0 32 32" fill="#f5a623"><polygon points="16,2 20,11 30,11 22,18 25,28 16,22 7,28 10,18 2,11 12,11"/></svg></div>
+    </div>
+
+    <span class="quote-ornament">"</span>
+
+    <blockquote class="pull-quote">
+      Jocelyn is <strong>the best</strong> — she really cares<br>
+      about what you look like and what<br>
+      results you're trying to achieve.
+    </blockquote>
+
+    <div class="quote-divider"></div>
+
+    <div class="attribution">— Leslie K.</div>
+    <div class="review-tag">Verified Google Review</div>
+  </div>
+
+  <div class="bottom-brand">
+    <div class="brand-separator"></div>
+    <div class="brand-name">Galleria Aesthetics</div>
+    <div class="brand-tagline">Houston's Med Spa · Galleria Area</div>
+    <div class="brand-url">galleriaesthetics.com</div>
+  </div>
+</body>
+</html>

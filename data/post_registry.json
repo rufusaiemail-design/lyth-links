@@ -1,0 +1,41 @@
+{
+  "_schema": "post_registry_v1",
+  "_updated_at": "2026-07-01T15:48:52-05:00",
+  "_description": "Every social media post Rufus drafts, queues, or publishes. Never claim a post succeeded without API proof here.",
+  "accounts": {
+    "uplink_fb_page": {
+      "platform": "facebook",
+      "page_id_env": "META_PAGE_ID",
+      "page_id": "370581009471920",
+      "name": "Uplink Ads",
+      "token_env": "META_ACCESS_TOKEN",
+      "token_type_needed": "page_access_token",
+      "permissions_needed": [
+        "pages_manage_posts",
+        "pages_read_engagement"
+      ]
+    },
+    "uplink_ig": {
+      "platform": "instagram",
+      "ig_user_id_env": "META_IG_USER_ID",
+      "name": "Uplink Ads IG",
+      "token_env": "META_ACCESS_TOKEN",
+      "token_type_needed": "page_access_token",
+      "permissions_needed": [
+        "instagram_basic",
+        "instagram_content_publish"
+      ]
+    }
+  },
+  "known_issues": [
+    {
+      "date": "2026-04-28",
+      "issue": "publish-daily.sh fails: (#200) publish_actions deprecated",
+      "root_cause": "META_ACCESS_TOKEN is a User Access Token. FB Page posting requires a Page Access Token with pages_manage_posts permission.",
+      "fix": "Exchange user token for page token: GET /{PAGE_ID}?fields=access_token&access_token={USER_TOKEN}. Store result as META_PAGE_TOKEN in .env. Update publish scripts to use it.",
+      "status": "fixed",
+      "verified_by": "uplink-social/publish-log.csv + data/execution_log.jsonl"
+    }
+  ],
+  "posts": []
+}

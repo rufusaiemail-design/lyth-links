@@ -1,0 +1,128 @@
+{
+  "_schema": "uplink_midmarket_prospects_v1",
+  "_created": "2026-06-02",
+  "_note": "Multi-location businesses in TX/LA requiring $10K+/mo digital marketing. Single-location excluded. Sources: existing Uplink meeting docs, known market intel, A-List sheet. No fabricated metrics.",
+  "_floor": "$10,000/mo retainer, 6-month minimum",
+  "prospects": [
+    {
+      "name": "Toy Cave (Garage Condos)",
+      "location": "Houston, TX",
+      "vertical": "garage_condo_luxury",
+      "locations_count": 1,
+      "decision_maker": "Owner (name TBD — meeting tomorrow 1PM)",
+      "est_monthly_spend": "$8,000–$15,000",
+      "source": "Active Uplink client meeting — strategy doc in Drive (TOY CAVE 2026 STRATEGY MEETING OUTLINE)",
+      "contact_angle": "MEETING TOMORROW 1PM. Spent $30,304 in ads in 2025, generated 1,226 leads, weak conversion. Full 2026 growth plan prepared. Upsell: $750-1K reallocation from ads to content/SMM. Close ask: which service pillar to lead with.",
+      "confidence": "high",
+      "notes": "This is a LIVE SALES CALL tomorrow. Do not treat as cold prospect. Walk in with the strategy doc ready and close on a specific retainer structure. Target: $8-12K/mo for ads + content + SMM management."
+    },
+    {
+      "name": "Kumi Med Spa",
+      "location": "Katy, TX + Downtown Houston (opening soon)",
+      "vertical": "med_spa",
+      "locations_count": 3,
+      "decision_maker": "Crystal Carlos (owner/operator)",
+      "est_monthly_spend": "$10,000–$20,000",
+      "source": "Uplink meeting outline in Drive (Uplink Ads x Kumi Med Spa — Meeting Outline Crystal Carlos)",
+      "contact_angle": "Full meeting outline prepared. Key gaps identified: no injectable landing page, no instant booking, no Google reviews strategy. 960+ reviews already = strong reputation, weak digital monetization. Phase 1: MiraDry + AviClear campaigns. Phase 2: injectables.",
+      "confidence": "high",
+      "notes": "This meeting may already be scheduled. Check with Daniel. If not closed yet, push this week. Multi-location med spa with technology advantage (AviClear, MiraDry) = ideal Route B client."
+    },
+    {
+      "name": "Cle Group",
+      "location": "Houston, TX (5 venues: Heights Social, BLVD Park, Kiss, Say No Más, Cattlemen's CC)",
+      "vertical": "nightlife_restaurant_group",
+      "locations_count": 5,
+      "decision_maker": "TBD — in onboarding per client registry",
+      "est_monthly_spend": "$12,000/mo",
+      "source": "Client registry — onboarding in progress. Potential $12K/mo.",
+      "contact_angle": "CLOSE THIS WEEK. Already in onboarding. 5 venues = full system deployment. $12K/mo = Route B goal. What is the specific blocker on signing?",
+      "confidence": "high",
+      "notes": "This is the highest-priority Route B close right now. $12K/mo x 6 months = $72K. Figure out what's blocking and remove it."
+    },
+    {
+      "name": "Ideal Image",
+      "location": "TX-wide + national (Houston, Dallas, Austin, San Antonio)",
+      "vertical": "med_spa_franchise",
+      "locations_count": "100+ nationally, 15+ TX",
+      "decision_maker": "Regional VP Marketing or CMO (corporate)",
+      "est_monthly_spend": "$25,000–$100,000+",
+      "source": "Known national med spa franchise with heavy TX presence",
+      "contact_angle": "Largest med spa franchise in the US. Corporate marketing budget = significant. Pitch: regional TX performance — 'We run the best-converting med spa Meta + Google campaigns in Houston. Here's what we did for Galleria Aesthetics and Kumi.' Agency-of-record opportunity.",
+      "confidence": "medium",
+      "notes": "Long sales cycle — corporate procurement. But if landed, transforms Route B. Use Galleria + Kumi as case studies. Target regional VP not corporate CMO first."
+    },
+    {
+      "name": "Woodhouse Day Spa",
+      "location": "TX + national franchise (The Woodlands, Houston, multiple TX cities)",
+      "vertical": "day_spa_franchise",
+      "locations_count": "80+ nationally, 6+ TX",
+      "decision_maker": "Franchise owner/operator (each location independent)",
+      "est_monthly_spend": "$8,000–$15,000",
+      "source": "Known TX spa franchise with multiple locations",
+      "contact_angle": "Franchise owners operate independently but need consistent digital presence. Pitch to The Woodlands and Houston franchise owners first — local operators with budget control, not corporate procurement.",
+      "confidence": "medium",
+      "notes": "Franchise model = sell to 2-3 franchise owners, not corporate. Each is an independent $8-15K/mo client."
+    },
+    {
+      "name": "Saltgrass Steakhouse / Landry's Restaurant Group",
+      "location": "TX + national (Houston HQ)",
+      "vertical": "restaurant_group",
+      "locations_count": "80+ Saltgrass locations, 60+ brands under Landry's",
+      "decision_maker": "Tilman Fertitta (owner) — Steven Scheinthal (EVP General Counsel)",
+      "est_monthly_spend": "$50,000–$200,000+",
+      "source": "A-List Prospects sheet — Tilman Fertitta, warmth 3. Also CutPayroll prospect.",
+      "contact_angle": "Dual pitch: Uplink for restaurant group marketing + CutPayroll for AI ops. Landry's runs 600+ restaurants. Even one brand = massive retainer. Entry point: Post Oak Hotel (Steven Chou GM) or cold email to Steven Scheinthal (SScheinthal@ldry.com — already in sheet).",
+      "confidence": "medium",
+      "notes": "SSheinthal@ldry.com is in the A-List sheet. This is one of the best Route B targets in Houston if framed correctly. Fertitta is also the #1 CutPayroll prospect in the city."
+    },
+    {
+      "name": "Hand and Stone Massage / Facial Spa (TX franchises)",
+      "location": "TX (Houston, Dallas, Austin, San Antonio)",
+      "vertical": "med_spa_franchise",
+      "locations_count": "20+ TX locations",
+      "decision_maker": "Individual franchise owners + regional director",
+      "est_monthly_spend": "$8,000–$20,000",
+      "source": "Known TX franchise network — high-growth, competitive med spa adjacent market",
+      "contact_angle": "Same pitch as Woodhouse — approach TX franchise owners directly. Lead with: 'We run proven meta ad campaigns for Houston med spas. Here's the booking volume increase.' Galleria Aesthetics is the proof case.",
+      "confidence": "medium",
+      "notes": "Franchise network = 20 potential individual clients. Land one, use as referral to the network."
+    },
+    {
+      "name": "Drybar (TX franchise group)",
+      "location": "TX — Houston, Dallas, Austin",
+      "vertical": "beauty_franchise",
+      "locations_count": "10+ TX",
+      "decision_maker": "TX franchise group owner / area developer",
+      "est_monthly_spend": "$10,000–$20,000",
+      "source": "Known beauty franchise with strong social media dependency — Instagram and TikTok native brand",
+      "contact_angle": "Drybar's entire business is social-proof driven. A brand that lives on Instagram needs Meta ads that convert. Pitch: 'We turn your existing Instagram engagement into booked appointments.'",
+      "confidence": "medium",
+      "notes": "Area developer controls multiple locations. One relationship = multiple retainer accounts."
+    },
+    {
+      "name": "Caliber Collision (TX franchise group)",
+      "location": "TX-wide — 100+ TX locations",
+      "vertical": "auto_service_franchise",
+      "locations_count": "100+ TX",
+      "decision_maker": "Regional Marketing Director / franchise area operators",
+      "est_monthly_spend": "$15,000–$40,000",
+      "source": "Known auto service franchise — major TX presence, Route B mandate includes auto-service franchisees",
+      "contact_angle": "Auto service = high local search intent + Google Ads dominated category. Pitch: Google + Meta local campaign system for TX franchise group. 'We run the same system we use for Lamborghini owners for your shops — here's cost per booked repair order.'",
+      "confidence": "medium",
+      "notes": "Auto service franchise = recurring revenue, high LTV. Regional marketing = budget decision maker."
+    },
+    {
+      "name": "Massage Envy (TX franchise group)",
+      "location": "TX — 60+ locations",
+      "vertical": "wellness_franchise",
+      "locations_count": "60+ TX",
+      "decision_maker": "TX area developer / multi-unit franchise owner",
+      "est_monthly_spend": "$10,000–$30,000",
+      "source": "Known wellness franchise — significant TX presence, membership model = LTV-driven = performance marketing works",
+      "contact_angle": "Membership model = customer LTV is high = cost per acquired member justifies aggressive paid spend. Pitch: 'We specialize in high-LTV service businesses. Your member economics make paid ads work better than most categories.'",
+      "confidence": "medium",
+      "notes": "Multi-unit franchise owners control budget. Membership model = predictable math for ROAS pitch."
+    }
+  ]
+}

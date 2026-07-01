@@ -1,0 +1,14 @@
+{
+  "client_id": "dbf",
+  "client_name": "Digital Barn Finds",
+  "service": "outreach",
+  "status": "active",
+  "send_window": {
+    "days": ["Mon","Tue","Wed","Thu","Fri"],
+    "start": "08:30",
+    "end": "18:30",
+    "timezone": "America/Chicago"
+  },
+  "allowed_channels": ["sms", "email"],
+  "campaigns": {}
+}

@@ -1,0 +1,812 @@
+📅 Date: 2026-04-27
+📦 Batch: week-apr28-batch.json
+No post scheduled for today
+📅 Date: 2026-04-28
+📦 Batch: week-apr28-batch.json
+📸 Publishing: authority-tracking-kills
+📝 Caption preview: Your ads aren't broken. Your tracking is.
+
+We audit dozens of ad accounts every quarter. The #1 issue across the board: tracking setup is wrong....
+✅ Facebook post: ERROR: {'error': {'message': '(#200) The permission(s) publish_actions are not available. It has been deprecated. If you want to provide a way for your app users to share content to Facebook, we encourage you to use our Sharing products instead.', 'type': 'OAuthException', 'code': 200, 'fbtrace_id': 'AtspSeQ7hDpEYoKu_-pW2wO'}}
+📸 Publishing to Instagram...
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/json/__init__.py", line 293, in load
+    return loads(fp.read(),
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/json/decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/json/decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-04-29 10:00 CT
+═══════════════════════════════════════
+[CATCH-UP] Already posted: authority-tracking-kills
+[TODAY] Publishing: educational-retargeting
+  Attempt 1/3...
+  FB posted: 370581009471920_122186967296392554
+  IG posted: 18078046523452538
+[TODAY] DONE: educational-retargeting
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-04-29 11:30 CT
+═══════════════════════════════════════
+[CATCH-UP] Already posted: authority-tracking-kills
+[TODAY] Already posted: educational-retargeting
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-04-29 14:00 CT
+═══════════════════════════════════════
+[CATCH-UP] Already posted: authority-tracking-kills
+[TODAY] Already posted: educational-retargeting
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-04-30 10:00 CT
+═══════════════════════════════════════
+[CATCH-UP] Already posted: educational-retargeting
+[TODAY] Publishing: proof-medspa-leads
+  Attempt 1/3...
+  FB posted: 370581009471920_122187041408392554
+  IG posted: 18041301206785966
+[TODAY] DONE: proof-medspa-leads
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-04-30 11:30 CT
+═══════════════════════════════════════
+[CATCH-UP] Already posted: educational-retargeting
+[TODAY] Already posted: proof-medspa-leads
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-04-30 14:00 CT
+═══════════════════════════════════════
+[CATCH-UP] Already posted: educational-retargeting
+[TODAY] Already posted: proof-medspa-leads
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-01 10:00 CT
+═══════════════════════════════════════
+[CATCH-UP] Already posted: proof-medspa-leads
+[TODAY] Publishing: brand-midnight-audit
+  Attempt 1/3...
+  FB posted: 370581009471920_122187119390392554
+  IG posted: 18080942441627188
+[TODAY] DONE: brand-midnight-audit
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-01 11:30 CT
+═══════════════════════════════════════
+[CATCH-UP] Already posted: proof-medspa-leads
+[TODAY] Already posted: brand-midnight-audit
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-01 14:00 CT
+═══════════════════════════════════════
+[CATCH-UP] Already posted: proof-medspa-leads
+[TODAY] Already posted: brand-midnight-audit
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-02 10:00 CT
+═══════════════════════════════════════
+[CATCH-UP] Already posted: brand-midnight-audit
+[TODAY] Publishing: educational-landing-page
+  Attempt 1/3...
+  FB posted: 370581009471920_122187191360392554
+  IG posted: 17887567998489149
+[TODAY] DONE: educational-landing-page
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-02 11:30 CT
+═══════════════════════════════════════
+[CATCH-UP] Already posted: brand-midnight-audit
+[TODAY] Already posted: educational-landing-page
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-02 14:00 CT
+═══════════════════════════════════════
+[CATCH-UP] Already posted: brand-midnight-audit
+[TODAY] Already posted: educational-landing-page
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-03 10:00 CT
+═══════════════════════════════════════
+[CATCH-UP] Already posted: educational-landing-page
+[TODAY] Publishing: cta-free-audit
+  Attempt 1/3...
+  FB posted: 370581009471920_122187266228392554
+  IG posted: 18097521287326546
+[TODAY] DONE: cta-free-audit
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-03 11:30 CT
+═══════════════════════════════════════
+[CATCH-UP] Already posted: educational-landing-page
+[TODAY] Already posted: cta-free-audit
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-03 14:00 CT
+═══════════════════════════════════════
+[CATCH-UP] Already posted: educational-landing-page
+[TODAY] Already posted: cta-free-audit
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-04 10:00 CT
+═══════════════════════════════════════
+[CATCH-UP] Already posted: cta-free-audit
+[TODAY] Publishing: proof-nightlife-growth
+  Attempt 1/3...
+  FB posted: 370581009471920_122187344144392554
+  IG posted: 18044584175547256
+[TODAY] DONE: proof-nightlife-growth
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-04 11:30 CT
+═══════════════════════════════════════
+[CATCH-UP] Already posted: cta-free-audit
+[TODAY] Already posted: proof-nightlife-growth
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-04 14:00 CT
+═══════════════════════════════════════
+[CATCH-UP] Already posted: cta-free-audit
+[TODAY] Already posted: proof-nightlife-growth
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-05 10:00 CT
+═══════════════════════════════════════
+[CATCH-UP] No post scheduled for 2026-05-04
+[TODAY] Already posted: authority-conversion-problem
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-05 11:30 CT
+═══════════════════════════════════════
+[CATCH-UP] No post scheduled for 2026-05-04
+[TODAY] Already posted: authority-conversion-problem
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-05 14:00 CT
+═══════════════════════════════════════
+[CATCH-UP] No post scheduled for 2026-05-04
+[TODAY] Already posted: authority-conversion-problem
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-06 10:00 CT
+═══════════════════════════════════════
+[CATCH-UP] Already posted: authority-conversion-problem
+[TODAY] Already posted: educational-creative-testing
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-06 11:30 CT
+═══════════════════════════════════════
+[CATCH-UP] Already posted: authority-conversion-problem
+[TODAY] Already posted: educational-creative-testing
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-06 14:00 CT
+═══════════════════════════════════════
+[CATCH-UP] Already posted: authority-conversion-problem
+[TODAY] Already posted: educational-creative-testing
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-07 14:00 CT
+═══════════════════════════════════════
+[CATCH-UP] Already posted: educational-creative-testing
+[TODAY] Already posted: proof-restaurant-promo
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-08 10:00 CT
+═══════════════════════════════════════
+[CATCH-UP] Already posted: proof-restaurant-promo
+[TODAY] Already posted: founder-houston-grind
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-08 11:30 CT
+═══════════════════════════════════════
+[CATCH-UP] Already posted: proof-restaurant-promo
+[TODAY] Already posted: founder-houston-grind
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-08 14:00 CT
+═══════════════════════════════════════
+[CATCH-UP] Already posted: proof-restaurant-promo
+[TODAY] Already posted: founder-houston-grind
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-09 10:00 CT
+═══════════════════════════════════════
+[CATCH-UP] Already posted: founder-houston-grind
+[TODAY] Publishing: cta-strategy-call
+  Attempt 1/3...
+  FB posted: 370581009471920_122187732482392554
+  IG posted: 17868609237616283
+[TODAY] DONE: cta-strategy-call
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-09 11:30 CT
+═══════════════════════════════════════
+[CATCH-UP] Already posted: founder-houston-grind
+[TODAY] Already posted: cta-strategy-call
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-09 14:00 CT
+═══════════════════════════════════════
+[CATCH-UP] Already posted: founder-houston-grind
+[TODAY] Already posted: cta-strategy-call
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-10 10:00 CT
+═══════════════════════════════════════
+[CATCH-UP] Already posted: cta-strategy-call
+[TODAY] Publishing: medspa-lead-followup
+  Attempt 1/3...
+  FB posted: 370581009471920_122187810668392554
+  IG posted: 18138217663464401
+[TODAY] DONE: medspa-lead-followup
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-10 11:30 CT
+═══════════════════════════════════════
+[CATCH-UP] Already posted: cta-strategy-call
+[TODAY] Already posted: medspa-lead-followup
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-10 14:00 CT
+═══════════════════════════════════════
+[CATCH-UP] Already posted: cta-strategy-call
+[TODAY] Already posted: medspa-lead-followup
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-11 10:00 CT
+═══════════════════════════════════════
+[CATCH-UP] Already posted: medspa-lead-followup
+[TODAY] Already posted: educational-frequency-fatigue
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-11 11:30 CT
+═══════════════════════════════════════
+[CATCH-UP] Already posted: medspa-lead-followup
+[TODAY] Already posted: educational-frequency-fatigue
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-11 14:00 CT
+═══════════════════════════════════════
+[CATCH-UP] Already posted: medspa-lead-followup
+[TODAY] Already posted: educational-frequency-fatigue
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-12 10:00 CT
+═══════════════════════════════════════
+[CATCH-UP] Already posted: educational-frequency-fatigue
+[TODAY] Already posted: proof-medspa-retargeting
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-12 11:30 CT
+═══════════════════════════════════════
+[CATCH-UP] Already posted: educational-frequency-fatigue
+[TODAY] Already posted: proof-medspa-retargeting
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-12 14:00 CT
+═══════════════════════════════════════
+[CATCH-UP] Already posted: educational-frequency-fatigue
+[TODAY] Already posted: proof-medspa-retargeting
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-13 10:00 CT
+═══════════════════════════════════════
+[CATCH-UP] Already posted: proof-medspa-retargeting
+[TODAY] Already posted: brand-client-question
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-13 11:30 CT
+═══════════════════════════════════════
+[CATCH-UP] Already posted: proof-medspa-retargeting
+[TODAY] Already posted: brand-client-question
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-13 14:00 CT
+═══════════════════════════════════════
+[CATCH-UP] Already posted: proof-medspa-retargeting
+[TODAY] Already posted: brand-client-question
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-14 10:00 CT
+═══════════════════════════════════════
+[CATCH-UP] Already posted: brand-client-question
+[TODAY] Already posted: restaurant-event-marketing
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-14 11:30 CT
+═══════════════════════════════════════
+[CATCH-UP] Already posted: brand-client-question
+[TODAY] Already posted: restaurant-event-marketing
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-14 14:00 CT
+═══════════════════════════════════════
+[CATCH-UP] Already posted: brand-client-question
+[TODAY] Already posted: restaurant-event-marketing
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-15 10:00 CT
+═══════════════════════════════════════
+[CATCH-UP] Already posted: restaurant-event-marketing
+[TODAY] Already posted: authority-offer-structure
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-15 11:30 CT
+═══════════════════════════════════════
+[CATCH-UP] Already posted: restaurant-event-marketing
+[TODAY] Already posted: authority-offer-structure
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-15 14:00 CT
+═══════════════════════════════════════
+[CATCH-UP] Already posted: restaurant-event-marketing
+[TODAY] Already posted: authority-offer-structure
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-16 10:00 CT
+═══════════════════════════════════════
+[CATCH-UP] Already posted: authority-offer-structure
+[TODAY] Publishing: educational-audience-stacking
+  Attempt 1/3...
+  FB posted: 370581009471920_122188279916392554
+  IG posted: 18371393353204504
+[TODAY] DONE: educational-audience-stacking
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-16 11:30 CT
+═══════════════════════════════════════
+[CATCH-UP] Already posted: authority-offer-structure
+[TODAY] Already posted: educational-audience-stacking
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-16 14:00 CT
+═══════════════════════════════════════
+[CATCH-UP] Already posted: authority-offer-structure
+[TODAY] Already posted: educational-audience-stacking
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-17 10:00 CT
+═══════════════════════════════════════
+[CATCH-UP] Already posted: educational-audience-stacking
+[TODAY] Publishing: houston-local-pride
+  Attempt 1/3...
+  FB posted: 370581009471920_122188353350392554
+  IG posted: 17903306142261407
+[TODAY] DONE: houston-local-pride
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-17 11:30 CT
+═══════════════════════════════════════
+[CATCH-UP] Already posted: educational-audience-stacking
+[TODAY] Already posted: houston-local-pride
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-17 14:00 CT
+═══════════════════════════════════════
+[CATCH-UP] Already posted: educational-audience-stacking
+[TODAY] Already posted: houston-local-pride
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-18 10:00 CT
+═══════════════════════════════════════
+[CATCH-UP] No post scheduled for 2026-05-17
+[TODAY] Already posted: proof-luxury-brand-positioning
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-18 11:30 CT
+═══════════════════════════════════════
+[CATCH-UP] No post scheduled for 2026-05-17
+[TODAY] Already posted: proof-luxury-brand-positioning
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-18 14:00 CT
+═══════════════════════════════════════
+[CATCH-UP] No post scheduled for 2026-05-17
+[TODAY] Already posted: proof-luxury-brand-positioning
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-19 10:00 CT
+═══════════════════════════════════════
+[CATCH-UP] Already posted: proof-luxury-brand-positioning
+[TODAY] Already posted: cta-consultation-offer
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-19 11:30 CT
+═══════════════════════════════════════
+[CATCH-UP] Already posted: proof-luxury-brand-positioning
+[TODAY] Already posted: cta-consultation-offer
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-19 14:00 CT
+═══════════════════════════════════════
+[CATCH-UP] Already posted: proof-luxury-brand-positioning
+[TODAY] Already posted: cta-consultation-offer
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-20 10:00 CT
+═══════════════════════════════════════
+[CATCH-UP] Already posted: cta-consultation-offer
+[TODAY] Already posted: medspa-visual-trust
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-20 11:30 CT
+═══════════════════════════════════════
+[CATCH-UP] Already posted: cta-consultation-offer
+[TODAY] Already posted: medspa-visual-trust
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-20 14:00 CT
+═══════════════════════════════════════
+[CATCH-UP] Already posted: cta-consultation-offer
+[TODAY] Already posted: medspa-visual-trust
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-21 10:00 CT
+═══════════════════════════════════════
+[CATCH-UP] Already posted: medspa-visual-trust
+[TODAY] Already posted: bts-campaign-build
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-21 11:30 CT
+═══════════════════════════════════════
+[CATCH-UP] Already posted: medspa-visual-trust
+[TODAY] Already posted: bts-campaign-build
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-21 14:00 CT
+═══════════════════════════════════════
+[CATCH-UP] Already posted: medspa-visual-trust
+[TODAY] Already posted: bts-campaign-build
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-22 10:00 CT
+═══════════════════════════════════════
+[CATCH-UP] Already posted: bts-campaign-build
+[TODAY] Already posted: educational-cbo-vs-abo
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-22 11:30 CT
+═══════════════════════════════════════
+[CATCH-UP] Already posted: bts-campaign-build
+[TODAY] Already posted: educational-cbo-vs-abo
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-22 14:00 CT
+═══════════════════════════════════════
+[CATCH-UP] Already posted: bts-campaign-build
+[TODAY] Already posted: educational-cbo-vs-abo
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-23 10:00 CT
+═══════════════════════════════════════
+[CATCH-UP] Already posted: educational-cbo-vs-abo
+[TODAY] Publishing: proof-restaurant-retention
+  Attempt 1/3...
+  FB posted: 370581009471920_122188811372392554
+  IG posted: 17982482513992500
+[TODAY] DONE: proof-restaurant-retention
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-23 11:30 CT
+═══════════════════════════════════════
+[CATCH-UP] Already posted: educational-cbo-vs-abo
+[TODAY] Already posted: proof-restaurant-retention
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-23 14:00 CT
+═══════════════════════════════════════
+[CATCH-UP] Already posted: educational-cbo-vs-abo
+[TODAY] Already posted: proof-restaurant-retention
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-24 10:00 CT
+═══════════════════════════════════════
+[CATCH-UP] Already posted: proof-restaurant-retention
+[TODAY] Publishing: founder-weekend-work
+  Attempt 1/3...
+  FB posted: 370581009471920_122188891898392554
+  IG posted: 18102547466072218
+[TODAY] DONE: founder-weekend-work
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-24 11:30 CT
+═══════════════════════════════════════
+[CATCH-UP] Already posted: proof-restaurant-retention
+[TODAY] Already posted: founder-weekend-work
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-24 14:00 CT
+═══════════════════════════════════════
+[CATCH-UP] Already posted: proof-restaurant-retention
+[TODAY] Already posted: founder-weekend-work
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-25 10:00 CT
+═══════════════════════════════════════
+[CATCH-UP] Already posted: founder-weekend-work
+[TODAY] No post scheduled for 2026-05-25
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-25 11:30 CT
+═══════════════════════════════════════
+[CATCH-UP] Already posted: founder-weekend-work
+[TODAY] No post scheduled for 2026-05-25
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-25 14:00 CT
+═══════════════════════════════════════
+[CATCH-UP] Already posted: founder-weekend-work
+[TODAY] No post scheduled for 2026-05-25
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-26 10:00 CT
+═══════════════════════════════════════
+[CATCH-UP] No post scheduled for 2026-05-25
+[TODAY] No post scheduled for 2026-05-26
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-26 11:30 CT
+═══════════════════════════════════════
+[CATCH-UP] No post scheduled for 2026-05-25
+[TODAY] No post scheduled for 2026-05-26
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-26 14:00 CT
+═══════════════════════════════════════
+[CATCH-UP] No post scheduled for 2026-05-25
+[TODAY] No post scheduled for 2026-05-26
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-27 10:00 CT
+═══════════════════════════════════════
+[CATCH-UP] No post scheduled for 2026-05-26
+[TODAY] No post scheduled for 2026-05-27
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-27 11:30 CT
+═══════════════════════════════════════
+[CATCH-UP] No post scheduled for 2026-05-26
+[TODAY] No post scheduled for 2026-05-27
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-27 14:00 CT
+═══════════════════════════════════════
+[CATCH-UP] No post scheduled for 2026-05-26
+[TODAY] No post scheduled for 2026-05-27
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-28 10:00 CT
+═══════════════════════════════════════
+[CATCH-UP] No post scheduled for 2026-05-27
+[TODAY] Image missing: /Users/lythelkour/.openclaw/workspace/uplink-social/rendered/authority-kumi-meeting.png
+
+FAILURES: 1 — will retry on next heartbeat or cron run
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-28 11:30 CT
+═══════════════════════════════════════
+[CATCH-UP] No post scheduled for 2026-05-27
+[TODAY] Already posted: authority-kumi-meeting
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-28 14:00 CT
+═══════════════════════════════════════
+[CATCH-UP] No post scheduled for 2026-05-27
+[TODAY] Already posted: authority-kumi-meeting
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-29 10:00 CT
+═══════════════════════════════════════
+[CATCH-UP] Already posted: authority-kumi-meeting
+[TODAY] Already posted: educational-lookalike-audiences
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-29 11:30 CT
+═══════════════════════════════════════
+[CATCH-UP] Already posted: authority-kumi-meeting
+[TODAY] Already posted: educational-lookalike-audiences
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-29 14:00 CT
+═══════════════════════════════════════
+[CATCH-UP] Already posted: authority-kumi-meeting
+[TODAY] Already posted: educational-lookalike-audiences
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-30 10:00 CT
+═══════════════════════════════════════
+[CATCH-UP] Already posted: educational-lookalike-audiences
+[TODAY] Image missing: /Users/lythelkour/.openclaw/workspace/uplink-social/rendered/proof-nightlife-sellout.png
+
+FAILURES: 1 — will retry on next heartbeat or cron run
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-30 11:30 CT
+═══════════════════════════════════════
+[CATCH-UP] Already posted: educational-lookalike-audiences
+[TODAY] Image missing: /Users/lythelkour/.openclaw/workspace/uplink-social/rendered/proof-nightlife-sellout.png
+
+FAILURES: 1 — will retry on next heartbeat or cron run
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-30 14:00 CT
+═══════════════════════════════════════
+[CATCH-UP] Already posted: educational-lookalike-audiences
+[TODAY] Already posted: proof-nightlife-sellout
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-31 10:00 CT
+═══════════════════════════════════════
+[CATCH-UP] Already posted: proof-nightlife-sellout
+[TODAY] No post scheduled for 2026-05-31
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-31 11:30 CT
+═══════════════════════════════════════
+[CATCH-UP] Already posted: proof-nightlife-sellout
+[TODAY] No post scheduled for 2026-05-31
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-05-31 14:00 CT
+═══════════════════════════════════════
+[CATCH-UP] Already posted: proof-nightlife-sellout
+[TODAY] No post scheduled for 2026-05-31
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-06-01 10:00 CT
+═══════════════════════════════════════
+[CATCH-UP] No post scheduled for 2026-05-31
+[TODAY] Publishing: brand-consistency
+  Attempt 1/3...
+  FB posted: 370581009471920_122189488706392554
+  IG posted: 18084551789428711
+[TODAY] DONE: brand-consistency
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-06-01 11:30 CT
+═══════════════════════════════════════
+[CATCH-UP] No post scheduled for 2026-05-31
+[TODAY] Already posted: brand-consistency
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-06-01 14:00 CT
+═══════════════════════════════════════
+[CATCH-UP] No post scheduled for 2026-05-31
+[TODAY] Already posted: brand-consistency
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-06-02 10:00 CT
+═══════════════════════════════════════
+[CATCH-UP] Already posted: brand-consistency
+[TODAY] Publishing: cta-free-audit-june
+  Attempt 1/3...
+  FB posted: 370581009471920_122189563658392554
+  IG posted: 18104366699053456
+[TODAY] DONE: cta-free-audit-june
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-06-02 11:30 CT
+═══════════════════════════════════════
+[CATCH-UP] Already posted: brand-consistency
+[TODAY] Already posted: cta-free-audit-june
+
+ALL POSTS HANDLED
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-06-02 14:00 CT
+═══════════════════════════════════════
+[CATCH-UP] Already posted: brand-consistency
+[TODAY] Already posted: cta-free-audit-june
+
+ALL POSTS HANDLED
+/bin/sh: /Users/lythelkour/.openclaw/workspace-main/uplink-social/scripts/publish-daily.sh: No such file or directory
+/bin/sh: /Users/lythelkour/.openclaw/workspace-main/uplink-social/scripts/publish-daily.sh: No such file or directory
+/bin/sh: /Users/lythelkour/.openclaw/workspace-main/uplink-social/scripts/publish-daily.sh: No such file or directory
+/bin/sh: /Users/lythelkour/.openclaw/workspace-main/uplink-social/scripts/publish-daily.sh: No such file or directory
+/bin/sh: /Users/lythelkour/.openclaw/workspace-main/uplink-social/scripts/publish-daily.sh: No such file or directory
+/bin/sh: /Users/lythelkour/.openclaw/workspace-main/uplink-social/scripts/publish-daily.sh: No such file or directory
+═══════════════════════════════════════
+  PUBLISH RUN: 2026-07-01 15:05 CT
+═══════════════════════════════════════
+[TODAY] Posting: bts-creative-process
+[DRY RUN] Would post bts-creative-process with caption: Most agencies start with the design. We start with the offer.
+
+Before we touch a...

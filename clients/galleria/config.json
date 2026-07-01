@@ -1,0 +1,14 @@
+{
+  "client_id": "galleria",
+  "client_name": "Galleria Aesthetics",
+  "service": "meta_ads",
+  "status": "active",
+  "send_window": {
+    "days": ["Mon","Tue","Wed","Thu","Fri"],
+    "start": "08:30",
+    "end": "18:30",
+    "timezone": "America/Chicago"
+  },
+  "allowed_channels": ["email", "sms"],
+  "campaigns": {}
+}

@@ -1,0 +1,340 @@
+[
+  {
+    "name": "Alex Hormozi",
+    "email": "info@acquisition.com",
+    "sent_at": "2026-05-31T14:55:53Z",
+    "status": "sent"
+  },
+  {
+    "name": "Mark Cuban",
+    "email": "mcuban@gmail.com",
+    "sent_at": "2026-06-01T14:00:07Z",
+    "status": "sent"
+  },
+  {
+    "name": "Bun B",
+    "email": "info@trillburgers.com",
+    "sent_at": "2026-06-01T14:20:05Z",
+    "status": "sent"
+  },
+  {
+    "name": "Antonio Brown",
+    "email": "abdeal@gmail.com",
+    "sent_at": "2026-06-01T14:40:06Z",
+    "status": "sent"
+  },
+  {
+    "name": "Grant Cardone",
+    "email": "info@cardonecapital.com",
+    "sent_at": "2026-06-01T15:00:14Z",
+    "status": "sent"
+  },
+  {
+    "name": "Paul Wall",
+    "email": "info@tvjewelry.com",
+    "sent_at": "2026-06-01T15:20:05Z",
+    "status": "sent"
+  },
+  {
+    "name": "Adin Ross",
+    "email": "business@adin.gg",
+    "sent_at": "2026-06-01T15:40:04Z",
+    "status": "sent"
+  },
+  {
+    "name": "FaZe Adapt",
+    "email": "fazeadaptbusiness@gmail.com",
+    "sent_at": "2026-06-01T16:00:25Z",
+    "status": "sent"
+  },
+  {
+    "name": "Patrick Bet-David",
+    "email": "info@valuetainment.com",
+    "sent_at": "2026-06-01T16:20:04Z",
+    "status": "sent"
+  },
+  {
+    "name": "Shaquille O'Neal",
+    "email": "info@rogersandcowanpmk.com",
+    "sent_at": "2026-06-01T16:40:06Z",
+    "status": "sent"
+  },
+  {
+    "name": "David Dobrik",
+    "email": "business@daviddobrik.com",
+    "sent_at": "2026-06-01T17:00:05Z",
+    "status": "sent"
+  },
+  {
+    "name": "Gary Vaynerchuk",
+    "email": "info@vaynermedia.com",
+    "sent_at": "2026-06-01T17:20:05Z",
+    "status": "bounced",
+    "bounce_reason": "Google Group \u2014 no permission to post, group may be removed",
+    "bounce_confirmed": "2026-06-02"
+  },
+  {
+    "name": "Tai Lopez",
+    "email": "contact@tailopez.com",
+    "sent_at": "2026-06-01T17:40:04Z",
+    "status": "sent"
+  },
+  {
+    "name": "Nick Cannon",
+    "email": "info@ncredibleentertainment.com",
+    "sent_at": "2026-06-01T18:00:10Z",
+    "status": "sent"
+  },
+  {
+    "name": "Jake Paul",
+    "email": "pitch@antifund.vc",
+    "sent_at": "2026-06-01T18:20:10Z",
+    "status": "sent"
+  },
+  {
+    "name": "MrBeast",
+    "email": "business@mrbeast.com",
+    "sent_at": "2026-06-01T18:40:06Z",
+    "status": "sent"
+  },
+  {
+    "name": "Logan Paul",
+    "email": "logan@loganpaul.com",
+    "sent_at": "2026-06-01T19:00:06Z",
+    "status": "sent"
+  },
+  {
+    "name": "Dude Perfect",
+    "email": "info@dudeperfect.com",
+    "sent_at": "2026-06-01T19:20:04Z",
+    "status": "bounced",
+    "bounce_reason": "Address not found \u2014 account does not exist",
+    "bounce_confirmed": "2026-06-02"
+  },
+  {
+    "name": "Kevin Hart",
+    "email": "info@hartbeat.com",
+    "sent_at": "2026-06-01T19:40:04Z",
+    "status": "sent"
+  },
+  {
+    "name": "Ryan Reynolds",
+    "email": "info@maximumeffort.com",
+    "sent_at": "2026-06-01T20:00:05Z",
+    "status": "sent"
+  },
+  {
+    "name": "Lil Baby",
+    "email": "info@qualitycontrolmusic.com",
+    "sent_at": "2026-06-01T20:20:04Z",
+    "status": "sent"
+  },
+  {
+    "name": "Future",
+    "email": "freebandz@gmail.com",
+    "sent_at": "2026-06-01T20:40:04Z",
+    "status": "sent"
+  },
+  {
+    "name": "21 Savage",
+    "email": "info@slaughtergang.com",
+    "sent_at": "2026-06-01T21:00:05Z",
+    "status": "sent"
+  },
+  {
+    "name": "Cardi B",
+    "email": "info@teamcardi.com",
+    "sent_at": "2026-06-01T21:20:05Z",
+    "status": "sent"
+  },
+  {
+    "name": "Post Malone",
+    "email": "info@londonentertainment.com",
+    "sent_at": "2026-06-01T21:40:05Z",
+    "status": "sent"
+  },
+  {
+    "name": "Tyler the Creator",
+    "email": "info@golfwang.com",
+    "sent_at": "2026-06-01T22:00:05Z",
+    "status": "sent"
+  },
+  {
+    "name": "A$AP Rocky",
+    "email": "info@awge.com",
+    "sent_at": "2026-06-01T22:20:04Z",
+    "status": "bounced",
+    "bounce_reason": "Address not found \u2014 account does not exist",
+    "bounce_confirmed": "2026-06-02"
+  },
+  {
+    "name": "YoungBoy Never Broke Again",
+    "email": "info@nevvabrokagain.com",
+    "sent_at": "2026-06-01T22:40:04Z",
+    "status": "bounced",
+    "bounce_reason": "Typo domain \u2014 nevvabrokagain.com does not exist",
+    "bounce_confirmed": "2026-06-02"
+  },
+  {
+    "name": "Floyd Mayweather",
+    "email": "info@mayweatherpromotions.com",
+    "sent_at": "2026-06-02T14:00:04Z",
+    "status": "sent"
+  },
+  {
+    "name": "Emma Chamberlain",
+    "email": "info@chamberlain.coffee",
+    "sent_at": "2026-06-02T14:20:04Z",
+    "status": "sent"
+  },
+  {
+    "name": "Charli D'Amelio",
+    "email": "info@dameliobrands.com",
+    "sent_at": "2026-06-02T14:40:03Z",
+    "status": "sent"
+  },
+  {
+    "name": "Addison Rae",
+    "email": "info@talentxent.com",
+    "sent_at": "2026-06-02T15:00:03Z",
+    "status": "sent"
+  },
+  {
+    "name": "KSI",
+    "email": "info@primehydration.com",
+    "sent_at": "2026-06-02T15:20:03Z",
+    "status": "sent"
+  },
+  {
+    "name": "Pokimane",
+    "email": "info@rts.gg",
+    "sent_at": "2026-06-02T15:40:03Z",
+    "status": "sent"
+  },
+  {
+    "name": "Ninja (Tyler Blevins)",
+    "email": "info@loaded.gg",
+    "sent_at": "2026-06-02T16:00:04Z",
+    "status": "sent"
+  },
+  {
+    "name": "Valkyrae",
+    "email": "info@100thieves.com",
+    "sent_at": "2026-06-02T16:20:04Z",
+    "status": "sent"
+  },
+  {
+    "name": "Robert Kiyosaki",
+    "email": "info@richdad.com",
+    "sent_at": "2026-06-02T16:40:03Z",
+    "status": "sent"
+  },
+  {
+    "name": "Megan Thee Stallion",
+    "email": "info@hotgirlproductions.com",
+    "sent_at": "2026-06-02T17:00:04Z",
+    "status": "sent"
+  },
+  {
+    "name": "J. Prince",
+    "email": "info@rapalotrecords.com",
+    "sent_at": "2026-06-02T17:20:06Z",
+    "status": "sent"
+  },
+  {
+    "name": "Steve Harvey",
+    "email": "info@steveharvey.com",
+    "sent_at": "2026-06-02T17:40:03Z",
+    "status": "sent"
+  },
+  {
+    "name": "Snoop Dogg",
+    "email": "info@snoopdogg.com",
+    "sent_at": "2026-06-02T18:00:04Z",
+    "status": "sent"
+  },
+  {
+    "name": "Ice Cube",
+    "email": "info@bigthree.com",
+    "sent_at": "2026-06-02T18:20:04Z",
+    "status": "sent"
+  },
+  {
+    "name": "Ludacris",
+    "email": "info@disturbingthepeace.com",
+    "sent_at": "2026-06-02T18:40:05Z",
+    "status": "sent"
+  },
+  {
+    "name": "FaZe Rug",
+    "email": "njayaram@excelsm.com",
+    "sent_at": "2026-06-02T19:00:04Z",
+    "status": "sent"
+  },
+  {
+    "name": "Kim Kardashian",
+    "email": "mediainquiries@jenner.com",
+    "sent_at": "2026-06-02T19:20:03Z",
+    "status": "sent"
+  },
+  {
+    "name": "Kanye West",
+    "email": "contact@yeezy.com",
+    "sent_at": "2026-06-02T19:40:05Z",
+    "status": "sent"
+  },
+  {
+    "name": "Tilman Fertitta",
+    "email": "SScheinthal@ldry.com",
+    "sent_at": "2026-06-02T20:00:03Z",
+    "status": "sent"
+  },
+  {
+    "name": "Dwayne Johnson",
+    "email": "info@thegarciaco.com",
+    "sent_at": "2026-06-02T20:20:03Z",
+    "status": "sent"
+  },
+  {
+    "name": "Vin Diesel",
+    "email": "info@onerace.com",
+    "sent_at": "2026-06-02T20:40:05Z",
+    "status": "sent"
+  },
+  {
+    "name": "Will Smith",
+    "email": "info@overbrookent.com",
+    "sent_at": "2026-06-02T21:00:03Z",
+    "status": "sent"
+  },
+  {
+    "name": "Mark Wahlberg",
+    "email": "slevinson@leveragemgt.com",
+    "sent_at": "2026-06-02T21:20:03Z",
+    "status": "sent"
+  },
+  {
+    "name": "Tom Brady",
+    "email": "info@bradybrand.com",
+    "sent_at": "2026-06-02T21:40:03Z",
+    "status": "sent"
+  },
+  {
+    "name": "LeBron James",
+    "email": "info@springhillco.com",
+    "sent_at": "2026-06-02T22:00:04Z",
+    "status": "sent"
+  },
+  {
+    "name": "Drake",
+    "email": "info@october-very-own.com",
+    "sent_at": "2026-06-02T22:20:03Z",
+    "status": "sent"
+  },
+  {
+    "name": "Nicki Minaj",
+    "email": "info@blueprintgroup.com",
+    "sent_at": "2026-06-02T22:40:04Z",
+    "status": "sent"
+  }
+]

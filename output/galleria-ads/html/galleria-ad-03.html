@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1080">
+<title>Galleria Aesthetics - AD 03</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600;700&display=swap');
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  width: 1080px;
+  height: 1080px;
+  overflow: hidden;
+  font-family: 'Inter', sans-serif;
+  background: #f8f4f1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header bar */
+.header {
+  width: 100%;
+  padding: 26px 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #1e2a3a;
+  flex-shrink: 0;
+}
+
+.header-logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 22px;
+  font-weight: 600;
+  color: #fff;
+  letter-spacing: 2px;
+}
+
+.header-logo span {
+  color: #d4a898;
+}
+
+/* Split screen main area */
+.split-main {
+  flex: 1;
+  display: flex;
+  position: relative;
+}
+
+/* Before side */
+.side-before {
+  flex: 1;
+  background: linear-gradient(135deg, #e8e4e0 0%, #d8d0c8 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.side-before::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(255,255,255,0.15) 0%, transparent 100%);
+}
+
+/* After side */
+.side-after {
+  flex: 1;
+  background: linear-gradient(135deg, #f5ede8 0%, #ecd5ca 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.side-after::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(255,255,255,0.2) 0%, transparent 100%);
+}
+
+/* Label */
+.side-label {
+  position: absolute;
+  top: 28px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+  z-index: 5;
+}
+
+.side-before .side-label {
+  color: #888;
+}
+
+.side-after .side-label {
+  color: #c9816a;
+}
+
+/* Lips SVG illustration */
+.lips-wrap {
+  position: relative;
+  z-index: 2;
+}
+
+/* Before lips - slightly thinner, muted */
+.lips-before svg {
+  width: 260px;
+  height: 160px;
+  opacity: 0.75;
+}
+
+/* After lips - fuller, vibrant */
+.lips-after svg {
+  width: 310px;
+  height: 195px;
+}
+
+/* Center divider */
+.center-divider {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 56px;
+  background: #f8f4f1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  box-shadow: 0 0 24px rgba(0,0,0,0.06);
+}
+
+.divider-logo-vert {
+  font-family: 'Playfair Display', serif;
+  font-size: 11px;
+  font-weight: 600;
+  color: #1e2a3a;
+  letter-spacing: 2px;
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+  transform: rotate(180deg);
+  line-height: 1.4;
+}
+
+.divider-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #c9a28a;
+  margin: 12px 0;
+  flex-shrink: 0;
+}
+
+/* Bottom strip */
+.bottom-strip {
+  background: #fff;
+  padding: 20px 60px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  border-top: 1px solid #ece5de;
+  flex-shrink: 0;
+}
+
+.caption {
+  font-family: 'Playfair Display', serif;
+  font-size: 20px;
+  font-style: italic;
+  color: #2d2420;
+  letter-spacing: 0.5px;
+  text-align: center;
+}
+
+.cta-strip {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.cta-text {
+  font-size: 14px;
+  font-weight: 600;
+  color: #1e2a3a;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.cta-arrow {
+  font-size: 18px;
+  color: #c9a28a;
+}
+
+.cta-phone {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1e2a3a;
+  letter-spacing: 1px;
+}
+
+/* Decorative corner dots */
+.corner-dots {
+  position: absolute;
+  bottom: 24px;
+  right: 24px;
+  display: grid;
+  grid-template-columns: repeat(4, 5px);
+  gap: 5px;
+  z-index: 3;
+  opacity: 0.3;
+}
+.dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #c9a28a;
+}
+</style>
+</head>
+<body>
+  <div class="header">
+    <div class="header-logo">Galleria <span>Aesthetics</span></div>
+  </div>
+
+  <div class="split-main">
+
+    <!-- BEFORE side -->
+    <div class="side-before">
+      <div class="side-label">Before</div>
+      <div class="lips-wrap lips-before">
+        <svg viewBox="0 0 260 160" xmlns="http://www.w3.org/2000/svg">
+          <!-- Upper lip - thinner, muted -->
+          <path d="M30,80 Q65,60 90,68 Q110,74 130,70 Q150,74 170,68 Q195,60 230,80
+                   Q215,72 190,75 Q160,78 130,76 Q100,78 70,75 Q45,72 30,80 Z"
+                fill="#c4a898" opacity="0.8"/>
+          <!-- Cupid's bow detail -->
+          <path d="M90,68 Q110,60 130,62 Q150,60 170,68"
+                fill="none" stroke="#b89080" stroke-width="1.5" opacity="0.6"/>
+          <!-- Lower lip - thinner -->
+          <path d="M30,80 Q65,105 130,108 Q195,105 230,80 Q215,88 190,93 Q160,98 130,99 Q100,98 70,93 Q45,88 30,80 Z"
+                fill="#d4b4a8" opacity="0.85"/>
+          <!-- Highlight -->
+          <ellipse cx="130" cy="93" rx="45" ry="10" fill="rgba(255,255,255,0.18)"/>
+          <!-- Center line -->
+          <path d="M30,80 Q80,82 130,80 Q180,78 230,80"
+                fill="none" stroke="#a08070" stroke-width="1.5" opacity="0.5"/>
+        </svg>
+      </div>
+    </div>
+
+    <!-- Center divider -->
+    <div class="center-divider">
+      <div class="divider-dot"></div>
+      <div class="divider-logo-vert">GALLERIA</div>
+      <div class="divider-dot"></div>
+    </div>
+
+    <!-- AFTER side -->
+    <div class="side-after">
+      <div class="side-label">After</div>
+      <div class="lips-wrap lips-after">
+        <svg viewBox="0 0 310 195" xmlns="http://www.w3.org/2000/svg">
+          <!-- Upper lip - fuller, more defined -->
+          <path d="M25,97 Q70,68 105,78 Q130,86 155,82 Q180,86 205,78 Q240,68 285,97
+                   Q268,86 240,89 Q205,92 155,90 Q105,92 70,89 Q42,86 25,97 Z"
+                fill="#d4826a"/>
+          <!-- Cupid's bow - more pronounced -->
+          <path d="M105,78 Q130,66 155,68 Q180,66 205,78"
+                fill="none" stroke="#c07060" stroke-width="2" opacity="0.7"/>
+          <!-- Lower lip - fuller, plump -->
+          <path d="M25,97 Q70,130 155,136 Q240,130 285,97 Q265,112 235,120 Q200,128 155,130 Q110,128 75,120 Q45,112 25,97 Z"
+                fill="#e09a84"/>
+          <!-- Highlight - more pronounced -->
+          <ellipse cx="155" cy="118" rx="55" ry="13" fill="rgba(255,255,255,0.28)"/>
+          <ellipse cx="140" cy="112" rx="22" ry="6" fill="rgba(255,255,255,0.18)"/>
+          <!-- Center crease -->
+          <path d="M25,97 Q90,100 155,98 Q220,96 285,97"
+                fill="none" stroke="#c07a68" stroke-width="2" opacity="0.5"/>
+          <!-- Outer glow -->
+          <path d="M25,97 Q70,68 105,78 Q130,86 155,82 Q180,86 205,78 Q240,68 285,97 Q240,130 155,136 Q70,130 25,97 Z"
+                fill="none" stroke="#d4826a" stroke-width="3" opacity="0.2"/>
+        </svg>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="bottom-strip">
+    <div class="caption">Lip Filler Results — Natural, Balanced, Beautiful</div>
+    <div class="cta-strip">
+      <span class="cta-text">Book your free consultation</span>
+      <span class="cta-arrow">→</span>
+      <span class="cta-phone">713-552-1112</span>
+    </div>
+  </div>
+</body>
+</html>

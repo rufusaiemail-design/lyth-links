@@ -1,0 +1,41 @@
+{
+  "client_name": "The Shop Houston",
+  "customer_id": "3701676633",
+  "login_customer_id": "PENDING_MCC_ID",
+  "campaign_ids": ["23898951075"],
+  "ad_group_ids": ["195802883494"],
+  "mode": "read_only",
+  "dry_run_default": true,
+  "allowed_actions": [
+    "pull_campaign_performance",
+    "pull_keyword_performance",
+    "pull_search_terms",
+    "pull_conversion_data",
+    "pull_spend_cpc_cpa_ctr",
+    "recommend_changes",
+    "draft_negative_keywords",
+    "draft_bid_budget_changes",
+    "draft_search_term_exclusions",
+    "draft_keyword_additions"
+  ],
+  "require_approval_before": [
+    "apply_negative_keywords",
+    "apply_bid_changes",
+    "apply_budget_changes",
+    "apply_keyword_additions",
+    "apply_keyword_pauses",
+    "apply_ad_changes"
+  ],
+  "geo_expansion_plan": {
+    "current": "Houston city (presence only)",
+    "trigger": "Less than 2 conversions/week at week 2-4",
+    "expansion_zips": {
+      "Katy": ["77449","77450","77494"],
+      "Spring": ["77373","77379","77388"],
+      "Friendswood": ["77546"],
+      "Pearland": ["77581","77584"],
+      "Sugar Land": ["77478","77479"]
+    }
+  },
+  "notes": "Credentials pending. Set GADS_* env vars and update login_customer_id once MCC is confirmed."
+}

@@ -1,0 +1,30 @@
+{
+  "client_id": "vaughn",
+  "client_name": "The Shop Houston",
+  "contact_name": "Vaughn Simon",
+  "contact_email": "vaughn@theshophouston.com",
+  "contact_phone": null,
+  "business_phone": "(713) 504-8279",
+  "business_url": "https://theshophouston.com",
+  "service": "google_ads",
+  "monthly_budget": 750,
+  "ad_spend_daily": 25,
+  "status": "active_trial",
+  "start_date": "2026-06-02",
+  "send_window": {
+    "days": ["Mon","Tue","Wed","Thu","Fri"],
+    "start": "08:30",
+    "end": "18:30",
+    "timezone": "America/Chicago"
+  },
+  "allowed_channels": ["email"],
+  "campaigns": {
+    "google_ads": {
+      "account_id": "370-167-6633",
+      "campaign_id": "23898951075",
+      "ad_group_id": "195802883494",
+      "campaign_name": "Walnut Blasting - Houston Search",
+      "config_file": "clients/vaughn/google_ads.json"
+    }
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "_schema": "5m_tracker_v1",
+  "_mandate_live": "2026-06-02",
+  "_updated_at": "2026-06-02T02:25:00-05:00",
+  "_description": "$5M by Dec 31 2026 mandate tracker. Updated nightly.",
+
+  "pace": {
+    "mandate_start": "2026-06-02",
+    "mandate_end": "2026-12-31",
+    "days_total": 212,
+    "days_elapsed": 0,
+    "target_total": 5000000,
+    "required_monthly_avg": 717925,
+    "closed_to_date": 0,
+    "committed_signed": 0,
+    "pipeline_over_50pct": 0,
+    "gap_to_today_pace": 0,
+    "gap_delta_from_yesterday": null
+  },
+
+  "route_a_dbf": {
+    "label": "DBF brokerage network",
+    "target": 2500000,
+    "closed": 0,
+    "committed": 0,
+    "pipeline": 0,
+    "buyer_bench_count": 0,
+    "seller_bench_count": 0,
+    "deals_in_progress": [],
+    "next_deal": null,
+    "notes": "Phase 0 mandate day. Bench building starts now."
+  },
+
+  "route_b_uplink": {
+    "label": "Uplink mid-market repositioning",
+    "target": 750000,
+    "closed": 5000,
+    "committed": 0,
+    "pipeline": 0,
+    "mid_market_prospects_in_pipe": 0,
+    "retainer_floor_new": 10000,
+    "next_close_target": null,
+    "notes": "Galleria Aesthetics = $5K MRR (maintain only). Cle Group onboarding = pipeline. Floor raised to $10K/mo. Small retainers not worth the slot."
+  },
+
+  "route_c_lynkdeck": {
+    "label": "LynkDeck ARR + raise/secondary",
+    "target": 1800000,
+    "mrr": 0,
+    "mrr_target_june": 2500,
+    "mrr_target_sept": 50000,
+    "paying_users": 0,
+    "paying_user_target_june": 50,
+    "wedge_vertical": "med_spa",
+    "raise_readiness_step": "pre-deck",
+    "investor_list_count": 0,
+    "notes": "Wedge: med spa. Lyth has domain expertise, Galleria + Cle Group case material. Fastest path to 50 paid pilots."
+  },
+
+  "route_d_wildcard": {
+    "label": "Wildcard liquidity event",
+    "target": 0,
+    "opportunities_this_week": [],
+    "notes": "Monitor daily. Do not chase."
+  },
+
+  "top_decision_waiting": {
+    "description": "Stripe keys + Google Workspace for LynkDeck Phase 2 — blocking payments = blocking Route C MRR = blocking seed pitch story",
+    "cost_of_delay_per_day": 2500,
+    "action_needed_from": "Lyth"
+  },
+
+  "tomorrow_highest_leverage": "Start DBF buyer bench: identify 10 HNW vehicle buyers (Houston/Miami/LA/Dallas/Scottsdale) with proven $500K+ purchase history from public records + DBF lead registry + firecrawl"
+}

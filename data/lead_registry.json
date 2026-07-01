@@ -1,0 +1,86 @@
+{
+  "_schema": "lead_registry_v1",
+  "_updated_at": "2026-07-01T15:48:52-05:00",
+  "_description": "Unified lead queue. Rufus checks this before any outreach. Sources: CSV imports, manual adds.",
+  "lead_sources": {
+    "dbf_exotic": {
+      "file": "dbf/leads-tracker.csv",
+      "vertical": "exotic_vehicles",
+      "campaign": "dbf_sms_outreach",
+      "total_leads": 1165,
+      "status": "wave1_complete_monitoring"
+    },
+    "med_spa": {
+      "file": "med_spa_prospects.csv",
+      "vertical": "med_spa",
+      "campaign": "med_spa_21day",
+      "total_leads": 13,
+      "status": "phase1_sent_followups_due",
+      "last_sent_count": 11,
+      "skip_trace_available": true,
+      "proof_file": "outreach/uplink-outreach-sent-2026-04-28.md",
+      "next_action": "Monitor replies; send follow-up to non-responders via gog/Gmail in send window. Use owner phones only after channel/timing approval.",
+      "strategy": "3_phase",
+      "phases": {
+        "p1": {
+          "channel": "email",
+          "use": "skip_trace_personal_email",
+          "sender": "rufus_gog"
+        },
+        "p2": {
+          "channel": "sms_imessage",
+          "trigger": "3-4 days no response",
+          "sender": "rufus_imsg"
+        },
+        "p3": {
+          "channel": "cold_call",
+          "trigger": "after p2 no response",
+          "caller": "lyth"
+        }
+      },
+      "tracker_file": "data/medspa_phase_tracker.json"
+    },
+    "garage_condo": {
+      "file": "luxury_garage_condo_prospects.csv",
+      "vertical": "luxury_garage",
+      "campaign": "garage_condo_email",
+      "total_leads": 22,
+      "status": "phase1_sent_followups_due",
+      "last_sent_count": 4,
+      "proof_file": "outreach/uplink-outreach-sent-2026-04-28.md",
+      "next_action": "Monitor replies; send follow-up to non-responders via gog/Gmail in send window."
+    },
+    "gtr_personal": {
+      "file": "GTR_leads_final.csv",
+      "vertical": "personal_vehicle",
+      "campaign": "gtr_personal_search",
+      "total_leads": 51,
+      "status": "monitoring_only"
+    },
+    "meta_ad_leads": {
+      "file": "data/meta_meta_leads.json",
+      "vertical": "mixed",
+      "campaign": "meta_lead_forms",
+      "total_leads": null,
+      "status": "active_monitoring"
+    }
+  },
+  "outreach_rules": {
+    "send_window_start": "09:00",
+    "send_window_end": "17:30",
+    "timezone": "America/Chicago",
+    "allowed_days": [
+      "tuesday",
+      "wednesday",
+      "thursday",
+      "friday"
+    ],
+    "weekend_social_only": true,
+    "max_sms_per_day": 20,
+    "max_emails_per_day": 15,
+    "dedup_window_hours": 24,
+    "require_approval_for_new_campaigns": true,
+    "notes": "NO outreach on Mon/Sat/Sun. Tue-Fri 9am-5:30pm CT only. Owner direct contact only \u2014 no front desk / info@ / booking@ unless owner email unavailable."
+  },
+  "do_not_contact": []
+}

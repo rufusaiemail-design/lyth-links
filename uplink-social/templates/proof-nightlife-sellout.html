@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  @import url('https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap');
+  html, body { width: 1080px; height: 1130px; background: #07080a; font-family: 'Inter', sans-serif; color: #f8fafc; overflow: hidden; position: relative; }
+
+  /* Gold light streaks — nightlife stage lighting feel */
+  .streak { position: absolute; height: 2px; border-radius: 2px; opacity: 0.18; }
+  .streak-1 { background: linear-gradient(90deg, transparent, #d4a843, transparent); width: 900px; top: 180px; left: -100px; transform: rotate(-2deg); }
+  .streak-2 { background: linear-gradient(90deg, transparent, #d4a843, transparent); width: 700px; top: 280px; left: 200px; transform: rotate(-2deg); opacity: 0.1; }
+  .streak-3 { background: linear-gradient(90deg, transparent, #d4a843, transparent); width: 1100px; top: 680px; left: -200px; transform: rotate(-2deg); opacity: 0.12; }
+
+  /* Ambient glow */
+  .glow { position: absolute; border-radius: 50%; filter: blur(130px); }
+  .glow-top { width: 500px; height: 300px; background: #d4a843; opacity: 0.06; top: -80px; right: 100px; }
+  .glow-bot { width: 400px; height: 300px; background: #c2853c; opacity: 0.07; bottom: -50px; left: -50px; }
+
+  .container { position: relative; z-index: 2; padding: 80px 80px 0 80px; height: 100%; display: flex; flex-direction: column; }
+
+  /* Eyebrow */
+  .eyebrow { font-size: 13px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: #d4a843; margin-bottom: 40px; }
+
+  /* Hero headline */
+  .hero-label { font-size: 15px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(255,255,255,0.4); margin-bottom: 18px; }
+  .hero-stat { font-family: 'Sora', sans-serif; font-size: 96px; font-weight: 800; line-height: 1; color: #ffffff; margin-bottom: 8px; }
+  .hero-sub { font-family: 'Sora', sans-serif; font-size: 36px; font-weight: 700; color: #d4a843; margin-bottom: 10px; }
+  .hero-detail { font-size: 20px; color: rgba(255,255,255,0.45); font-weight: 500; margin-bottom: 48px; }
+
+  /* Divider */
+  .divider { width: 56px; height: 3px; background: linear-gradient(90deg, #d4a843, rgba(212,168,67,0.2)); border-radius: 2px; margin-bottom: 44px; }
+
+  /* Bullet points */
+  .bullets { display: flex; flex-direction: column; gap: 22px; margin-bottom: auto; }
+  .bullet { display: flex; align-items: flex-start; gap: 18px; }
+  .bullet-arrow { color: #d4a843; font-size: 18px; font-weight: 700; margin-top: 2px; flex-shrink: 0; }
+  .bullet-text { font-size: 21px; color: rgba(255,255,255,0.82); font-weight: 500; line-height: 1.4; }
+
+  /* Footer */
+  .footer-bar { border-top: 1px solid rgba(255,255,255,0.10); padding: 26px 0; margin: 44px 80px 0; display: flex; justify-content: space-between; align-items: center; }
+  .footer-logo { font-family: 'Sora', sans-serif; font-size: 24px; font-weight: 800; color: #ffffff; letter-spacing: 2px; text-transform: uppercase; }
+  .footer-logo span { color: #d4a843; }
+  .footer-right { text-align: right; }
+  .footer-url { font-family: 'Sora', sans-serif; font-size: 19px; font-weight: 700; color: rgba(255,255,255,0.85); }
+  .footer-loc { font-size: 13px; color: rgba(255,255,255,0.4); margin-top: 4px; }
+</style></head>
+<body>
+  <div class="streak streak-1"></div>
+  <div class="streak streak-2"></div>
+  <div class="streak streak-3"></div>
+  <div class="glow glow-top"></div>
+  <div class="glow glow-bot"></div>
+
+  <div class="container">
+    <div class="eyebrow">Uplink Ads — Proof</div>
+
+    <div class="hero-label">Houston Nightlife Venue</div>
+    <div class="hero-stat">SOLD OUT.</div>
+    <div class="hero-sub">Three Consecutive Fridays.</div>
+    <div class="hero-detail">Boosted posts replaced with real strategy.</div>
+
+    <div class="divider"></div>
+
+    <div class="bullets">
+      <div class="bullet">
+        <span class="bullet-arrow">→</span>
+        <span class="bullet-text">Cold traffic vs. warm retargeting — separate campaigns, separate budgets</span>
+      </div>
+      <div class="bullet">
+        <span class="bullet-arrow">→</span>
+        <span class="bullet-text">Venue atmosphere video creative (not static flyers)</span>
+      </div>
+      <div class="bullet">
+        <span class="bullet-arrow">→</span>
+        <span class="bullet-text">Event landing page with direct ticket link — no friction</span>
+      </div>
+    </div>
+
+    <div class="footer-bar">
+      <div class="footer-logo">UPLINK <span>ADS</span></div>
+      <div class="footer-right">
+        <div class="footer-url">uplinkads.com</div>
+        <div class="footer-loc">📍 Houston, TX</div>
+      </div>
+    </div>
+  </div>
+</body></html>

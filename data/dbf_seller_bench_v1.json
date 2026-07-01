@@ -1,0 +1,127 @@
+{
+  "_schema": "dbf_seller_bench_v1",
+  "_created": "2026-06-02",
+  "_note": "Sourced from known dealers, verified P1 seller in DBF lead tracker, and public exotic dealership directory. Confidence=high = verified active dealer or documented inventory source.",
+  "sellers": [
+    {
+      "name": "Moisey Uretsky",
+      "location": "Sunny Isles Beach, FL 33160",
+      "type": "individual_seller",
+      "vehicle": "McLaren P1 2015 — VIN SBM12ABA4FW000204, FL plate SEGGS, 3,500mi",
+      "asking_price": "$1,800,000",
+      "source": "DBF Leads Tracker — active deal already in system",
+      "how_to_reach": "Already in contact via iMessage. Awaiting Lyth's counter-offer.",
+      "contact_angle": "ACTIVE DEAL. Lyth needs to provide counter-offer number. Potential spread TBD based on buyer match.",
+      "confidence": "high",
+      "notes": "PRIORITY. This deal is live right now. Sebastian Robles (Katy TX) and Andrew Frisella are potential buyers. Get Lyth's counter and close."
+    },
+    {
+      "name": "Lamborghini Houston (Sewell)",
+      "location": "Houston, TX",
+      "type": "franchised_dealer",
+      "vehicle": "Lamborghini new + pre-owned trade-ins and consignments",
+      "asking_price": "varies",
+      "source": "Sewell Automotive — known Lamborghini dealer in Houston area",
+      "how_to_reach": "Call sales manager directly. Introduce as exotic vehicle network — ask about consignment program and any off-market trade-ins coming through.",
+      "contact_angle": "Dealers get trade-ins they don't want to wholesale cheap. 'We have a buyer bench for Aventadors and Huracans — do you ever have pre-owned inventory you'd like help moving quickly?'",
+      "confidence": "high",
+      "notes": "Franchise dealers often have motivated sellers (trade-in customers who want fast cash). Relationship = ongoing inventory pipeline."
+    },
+    {
+      "name": "Ferrari of Houston",
+      "location": "Houston, TX",
+      "type": "franchised_dealer",
+      "vehicle": "Ferrari pre-owned trade-ins: SF90, 488, F8, Roma",
+      "asking_price": "varies",
+      "source": "Known Ferrari franchised dealer, Houston market",
+      "how_to_reach": "Pre-owned manager. Same consignment/trade-in pipeline pitch as Lamborghini.",
+      "contact_angle": "Houston has 14 verified SF90 owners within the city. When they upgrade, trade comes through Ferrari of Houston. We want first call.",
+      "confidence": "high",
+      "notes": "SF90 tab in DBF Leads has 14 Houston-area owners. All potential future sellers. Ferrari of Houston is the natural aggregation point."
+    },
+    {
+      "name": "Lamborghini Palm Beach / South Florida network",
+      "location": "Palm Beach / Fort Lauderdale / Miami, FL",
+      "type": "franchised_dealer_network",
+      "vehicle": "Lamborghini Aventador, Huracan, Urus trade-ins",
+      "asking_price": "varies",
+      "source": "DBF Leads sheet shows heavy FL SVJ ownership concentration — 10+ verified FL owners",
+      "how_to_reach": "Lamborghini Palm Beach — contact pre-owned department. Pitch: buyer bench for Aventadors and SVJs in the TX/FL/SC markets.",
+      "contact_angle": "Florida has the second-densest SVJ ownership in the DBF sheet after TX. Dealer relationship here = direct access to motivated sellers.",
+      "confidence": "high",
+      "notes": "Marcos Egipciaco (SW Ranches), Victor Pineda Celis (Fort Lauderdale), Aldira Vucetovic (Fort Lauderdale) — all FL SVJ owners. When they move inventory, this dealer sees it first."
+    },
+    {
+      "name": "duPont REGISTRY dealer network",
+      "location": "National — St. Petersburg FL HQ",
+      "type": "exotic_listing_aggregator",
+      "vehicle": "All exotic/collector vehicles — private seller listings",
+      "asking_price": "varies",
+      "source": "dupontregistry.com — oldest exotic car marketplace, used by HNW private sellers",
+      "how_to_reach": "Monitor daily listings for off-market opportunities matching buyer mandates. Also contact their dealer relations team about referral pipeline.",
+      "contact_angle": "Private sellers on duPont are often motivated. If we identify a match to a buyer mandate before they sell, we can broker without the car ever hitting the open market.",
+      "confidence": "high",
+      "notes": "Monitor listings for: P1, SVJ, Ultimae, SF90, 765LT — all vehicles with active buyers in DBF sheet."
+    },
+    {
+      "name": "Mecum Auctions consignment team",
+      "location": "National — Walworth WI HQ, TX/FL events",
+      "type": "auction_house",
+      "vehicle": "Estate, private party, and dealer consignments — all makes",
+      "asking_price": "varies",
+      "source": "Mecum Auctions — major US collector car auction, holds events in TX and FL",
+      "how_to_reach": "Contact Mecum consignment team. Pitch: we have a vetted buyer bench for specific vehicles — can we preview pre-consignment inventory?",
+      "contact_angle": "Consignors want maximum price; we can often offer faster/private sale above floor price. Pre-auction access = off-market deal = 100% spread retained.",
+      "confidence": "high",
+      "notes": "Sellers consigning to Mecum often don't know private network value. Reach them before auction listing locks in reserve."
+    },
+    {
+      "name": "RAW Exotics (Houston)",
+      "location": "Houston, TX",
+      "type": "independent_exotic_dealer",
+      "vehicle": "Pre-owned exotics — Lamborghini, Ferrari, McLaren, Porsche",
+      "asking_price": "varies",
+      "source": "Known Houston-area independent exotic dealer — smaller than franchise, more flexible on consignment terms",
+      "how_to_reach": "Direct call/visit. Pitch as buyer network partner — they get faster turns, we get first look at inventory.",
+      "contact_angle": "Independent dealers need buyers. We bring buyers, they bring cars. Revenue share or flat referral fee.",
+      "confidence": "medium",
+      "notes": "Verify current inventory and ownership before outreach. Independent dealers move faster than franchises on deals."
+    },
+    {
+      "name": "McGrath Lexus / Auto Group (estate + repo referrals)",
+      "location": "Chicago / IL / national",
+      "type": "repo_estate_referral",
+      "vehicle": "High-value repo and estate vehicles — often exotics held by trusts",
+      "asking_price": "below market (motivated)",
+      "source": "Known that luxury auto groups handle estate and repo liquidation; multiple P1 owners in IL/MO area from DBF sheet",
+      "how_to_reach": "F&I manager or pre-owned director. Pitch: we buy or broker high-value exotics at speed — no auction fees.",
+      "contact_angle": "David Frecka (Ohio P1 owner, age 71) and Kristine Kanze (Chicago P1 owner) — older owners in Midwest. Estate sale risk is real. Position as discreet network for estate-quality exotics.",
+      "confidence": "medium",
+      "notes": "Midwest P1 owners are aging. Estate situations are a real source of motivated sellers at below-market prices."
+    },
+    {
+      "name": "Collecting Cars / Cars & Bids (online consignment)",
+      "location": "Online — UK-founded, US sellers active",
+      "type": "online_auction_consignment",
+      "vehicle": "Collector and enthusiast vehicles — all price ranges but growing hypercar segment",
+      "asking_price": "varies",
+      "source": "collectingcars.com / carsandbids.com — major online platforms with transparent seller relationships",
+      "how_to_reach": "Monitor listings + contact private sellers directly before auction closes. Sellers listed here are actively motivated.",
+      "contact_angle": "Seller is already motivated (they listed publicly). Approach with: 'I have a vetted buyer for this exact car — would you consider a private transaction to avoid the platform fee?'",
+      "confidence": "high",
+      "notes": "Sellers on these platforms pay 5-7% platform fee. Private deal saves them money = makes our margin easier to justify."
+    },
+    {
+      "name": "Jeffrey Lance Soele",
+      "location": "Houston, TX 77005 (Morningside) / San Antonio TX 78258",
+      "type": "individual_seller_prospect",
+      "vehicle": "Lamborghini Aventador SVJ 2021, TX plate DEALMKR",
+      "asking_price": "unknown — not actively selling",
+      "source": "DBF Leads Sheet — Aventador SVJ tab",
+      "how_to_reach": "TLO for phone/email. Age 66. Plate 'DEALMKR' — likely a dealmaker type personality.",
+      "contact_angle": "Age 66 with 'DEALMKR' plate = interesting personality. Seller prospect: 'I have active buyers for SVJs at strong prices — are you open to hearing an offer?' Older owner = potential near-term seller.",
+      "confidence": "high",
+      "notes": "Age 66 with exotic = transition risk. Could be a seller in 12-24 months. Get in front of him now while he's still engaged with the car community."
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  @import url('https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap');
+  html, body { width: 1080px; height: 1130px; background: #070b14; font-family: 'Inter', sans-serif; color: #f8fafc; overflow: hidden; position: relative; }
+  .grid-bg { position: absolute; inset: 0; background-image: linear-gradient(rgba(255,255,255,0.04) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.04) 1px, transparent 1px); background-size: 60px 60px; }
+  .gold-bar { position: absolute; bottom: 0; left: 0; right: 0; height: 4px; background: linear-gradient(90deg, #b8962e, #e8c656, #b8962e); }
+  .container { position: relative; z-index: 1; padding: 72px; height: 100%; display: flex; flex-direction: column; justify-content: space-between; }
+  .eyebrow { font-size: 14px; font-weight: 600; letter-spacing: 0.15em; text-transform: uppercase; color: #e8c656; margin-bottom: 16px; }
+  .headline { font-family: 'Sora', sans-serif; font-size: 56px; font-weight: 800; line-height: 1.1; color: #ffffff; margin-bottom: 16px; }
+  .subtext { font-size: 22px; color: rgba(255,255,255,0.55); margin-bottom: 40px; font-weight: 500; }
+  .divider { width: 60px; height: 3px; background: linear-gradient(90deg, #e8c656, #b8962e); border-radius: 2px; margin-bottom: 32px; }
+  .bullets { display: flex; flex-direction: column; gap: 18px; }
+  .bullet { font-size: 20px; color: rgba(255,255,255,0.8); display: flex; align-items: center; gap: 14px; font-weight: 500; }
+  .bullet-dot { color: #e8c656; font-weight: 700; font-size: 22px; }
+  .footer-bar { position: absolute; bottom: 50px; left: 72px; right: 72px; display: flex; justify-content: space-between; align-items: center; border-top: 1px solid rgba(255,255,255,0.12); padding-top: 24px; }
+  .footer-logo-text { font-family: 'Sora', sans-serif; font-size: 24px; font-weight: 800; color: #ffffff; letter-spacing: 2px; text-transform: uppercase; }
+  .footer-logo-text span { color: #8b5cf6; }
+  .footer-right { text-align: right; }
+  .footer-url { font-family: 'Sora', sans-serif; font-size: 20px; font-weight: 700; color: rgba(255,255,255,0.9); }
+  .footer-loc { font-size: 14px; color: rgba(255,255,255,0.5); margin-top: 4px; }
+</style></head>
+<body>
+  <div class="grid-bg"></div>
+  <div class="gold-bar"></div>
+  <div class="container">
+    <div>
+      <div class="eyebrow">Uplink Ads</div>
+      <div class="headline">CONSISTENCY IS TRUST AT SCALE.</div>
+      <div class="subtext">Inconsistent creative is costing you more than bad targeting.</div>
+      <div class="divider"></div>
+      <div class="bullets">
+        <div class="bullet"><span class="bullet-dot">→</span> Same fonts. Same colors. Same tone.</div>
+        <div class="bullet"><span class="bullet-dot">→</span> Audiences recognize brands before they read copy</div>
+        <div class="bullet"><span class="bullet-dot">→</span> Inconsistency signals unreliability</div>
+        <div class="bullet"><span class="bullet-dot">→</span> Systems beat one-off creative every time</div>
+      </div>
+    </div>
+    <div class="footer-bar">
+      <div class="footer-logo-text">UPLINK <span>ADS</span></div>
+      <div class="footer-right">
+        <div class="footer-url">uplinkads.com</div>
+        <div class="footer-loc">📍 Houston, TX</div>
+      </div>
+    </div>
+  </div>
+</body></html>

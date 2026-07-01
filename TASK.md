@@ -1,66 +1,39 @@
-_Last updated: 2026-05-20 (LynkDeck canonical = Lovable)_
-
-## THIS WEEK: May 18 - May 24
-
-**North Star:** Convert outreach into booked strategy calls. Move stalled drafts to sent or closed.
-
-## NEW PRODUCT — LynkDeck (parallel track)
-
-| Item | Detail |
-|------|--------|
-| Spec | `lynkdeck/BUILD_BRIEF.md`; **Canonical public app:** Lovable export → GitHub `lynkdeck-your-premium-creator-hub` (see `VERCEL_NOT_FOUND_RUNBOOK.md` Path A) |
-| Registry | `client_id: lynkdeck`, `project_id: lynkdeck-saas-app` |
-| Tasks | `lynkdeck-phase-0-lovable` → `phase-1-supabase` → `phase-2-mvp-app` → `phase-3-deploy` in `data/task_registry.json` |
-
-Rufus: execute phases in order; after each phase produce the 11-point summary required in BUILD_BRIEF section 18.
+_Last updated: 2026-07-01 (Wednesday 01:30 PM CT) — auto-reconciled by task-reconciler.py_
 
 ## ACTIVE — Work on these NOW
 
-| # | Task | Status | Next Action | $ Impact |
+| ID | Task | Status | Next Action | $ Impact |
 |---|------|--------|-------------|----------|
-| **0** | **LynkDeck — Vercel serves Lovable GitHub only** | **P0** | **Lyth:** public site = **Lovable →** `rufusaiemail-design/lynkdeck-your-premium-creator-hub` (TanStack). Do **not** point production at workspace `lynkdeck/` Next unless Lyth reverses. Run `lynkdeck/VERCEL_NOT_FOUND_RUNBOOK.md` **Path A**; Vercel Git integration + framework preset match that repo; `curl` proof on `www` | **High** |
-| 1 | DBF Wave 3 Day-7 follow-ups | Ready — send Tue May 19 | 8 SVJ owner texts drafted (dbf/wave3-day7-followups-2026-05-19.json) — needs Lyth approval before send | High |
-| 2 | Med Spa Day-7 Wave-2 (13 drafts) | Staged in Gmail since May 14 | 1 week old — confirm with Lyth whether still valid to send or rebuild | High |
-| 3 | P1-personal 14 drafts | Staged in Gmail since May 13 | Window passed — confirm with Lyth: send as-is, revise, or kill | High |
-| 4 | Uplink FB/IG daily post | Active | week-may18-batch.json created, all 7 images rendered, cron fires 10 AM daily | Medium |
-| 5 | Fix uplinkads.com Cloudflare SPA routing | Broken | strategy.html inaccessible via SPA routing — fix before GAS webhook matters | Medium |
-| 6 | Fix digitalbarnfinds.co Gmail OAuth | Blocked — Lyth needed | Token expired, inbox unmonitored — need info@digitalbarnfinds.co password | Medium |
+| `5m-route-a-dbf-buyer-bench` | **Build DBF HNW buyer bench — 50 verified buyers** | Active | Source 10 buyers by tomorrow (Jun 3): Houston/Miami/LA/Dallas/Scottsdale. Criteria: proven $500K+ vehicle purchase history. Sources: DBF lead registry, public records, firecrawl, exotic car forums, Barrett-Jackson/Bring-a-Trailer buyer lists. | — |
+| `5m-route-a-dbf-seller-bench` | **Build DBF seller bench — 30 dealers/estate/repo specialists** | Active | Source 10 sellers by tomorrow: dealers (Lamborghini, Ferrari, Rolls dealers TX/FL/CA), repo specialists, estate liquidators, F&I managers with exotic inventory, divorce attorneys with vehicle cases. | — |
+| `5m-route-b-midmarket-prospect-list` | **Build Uplink mid-market prospect list — 30 PE/franchise targets** | Active | Source 10 prospects by tomorrow: TX/LA med spa chains, restaurant groups, dental DSOs, auto-service franchisees. Must be PE-backed or franchise-group (multi-location). Floor $10K/mo 6-mo min. | — |
+| `5m-route-c-lynkdeck-wedge-pivot` | **LynkDeck wedge vertical pivot to med spa** | Active | Rebuild homepage + onboarding around med spa vertical. Galleria Aesthetics + Cle Group = immediate case material. Target 50 paid pilots @ $50/mo by June 30. | — |
+| `5m-route-c-raise-prep` | **LynkDeck raise prep — deck + data room + 30 investors** | Active | Start deck outline + data room skeleton. Investor list: 30 targets (warm intros > cold). Pull from Lyth's personal network first. | — |
+| `galleria-maintain` | **Galleria Aesthetics — maintain, do not expand** | Active | Monthly reporting, campaign monitoring. No new creative builds unless they're referencing for mid-market pitch. | — |
 
-## QUEUED — Ready when unblocked
+## QUEUED / BLOCKED
 
-| # | Task | Blocker | $ Impact |
-|---|------|---------|----------|
-| 7 | Paul Richard Electric website | Awaiting Lyth approval on final deploy | Medium |
-| 8 | CutPayroll deployment | Need hosting creds from Lyth | Medium |
-| 9 | Med Spa Phase 3 cold calls | Lyth to call non-responders after P2 SMS | High |
-| 10 | Huy (+18325702053) SVJ recovery | Lyth to decide: include in Day-7 or hold | Medium |
-
-## BACKGROUND — Keep running
-
-- Social content pipeline (scheduled through Jun 3, all images rendered)
-- GHL workflows (bookings/reminders active)
-- System health monitoring (auto via heartbeat)
-- Lead response monitoring (check 11 AM / 4 PM daily)
-
-## COMPLETED (Last Week May 11-17)
-
-- Social: 7/7 posts published FB+IG — perfect week again
-- DBF Wave 3 Day-7 follow-up drafts built (8 texts, May 17) — ready for May 19 send
-- week-may18-batch.json created, all 7 images confirmed rendered (May 18)
-- Systems cleanup: heartbeat interval set to 4h, cron delivery modes corrected, OpenClaw session spam fixed
-
-## FAILURES TO FIX
-
-1. **LynkDeck public site** — `www.lynkdeck.com` / `lynkdeck.vercel.app` return Vercel `NOT_FOUND` at edge (TanStack Start + Nitro output routing). Runbook: `lynkdeck/VERCEL_NOT_FOUND_RUNBOOK.md`. Do not claim “live” until `curl` shows 200.
-2. **Outreach approval backlog** — 13 Day-7 Wave-2 + 14 P1-personal drafts have sat unsent for 5-7 days. No Lyth approval received. Need resolution this week or kill the drafts.
-3. **uplinkads.com strategy page** — Cloudflare/React SPA routing conflict; strategy.html inaccessible, GAS webhook broken
-4. **digitalbarnfinds.co Gmail OAuth** — token expired since ~May 10; inbox completely unmonitored since then
-5. **Zero outreach responses** — 29 DBF contacts + 30+ med spa contacts, 0 replies. Consider copy/approach review.
+| ID | Task | Status | Next Action | $ Impact |
+|---|------|--------|-------------|----------|
+| `lynkdeck-phase-2-mvp-app` | **LynkDeck Phase 2 — Stripe + Google Workspace** | BLOCKED — Stripe keys + Google Workspace from Lyth | Lyth provides Stripe keys + Google Workspace credentials. Route C MRR cannot start without this. | — |
+| `5m-route-b-vaughn-simon` | **Vaughn Simon (The Shop Houston) — close or assess fit** | BLOCKED — Lyth approval to send. Also: verify Vaughn's deal size before prioritizing. | Assess deal size before sending. If Vaughn is < $10K/mo potential, send brief friendly reply but do not invest full onboarding effort. Draft at outreach/vaughn-simon-theshop-reply.md. | — |
+| `fix-dbf-gmail-oauth` | **Fix digitalbarnfinds.co Gmail OAuth** | BLOCKED — digitalbarnfinds.co password from Lyth | Need digitalbarnfinds.co password from Lyth. DBF inbox unmonitored = missing buyer/seller inbound = Route A risk. | — |
+| `deploy-paul-richard` | **Paul Richard Electric website** | BLOCKED — Needs GitHub repo URL or direct GitHub repo creation access; do not reference Netlify as the primary path. | Use GitHub+Vercel flow: rufus-ops.sh init paul-richard-electric <github-url>, then connect Vercel and push. | — |
+| `cle-group-onboard` | **Cle Group onboarding — $12K/mo 5 venues** | Removed | Close this. $12K/mo = Route B. Check status in client registry and advance. | — |
+| `fix-uplinkads-spa-routing` | **Fix uplinkads.com Cloudflare SPA routing** | Deferred_For_5M_Mandate | — | — |
+| `uplink-social-daily-posts` | **Uplink FB/IG daily social posts** | Deferred_For_5M_Mandate | — | — |
+| `med-spa-outreach` | **Med spa cold outreach ($1-3K/mo retainer)** | Active_Followup | Monitor replies; send Day 7 follow-up to non-responders during send window using gog/Gmail. | — |
+| `med-spa-wave2-outreach` | **Med Spa Wave 2 outreach (13 prospects)** | Deferred_For_5M_Mandate | — | — |
+| `garage-condo-outreach` | **Garage condo email outreach** | Active_Followup | Monitor replies; send Day 7 follow-up to non-responders during send window using gog/Gmail. | — |
+| `dbf-wave2-prep` | **DBF Wave 3 Day-7 SVJ follow-ups (8 staged texts)** | Deferred_For_5M_Mandate | — | — |
+| `june-content-batch` | **Build June content batch (Jun 4-10)** | Deferred_For_5M_Mandate | — | — |
+| `cutpayroll-deployment` | **CutPayroll deployment** | Deferred_For_5M_Mandate | — | — |
+| `nonas-demo-site` | **Nona's Italian Grill demo site review + pitch** | Deferred_For_5M_Mandate | — | — |
+| `openclaw-agent-outreach` | **OpenClaw Agent prospect outreach (A-List sheet)** | Deferred_For_5M_Mandate | — | — |
 
 ## METRICS
 
-- Outreach responses to date: 0 email/SMS (all campaigns)
-- DBF Wave 3 responses: Huy (engaged, pending Lyth decision), Christopher (burned), Donald (declined) — 3/10 replied, 0 deals
-- Med spa prospects in pipeline: 30 total
-- Social posts published: 7/7 last week (42 consecutive days streak on track)
-- DBF SVJ prospects contacted: Wave 1 (20) + Wave 2 (9) + Wave 3 (10) = 39 total sent
+- Active tasks: 6 (0 stale)
+- Queued/blocked: 15
+- Completed (7d): 0
+- Reconciled: 2026-07-01

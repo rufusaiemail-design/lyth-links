@@ -1,0 +1,34 @@
+Missing required option: --to
+[Tue May 12 08:30:01 CDT 2026] FAILED to send Day 12
+Missing required option: --to
+[Wed May 13 08:30:00 CDT 2026] FAILED to send Day 13
+Missing required option: --to
+[Thu May 14 08:30:00 CDT 2026] FAILED to send Day 14
+Missing required option: --to
+[Fri May 15 08:30:00 CDT 2026] FAILED to send Day 15
+Missing required option: --to
+[Mon May 18 08:30:01 CDT 2026] FAILED to send Day 18
+Missing required option: --to
+[Tue May 19 08:30:00 CDT 2026] FAILED to send Day 19
+Missing required option: --to
+[Wed May 20 08:30:01 CDT 2026] FAILED to send Day 20
+Missing required option: --to
+[Thu May 21 08:30:00 CDT 2026] FAILED to send Day 21
+Missing required option: --to
+[Fri May 22 08:30:00 CDT 2026] FAILED to send Day 22
+Missing required option: --to
+[Mon May 25 08:30:00 CDT 2026] FAILED to send Day 25
+Missing required option: --to
+[Tue May 26 08:30:01 CDT 2026] FAILED to send Day 26
+Missing required option: --to
+[Wed May 27 08:30:00 CDT 2026] FAILED to send Day 27
+Missing required option: --to
+[Thu May 28 08:30:00 CDT 2026] FAILED to send Day 28
+Missing required option: --to
+[Fri May 29 08:30:00 CDT 2026] FAILED to send Day 29
+Missing required option: --to
+[Mon Jun  1 08:30:00 CDT 2026] FAILED to send Day 2
+Missing required option: --to
+[Tue Jun  2 08:30:00 CDT 2026] FAILED to send Day 3
+/bin/sh: /Users/lythelkour/.openclaw/workspace-main/scripts/send-daily-video-idea.sh: No such file or directory
+/bin/sh: /Users/lythelkour/.openclaw/workspace-main/scripts/send-daily-video-idea.sh: No such file or directory

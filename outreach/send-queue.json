@@ -1,0 +1,512 @@
+{
+  "sendable": [
+    {
+      "name": "Alex Hormozi",
+      "email": "info@acquisition.com",
+      "warmth": 5,
+      "batch": 1
+    },
+    {
+      "name": "Mark Cuban",
+      "email": "mcuban@gmail.com",
+      "warmth": 5,
+      "batch": 1
+    },
+    {
+      "name": "Bun B",
+      "email": "info@trillburgers.com",
+      "warmth": 5,
+      "batch": 1
+    },
+    {
+      "name": "Antonio Brown",
+      "email": "abdeal@gmail.com",
+      "warmth": 5,
+      "batch": 1
+    },
+    {
+      "name": "Grant Cardone",
+      "email": "info@cardonecapital.com",
+      "warmth": 5,
+      "batch": 1
+    },
+    {
+      "name": "Paul Wall",
+      "email": "info@tvjewelry.com",
+      "warmth": 5,
+      "batch": 2
+    },
+    {
+      "name": "Adin Ross",
+      "email": "business@adin.gg",
+      "warmth": 4,
+      "batch": 1
+    },
+    {
+      "name": "FaZe Adapt",
+      "email": "fazeadaptbusiness@gmail.com",
+      "warmth": 4,
+      "batch": 1
+    },
+    {
+      "name": "Patrick Bet-David",
+      "email": "info@valuetainment.com",
+      "warmth": 4,
+      "batch": 1
+    },
+    {
+      "name": "Shaquille O'Neal",
+      "email": "info@rogersandcowanpmk.com",
+      "warmth": 4,
+      "batch": 2
+    },
+    {
+      "name": "David Dobrik",
+      "email": "business@daviddobrik.com",
+      "warmth": 4,
+      "batch": 2
+    },
+    {
+      "name": "Gary Vaynerchuk",
+      "email": "info@vaynermedia.com",
+      "warmth": 4,
+      "batch": 2
+    },
+    {
+      "name": "Tai Lopez",
+      "email": "contact@tailopez.com",
+      "warmth": 4,
+      "batch": 2
+    },
+    {
+      "name": "Nick Cannon",
+      "email": "info@ncredibleentertainment.com",
+      "warmth": 4,
+      "batch": 2
+    },
+    {
+      "name": "Jake Paul",
+      "email": "pitch@antifund.vc",
+      "warmth": 3,
+      "batch": 1
+    },
+    {
+      "name": "MrBeast",
+      "email": "business@mrbeast.com",
+      "warmth": 3,
+      "batch": 1
+    },
+    {
+      "name": "Logan Paul",
+      "email": "logan@loganpaul.com",
+      "warmth": 3,
+      "batch": 1
+    },
+    {
+      "name": "Dude Perfect",
+      "email": "info@dudeperfect.com",
+      "warmth": 3,
+      "batch": 1
+    },
+    {
+      "name": "Kevin Hart",
+      "email": "info@hartbeat.com",
+      "warmth": 3,
+      "batch": 2
+    },
+    {
+      "name": "Ryan Reynolds",
+      "email": "info@maximumeffort.com",
+      "warmth": 3,
+      "batch": 2
+    },
+    {
+      "name": "Lil Baby",
+      "email": "info@qualitycontrolmusic.com",
+      "warmth": 3,
+      "batch": 2
+    },
+    {
+      "name": "Future",
+      "email": "freebandz@gmail.com",
+      "warmth": 3,
+      "batch": 2
+    },
+    {
+      "name": "21 Savage",
+      "email": "info@slaughtergang.com",
+      "warmth": 3,
+      "batch": 2
+    },
+    {
+      "name": "Cardi B",
+      "email": "info@teamcardi.com",
+      "warmth": 3,
+      "batch": 2
+    },
+    {
+      "name": "Post Malone",
+      "email": "info@londonentertainment.com",
+      "warmth": 3,
+      "batch": 2
+    },
+    {
+      "name": "Tyler the Creator",
+      "email": "info@golfwang.com",
+      "warmth": 3,
+      "batch": 2
+    },
+    {
+      "name": "A$AP Rocky",
+      "email": "info@awge.com",
+      "warmth": 3,
+      "batch": 2
+    },
+    {
+      "name": "YoungBoy Never Broke Again",
+      "email": "info@nevvabrokagain.com",
+      "warmth": 3,
+      "batch": 2
+    },
+    {
+      "name": "Floyd Mayweather",
+      "email": "info@mayweatherpromotions.com",
+      "warmth": 3,
+      "batch": 2
+    },
+    {
+      "name": "Emma Chamberlain",
+      "email": "info@chamberlain.coffee",
+      "warmth": 3,
+      "batch": 2
+    },
+    {
+      "name": "Charli D'Amelio",
+      "email": "info@dameliobrands.com",
+      "warmth": 3,
+      "batch": 2
+    },
+    {
+      "name": "Addison Rae",
+      "email": "info@talentxent.com",
+      "warmth": 3,
+      "batch": 2
+    },
+    {
+      "name": "KSI",
+      "email": "info@primehydration.com",
+      "warmth": 3,
+      "batch": 2
+    },
+    {
+      "name": "Pokimane",
+      "email": "info@rts.gg",
+      "warmth": 3,
+      "batch": 2
+    },
+    {
+      "name": "Ninja (Tyler Blevins)",
+      "email": "info@loaded.gg",
+      "warmth": 3,
+      "batch": 2
+    },
+    {
+      "name": "Valkyrae",
+      "email": "info@100thieves.com",
+      "warmth": 3,
+      "batch": 2
+    },
+    {
+      "name": "Robert Kiyosaki",
+      "email": "info@richdad.com",
+      "warmth": 3,
+      "batch": 2
+    },
+    {
+      "name": "Megan Thee Stallion",
+      "email": "info@hotgirlproductions.com",
+      "warmth": 3,
+      "batch": 2
+    },
+    {
+      "name": "J. Prince",
+      "email": "info@rapalotrecords.com",
+      "warmth": 3,
+      "batch": 2
+    },
+    {
+      "name": "Steve Harvey",
+      "email": "info@steveharvey.com",
+      "warmth": 3,
+      "batch": 2
+    },
+    {
+      "name": "Snoop Dogg",
+      "email": "info@snoopdogg.com",
+      "warmth": 3,
+      "batch": 2
+    },
+    {
+      "name": "Ice Cube",
+      "email": "info@bigthree.com",
+      "warmth": 3,
+      "batch": 2
+    },
+    {
+      "name": "Ludacris",
+      "email": "info@disturbingthepeace.com",
+      "warmth": 3,
+      "batch": 2
+    },
+    {
+      "name": "FaZe Rug",
+      "email": "njayaram@excelsm.com",
+      "warmth": 2,
+      "batch": 1
+    },
+    {
+      "name": "Kim Kardashian",
+      "email": "mediainquiries@jenner.com",
+      "warmth": 2,
+      "batch": 1
+    },
+    {
+      "name": "Kanye West",
+      "email": "contact@yeezy.com",
+      "warmth": 2,
+      "batch": 1
+    },
+    {
+      "name": "Tilman Fertitta",
+      "email": "SScheinthal@ldry.com",
+      "warmth": 2,
+      "batch": 1
+    },
+    {
+      "name": "Dwayne Johnson",
+      "email": "info@thegarciaco.com",
+      "warmth": 2,
+      "batch": 2
+    },
+    {
+      "name": "Vin Diesel",
+      "email": "info@onerace.com",
+      "warmth": 2,
+      "batch": 2
+    },
+    {
+      "name": "Will Smith",
+      "email": "info@overbrookent.com",
+      "warmth": 2,
+      "batch": 2
+    },
+    {
+      "name": "Mark Wahlberg",
+      "email": "slevinson@leveragemgt.com",
+      "warmth": 2,
+      "batch": 2
+    },
+    {
+      "name": "Tom Brady",
+      "email": "info@bradybrand.com",
+      "warmth": 2,
+      "batch": 2
+    },
+    {
+      "name": "LeBron James",
+      "email": "info@springhillco.com",
+      "warmth": 2,
+      "batch": 2
+    },
+    {
+      "name": "Drake",
+      "email": "info@october-very-own.com",
+      "warmth": 2,
+      "batch": 2
+    },
+    {
+      "name": "Nicki Minaj",
+      "email": "info@blueprintgroup.com",
+      "warmth": 2,
+      "batch": 2
+    },
+    {
+      "name": "The Weeknd",
+      "email": "info@salxco.com",
+      "warmth": 2,
+      "batch": 2
+    },
+    {
+      "name": "Steph Curry",
+      "email": "info@sc30.com",
+      "warmth": 2,
+      "batch": 2
+    },
+    {
+      "name": "Kevin Durant",
+      "email": "info@boardroom.tv",
+      "warmth": 2,
+      "batch": 2
+    },
+    {
+      "name": "Canelo Alvarez",
+      "email": "info@canelopromotions.com",
+      "warmth": 2,
+      "batch": 2
+    },
+    {
+      "name": "Conor McGregor",
+      "email": "info@paradigmsports.com",
+      "warmth": 2,
+      "batch": 2
+    },
+    {
+      "name": "Serena Williams",
+      "email": "info@serenaventures.com",
+      "warmth": 2,
+      "batch": 2
+    },
+    {
+      "name": "Tony Robbins",
+      "email": "info@tonyrobbins.com",
+      "warmth": 2,
+      "batch": 2
+    },
+    {
+      "name": "Robert Beren",
+      "email": "info@berencorporation.com",
+      "warmth": 2,
+      "batch": 2
+    },
+    {
+      "name": "Jay-Z",
+      "email": "info@rocnation.com",
+      "warmth": 1,
+      "batch": 2
+    },
+    {
+      "name": "Cristiano Ronaldo",
+      "email": "info@gestifute.com",
+      "warmth": 1,
+      "batch": 2
+    },
+    {
+      "name": "Walton Family (Sam Walton Heirs)",
+      "email": "info@waltonfamilyfoundation.org",
+      "warmth": 1,
+      "batch": 2
+    }
+  ],
+  "needs_manual": [
+    {
+      "name": "Justin Bieber",
+      "email": "N/A - Will Bracey LinkedIn",
+      "warmth": 2,
+      "batch": 1
+    },
+    {
+      "name": "Travis Scott",
+      "email": "N/A - Jordan Webster LinkedIn",
+      "warmth": 2,
+      "batch": 1
+    },
+    {
+      "name": "Dan Friedkin",
+      "email": "N/A - Friedkin Group contact",
+      "warmth": 2,
+      "batch": 1
+    },
+    {
+      "name": "Tyrese Gibson",
+      "email": "N/A - reach via UTA or DM @tyrese on Instagram",
+      "warmth": 4,
+      "batch": 2
+    },
+    {
+      "name": "Lil Durk",
+      "email": "N/A - business via Republic Records or OTF management",
+      "warmth": 3,
+      "batch": 2
+    },
+    {
+      "name": "Gunna",
+      "email": "N/A - via YSL/300 Entertainment or Instagram DM",
+      "warmth": 4,
+      "batch": 2
+    },
+    {
+      "name": "Polo G",
+      "email": "N/A - Columbia Records contact or management via DM",
+      "warmth": 4,
+      "batch": 2
+    },
+    {
+      "name": "Rod Wave",
+      "email": "N/A - Alamo Records / management DM",
+      "warmth": 4,
+      "batch": 2
+    },
+    {
+      "name": "Bryson Tiller",
+      "email": "N/A - Epic Records or Instagram DM @brysontiller",
+      "warmth": 4,
+      "batch": 2
+    },
+    {
+      "name": "Odell Beckham Jr",
+      "email": "N/A - via CAA Sports",
+      "warmth": 3,
+      "batch": 2
+    },
+    {
+      "name": "Antonio Brown",
+      "email": "N/A - DM @ab via Instagram; self-managed",
+      "warmth": 5,
+      "batch": 2
+    },
+    {
+      "name": "Lionel Messi",
+      "email": "N/A - Jorge Messi / Laporta Sports Management",
+      "warmth": 1,
+      "batch": 2
+    },
+    {
+      "name": "Kai Cenat",
+      "email": "N/A - via AMP management or Instagram DM @kaicenat",
+      "warmth": 4,
+      "batch": 2
+    },
+    {
+      "name": "IShowSpeed",
+      "email": "N/A - YouTube contact or Instagram DM @ishowspeed",
+      "warmth": 4,
+      "batch": 2
+    },
+    {
+      "name": "Elon Musk",
+      "email": "N/A - press@x.com for X; media@spacex.com for SpaceX",
+      "warmth": 1,
+      "batch": 2
+    },
+    {
+      "name": "Slim Thug",
+      "email": "N/A - Instagram @slimthugga or direct business DM",
+      "warmth": 5,
+      "batch": 2
+    },
+    {
+      "name": "Z-Ro",
+      "email": "N/A - Instagram @zro3rd or Facebook",
+      "warmth": 5,
+      "batch": 2
+    },
+    {
+      "name": "Rich Porter",
+      "email": "N/A - Houston business network",
+      "warmth": 3,
+      "batch": 2
+    }
+  ],
+  "total_sendable": 66,
+  "total_manual": 18
+}

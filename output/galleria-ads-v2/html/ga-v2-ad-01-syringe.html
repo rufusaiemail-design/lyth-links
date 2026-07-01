@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1080">
+<title>Galleria Aesthetics - Ad v2 01</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600;700&display=swap');
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  width: 1080px;
+  height: 1350px;
+  overflow: hidden;
+  font-family: 'Inter', sans-serif;
+  position: relative;
+  background: #1a0f0c;
+}
+.bg {
+  position: absolute;
+  inset: 0;
+  background-image: url('../assets/ga-bg-syringe.png');
+  background-size: cover;
+  background-position: center;
+}
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(10,5,3,0.18) 0%,
+    rgba(10,5,3,0.08) 30%,
+    rgba(10,5,3,0.55) 65%,
+    rgba(10,5,3,0.92) 100%
+  );
+}
+.content {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 0 72px 72px;
+}
+.tag {
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+  color: #c9a28a;
+  margin-bottom: 28px;
+}
+.headline {
+  font-family: 'Playfair Display', serif;
+  font-size: 82px;
+  font-weight: 600;
+  line-height: 1.05;
+  color: #fdf6f0;
+  letter-spacing: -1px;
+  margin-bottom: 24px;
+}
+.headline em {
+  font-style: italic;
+  color: #d4a892;
+}
+.divider {
+  width: 56px;
+  height: 1.5px;
+  background: linear-gradient(90deg, #c9a28a, transparent);
+  margin-bottom: 24px;
+}
+.sub {
+  font-family: 'Inter', sans-serif;
+  font-size: 20px;
+  font-weight: 300;
+  color: rgba(253,246,240,0.75);
+  letter-spacing: 0.5px;
+  line-height: 1.6;
+  margin-bottom: 48px;
+  max-width: 640px;
+}
+.cta-row {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  margin-bottom: 52px;
+}
+.cta-btn {
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #1a0f0c;
+  background: #c9a28a;
+  padding: 18px 44px;
+  border: none;
+}
+.cta-link {
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: rgba(253,246,240,0.55);
+  border-bottom: 1px solid rgba(201,162,138,0.4);
+  padding-bottom: 2px;
+}
+.logo-block {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding-top: 32px;
+  border-top: 1px solid rgba(201,162,138,0.2);
+}
+.logo-mark {
+  width: 44px;
+  height: 44px;
+  border: 1.5px solid #c9a28a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Playfair Display', serif;
+  font-size: 22px;
+  font-weight: 600;
+  color: #c9a28a;
+  flex-shrink: 0;
+}
+.logo-text-block {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.logo-name {
+  font-family: 'Playfair Display', serif;
+  font-size: 22px;
+  font-weight: 600;
+  color: #fdf6f0;
+  letter-spacing: 1.5px;
+}
+.logo-detail {
+  font-family: 'Inter', sans-serif;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: #c9a28a;
+}
+</style>
+</head>
+<body>
+  <div class="bg"></div>
+  <div class="overlay"></div>
+  <div class="content">
+    <div class="tag">Precision Aesthetics</div>
+    <h1 class="headline">
+      Results that<br>look like <em>you</em>,<br>only better.
+    </h1>
+    <div class="divider"></div>
+    <p class="sub">Botox, filler & skin treatments designed for natural, lasting results — in the heart of Houston's Galleria.</p>
+    <div class="cta-row">
+      <div class="cta-btn">Book a Consult</div>
+      <div class="cta-link">galleriaesthetics.com</div>
+    </div>
+    <div class="logo-block">
+      <div class="logo-mark">G</div>
+      <div class="logo-text-block">
+        <div class="logo-name">Galleria Aesthetics</div>
+        <div class="logo-detail">Houston, TX &nbsp;·&nbsp; Galleria Area</div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

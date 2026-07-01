@@ -1,0 +1,118 @@
+{
+  "_schema": "dbf_buyer_bench_v1",
+  "_created": "2026-06-02",
+  "_note": "Sourced from verified VIN/registration data in DBF Leads Google Sheet (lyth@uplinkads.com) + A-List Prospects sheet. All names are real verified owners, not guesses. Confidence=high means VIN-matched owner on record.",
+  "_threshold": "Ownership of $200K+ exotic vehicle = minimum HNW proxy. $500K+ purchase history = preferred.",
+  "buyers": [
+    {
+      "name": "Tuan Van Tran",
+      "location": "Houston, TX 77058",
+      "vehicle_interests": ["Lamborghini Aventador SVJ 2021"],
+      "estimated_budget_range": "$400K–$600K",
+      "hNW_proof": "Verified SVJ owner via VIN ZHWUN6ZD3MLA10659, TX plate VNEE633. Houston-based. Age 54.",
+      "source": "DBF Leads Sheet — Aventador SVJ tab",
+      "contact_angle": "Already owns SVJ. Approach as a fellow enthusiast: 'I source off-market exotics — are you looking to upgrade or add to the collection?'",
+      "confidence": "high",
+      "notes": "Houston — can be reached via TLO. High priority: local + verified."
+    },
+    {
+      "name": "Emran M Hammad",
+      "location": "Houston, TX 77074",
+      "vehicle_interests": ["Lamborghini Aventador SVJ 2020"],
+      "estimated_budget_range": "$400K–$700K",
+      "hNW_proof": "Verified SVJ owner via VIN ZHWUN6ZD4LLA09535. Houston-based. Age 41.",
+      "source": "DBF Leads Sheet — Aventador SVJ tab",
+      "contact_angle": "Houston SVJ owner, age 41 — likely still collecting. 'What are you hunting in next 90 days?'",
+      "confidence": "high",
+      "notes": "Local Houston. TLO for phone/email. Good buyer profile — younger collector."
+    },
+    {
+      "name": "Abdullah Osama Baidas",
+      "location": "Cypress, TX 77433",
+      "vehicle_interests": ["Lamborghini Aventador SVJ 2021"],
+      "estimated_budget_range": "$400K–$800K",
+      "hNW_proof": "Verified SVJ owner via VIN ZHWUN6ZD3MLA10533, TX plate ABSVJ (custom). Cypress TX (high-income suburb). Age unknown.",
+      "source": "DBF Leads Sheet — Aventador SVJ tab",
+      "contact_angle": "Custom plate ABSVJ = proud enthusiast. Middle Eastern name in Houston = likely strong car culture. Mandate capture approach.",
+      "confidence": "high",
+      "notes": "TX ABSVJ plate signals pride of ownership. Likely wants to upgrade or stack."
+    },
+    {
+      "name": "Israel Sierra",
+      "location": "Houston, TX 77009",
+      "vehicle_interests": ["Ferrari SF90 Stradale 2021"],
+      "estimated_budget_range": "$500K–$1M",
+      "hNW_proof": "Verified SF90 owner (ZFF95NLA0M0266295), age 30. SF90 MSRP ~$507K. Owns at 30 = serious collector.",
+      "source": "DBF Leads Sheet — SF90's tab",
+      "contact_angle": "30 years old with an SF90 = fast mover. Likely wants next trophy. LaFerrari, Senna, Bugatti angle. 'What's on your list next?'",
+      "confidence": "high",
+      "notes": "Youngest SF90 owner in the Houston set. Very active buyer profile."
+    },
+    {
+      "name": "Kevin Richard Madden",
+      "location": "Houston, TX 77055",
+      "vehicle_interests": ["Ferrari SF90 Spider 2024"],
+      "estimated_budget_range": "$600K–$1.2M",
+      "hNW_proof": "Verified SF90 Spider owner (ZFF96NMA2R0303043), age 45. 2024 Spider = recent purchase = active buyer.",
+      "source": "DBF Leads Sheet — SF90's tab",
+      "contact_angle": "Recent 2024 purchase = still in buying mode. 'I have access to off-market Ferrari and McLaren inventory — what's next on your list?'",
+      "confidence": "high",
+      "notes": "Memorial area Houston. 2024 purchase confirms recent activity."
+    },
+    {
+      "name": "Jeffrey A Ball",
+      "location": "Houston, TX 77019 (River Oaks)",
+      "vehicle_interests": ["Ferrari SF90 Spider 2024"],
+      "estimated_budget_range": "$600K–$2M",
+      "hNW_proof": "Verified SF90 Spider owner (ZFF96NMA7R0301384), age 50. River Oaks address = top-tier Houston zip. 2024 purchase.",
+      "source": "DBF Leads Sheet — SF90's tab",
+      "contact_angle": "River Oaks is Houston's most affluent neighborhood. Likely holds multiple exotics. 'I have off-market access to P1s and hypercars — are you collecting anything specific?'",
+      "confidence": "high",
+      "notes": "River Oaks 77019 = highest-value residential zip in Houston. Top-tier buyer."
+    },
+    {
+      "name": "Marcos Egipciaco",
+      "location": "Southwest Ranches, FL",
+      "vehicle_interests": ["Lamborghini Aventador SVJ 2019"],
+      "estimated_budget_range": "$400K–$900K",
+      "hNW_proof": "Verified SVJ owner (ZHWUM6ZD5KLA08041), age 47. Southwest Ranches FL = ultra-wealthy suburb near Fort Lauderdale.",
+      "source": "DBF Leads Sheet — Aventador SVJ tab",
+      "contact_angle": "South Florida collector. SVJ 2019 = may be ready to move to newer hypercar. Ultimae or SVJ Roadster angle.",
+      "confidence": "high",
+      "notes": "Southwest Ranches is one of the most affluent municipalities in FL. Strong buyer."
+    },
+    {
+      "name": "Andrew Joseph Frisella",
+      "location": "Fenton, MO 63026",
+      "vehicle_interests": ["McLaren P1 2015"],
+      "estimated_budget_range": "$1.5M–$3M",
+      "hNW_proof": "Verified P1 owner (SBM12ABA2FW000198), age 45. P1 MSRP was $1.15M new. Known public figure — Andy Frisella is founder of 1st Phorm supplements, $100M+ brand.",
+      "source": "DBF Leads Sheet — P1's tab",
+      "contact_angle": "Andy Frisella is a documented car guy and entrepreneur with public social media presence. Direct DM on Instagram @andyfrisella or through 1st Phorm. Known P1 owner with buying power for anything on the market.",
+      "confidence": "high",
+      "notes": "PRIORITY TARGET. Andy Frisella is a known public entrepreneur who talks about his cars publicly. Very reachable via Instagram. P1 + budget = can buy anything."
+    },
+    {
+      "name": "Sebastian S Robles",
+      "location": "Katy, TX 77493",
+      "vehicle_interests": ["McLaren P1 2014"],
+      "estimated_budget_range": "$1M–$2M",
+      "hNW_proof": "Verified P1 owner (SBM12ABA6EW000090), TX plate PJUAN. Katy TX. Age 44.",
+      "source": "DBF Leads Sheet — P1's tab",
+      "contact_angle": "Texas P1 owner = TX car scene. 'I have an active P1 seller at $1.8M — would you know any collectors who might be looking?' Referral angle or direct buyer test.",
+      "confidence": "high",
+      "notes": "Texas-based P1 owner. Cross-reference against active P1 seller (Moisey Uretsky, FL). If he's looking to upgrade, Uretsky's car is a match."
+    },
+    {
+      "name": "Adin Ross",
+      "location": "Miami, FL",
+      "vehicle_interests": ["Unknown — active buyer, documented car enthusiast"],
+      "estimated_budget_range": "$500K–$2M",
+      "hNW_proof": "Public figure. Net worth $10M+. Publicly discussed exotic car purchases and love of cars on stream. Fired his whole team in 2024 — lean operation, fast decision maker.",
+      "source": "A-List Prospects Sheet — warmth score 4/5",
+      "contact_angle": "Warmth 4 = most reachable on A-List. Email: adin@thenetworkadvisory.com / business@adin.gg. 'I source off-market exotics for collectors — what are you hunting?' OR DBF + CutPayroll double pitch.",
+      "confidence": "medium",
+      "notes": "Dual-pitch opportunity: DBF for car buying AND CutPayroll for AI ops. Warmth 4 = start here for celebrity outreach."
+    }
+  ]
+}

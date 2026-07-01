@@ -1,0 +1,1942 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Izakaya Wa — Houston's Original Japanese Izakaya | Montrose</title>
+  <meta name="description" content="Izakaya Wa is Houston's original authentic Japanese izakaya at 2015 W Gray St. Japanese-owned and operated. Yakitori, sashimi, ramen, Japanese whisky, sake, and more." />
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@300;400;600;700&family=Shippori+Mincho:wght@400;600;700&family=Noto+Sans+JP:wght@300;400;500&family=Inter:wght@300;400;500;600&display=swap');
+
+    /* ─── DESIGN TOKENS ─── */
+    :root {
+      --void:         #07080c;
+      --deep:         #0d0f16;
+      --surface:      #12151f;
+      --card:         #171b28;
+      --card-hover:   #1e2336;
+      --border:       rgba(255,255,255,0.07);
+      --border-gold:  rgba(196,156,85,0.3);
+
+      --gold:         #c49c55;
+      --gold-light:   #dbb878;
+      --gold-pale:    #f0ddb0;
+      --amber:        #e8a040;
+      --cream:        #f2ede4;
+      --white:        #ffffff;
+      --muted:        #8a8f9e;
+      --light:        #c4c8d4;
+
+      --red-accent:   #8b2020;
+
+      --font-jp:      'Shippori Mincho', 'Noto Serif JP', Georgia, serif;
+      --font-serif:   'Noto Serif JP', Georgia, serif;
+      --font-sans:    'Noto Sans JP', 'Inter', system-ui, sans-serif;
+
+      --radius:       4px;
+      --radius-md:    8px;
+      --section-pad:  120px 24px;
+      --max-w:        1100px;
+    }
+
+    /* ─── RESET & BASE ─── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; font-size: 16px; }
+
+    body {
+      background-color: var(--void);
+      color: var(--cream);
+      font-family: var(--font-sans);
+      font-weight: 300;
+      line-height: 1.75;
+      overflow-x: hidden;
+    }
+
+    img { display: block; max-width: 100%; }
+    a { color: inherit; text-decoration: none; }
+
+    /* ─── SCROLLBAR ─── */
+    ::-webkit-scrollbar { width: 3px; }
+    ::-webkit-scrollbar-track { background: var(--void); }
+    ::-webkit-scrollbar-thumb { background: var(--gold); border-radius: 2px; }
+
+    /* ─── SCROLL ANIMATIONS ─── */
+    .fade-up {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+    .fade-up.visible { opacity: 1; transform: translateY(0); }
+    .fade-up.d1 { transition-delay: 0.1s; }
+    .fade-up.d2 { transition-delay: 0.2s; }
+    .fade-up.d3 { transition-delay: 0.3s; }
+    .fade-up.d4 { transition-delay: 0.4s; }
+    .fade-up.d5 { transition-delay: 0.5s; }
+    .fade-up.d6 { transition-delay: 0.6s; }
+
+    /* ─── NAV ─── */
+    nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 999;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1.5rem 3rem;
+      background: transparent;
+      transition: background 0.4s ease, padding 0.3s ease, backdrop-filter 0.4s ease;
+    }
+
+    nav.scrolled {
+      background: rgba(7, 8, 12, 0.95);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      padding: 1rem 3rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-logo {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.1;
+    }
+
+    .nav-logo-en {
+      font-family: var(--font-jp);
+      font-size: 1.2rem;
+      font-weight: 700;
+      letter-spacing: 0.25em;
+      color: var(--gold);
+      text-transform: uppercase;
+    }
+
+    .nav-logo-jp {
+      font-family: var(--font-jp);
+      font-size: 0.75rem;
+      font-weight: 400;
+      letter-spacing: 0.15em;
+      color: var(--muted);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 2.5rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-size: 0.78rem;
+      font-weight: 400;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--light);
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover { color: var(--gold); }
+
+    .nav-cta {
+      background: transparent;
+      border: 1px solid var(--gold);
+      color: var(--gold);
+      padding: 0.55rem 1.4rem;
+      font-size: 0.75rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      font-family: var(--font-sans);
+      cursor: pointer;
+      transition: background 0.25s, color 0.25s;
+      border-radius: var(--radius);
+    }
+
+    .nav-cta:hover {
+      background: var(--gold);
+      color: var(--void);
+    }
+
+    /* Mobile Nav */
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+      padding: 4px;
+    }
+
+    .hamburger span {
+      display: block;
+      width: 24px;
+      height: 1.5px;
+      background: var(--gold);
+      transition: all 0.3s ease;
+    }
+
+    .mobile-menu {
+      display: none;
+      position: fixed;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(7, 8, 12, 0.98);
+      z-index: 998;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 2.5rem;
+    }
+
+    .mobile-menu.open { display: flex; }
+
+    .mobile-menu a {
+      font-family: var(--font-jp);
+      font-size: 1.6rem;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      color: var(--cream);
+      text-transform: uppercase;
+      transition: color 0.2s;
+    }
+
+    .mobile-menu a:hover { color: var(--gold); }
+
+    .mobile-close {
+      position: absolute;
+      top: 1.5rem;
+      right: 2rem;
+      font-size: 2rem;
+      color: var(--gold);
+      cursor: pointer;
+      background: none;
+      border: none;
+    }
+
+    @media (max-width: 860px) {
+      .nav-links, .nav-cta { display: none; }
+      .hamburger { display: flex; }
+      nav { padding: 1.2rem 1.5rem; }
+      nav.scrolled { padding: 0.9rem 1.5rem; }
+    }
+
+    /* ─── HERO ─── */
+    .hero {
+      position: relative;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      overflow: hidden;
+      background: var(--void);
+    }
+
+    /* Animated gradient background */
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(ellipse 60% 50% at 50% 30%, rgba(196,156,85,0.06) 0%, transparent 70%),
+        radial-gradient(ellipse 40% 60% at 80% 70%, rgba(139,32,32,0.04) 0%, transparent 60%),
+        linear-gradient(180deg, #0d0f16 0%, #07080c 60%, #0a0c10 100%);
+      z-index: 0;
+    }
+
+    /* Subtle grid texture */
+    .hero-grid {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(196,156,85,0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(196,156,85,0.03) 1px, transparent 1px);
+      background-size: 60px 60px;
+      z-index: 0;
+    }
+
+    /* Vertical Japanese text decoration */
+    .hero-jp-deco {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      writing-mode: vertical-rl;
+      text-orientation: mixed;
+      font-family: var(--font-jp);
+      font-size: 0.75rem;
+      letter-spacing: 0.4em;
+      color: rgba(196,156,85,0.12);
+      display: flex;
+      flex-direction: column;
+      gap: 3rem;
+      padding: 3rem 0;
+      z-index: 1;
+    }
+
+    .hero-jp-deco.left { left: 2.5rem; }
+    .hero-jp-deco.right { right: 2.5rem; text-align: right; }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 800px;
+      padding: 0 1.5rem;
+    }
+
+    .hero-welcome {
+      font-family: var(--font-jp);
+      font-size: clamp(2rem, 6vw, 3.5rem);
+      font-weight: 300;
+      letter-spacing: 0.4em;
+      color: var(--gold);
+      margin-bottom: 1.2rem;
+      opacity: 0;
+      transform: translateY(20px);
+      animation: fadeInUp 1s ease 0.2s forwards;
+    }
+
+    .hero-title {
+      font-family: var(--font-jp);
+      font-size: clamp(2.8rem, 8vw, 6rem);
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      line-height: 1.05;
+      color: var(--white);
+      text-transform: uppercase;
+      margin-bottom: 0.5rem;
+      opacity: 0;
+      animation: fadeInUp 1s ease 0.5s forwards;
+    }
+
+    .hero-title span {
+      color: var(--gold);
+    }
+
+    .hero-subtitle-jp {
+      font-family: var(--font-jp);
+      font-size: clamp(0.85rem, 2vw, 1rem);
+      font-weight: 300;
+      letter-spacing: 0.5em;
+      color: var(--muted);
+      margin-bottom: 2rem;
+      opacity: 0;
+      animation: fadeInUp 1s ease 0.7s forwards;
+    }
+
+    .hero-divider {
+      width: 60px;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+      margin: 1.5rem auto;
+      opacity: 0;
+      animation: fadeInUp 1s ease 0.9s forwards;
+    }
+
+    .hero-tagline {
+      font-size: clamp(0.9rem, 2vw, 1.05rem);
+      font-weight: 300;
+      letter-spacing: 0.06em;
+      color: var(--light);
+      margin-bottom: 3rem;
+      line-height: 1.8;
+      opacity: 0;
+      animation: fadeInUp 1s ease 1.1s forwards;
+    }
+
+    .hero-cta-group {
+      display: flex;
+      gap: 1.2rem;
+      justify-content: center;
+      flex-wrap: wrap;
+      opacity: 0;
+      animation: fadeInUp 1s ease 1.3s forwards;
+    }
+
+    .btn-primary {
+      display: inline-block;
+      background: var(--gold);
+      color: var(--void);
+      padding: 1rem 2.5rem;
+      font-size: 0.8rem;
+      font-weight: 500;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      font-family: var(--font-sans);
+      border-radius: var(--radius);
+      transition: background 0.25s, transform 0.2s, box-shadow 0.25s;
+      border: 1px solid var(--gold);
+    }
+
+    .btn-primary:hover {
+      background: var(--gold-light);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 32px rgba(196,156,85,0.25);
+    }
+
+    .btn-ghost {
+      display: inline-block;
+      background: transparent;
+      color: var(--cream);
+      padding: 1rem 2.5rem;
+      font-size: 0.8rem;
+      font-weight: 400;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      font-family: var(--font-sans);
+      border-radius: var(--radius);
+      border: 1px solid rgba(255,255,255,0.2);
+      transition: border-color 0.25s, color 0.25s;
+    }
+
+    .btn-ghost:hover {
+      border-color: var(--gold);
+      color: var(--gold);
+    }
+
+    .hero-scroll-hint {
+      position: absolute;
+      bottom: 2.5rem;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.5rem;
+      color: var(--muted);
+      font-size: 0.7rem;
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      z-index: 2;
+      opacity: 0;
+      animation: fadeInUp 1s ease 2s forwards;
+    }
+
+    .scroll-line {
+      width: 1px;
+      height: 50px;
+      background: linear-gradient(to bottom, var(--gold), transparent);
+      animation: scrollPulse 1.8s ease-in-out infinite;
+    }
+
+    @keyframes fadeInUp {
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes scrollPulse {
+      0%, 100% { transform: scaleY(1); opacity: 0.6; }
+      50% { transform: scaleY(0.7); opacity: 1; }
+    }
+
+    /* ─── SECTION BASE ─── */
+    section {
+      padding: var(--section-pad);
+    }
+
+    .container {
+      max-width: var(--max-w);
+      margin: 0 auto;
+    }
+
+    .section-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 1rem;
+    }
+
+    .section-label::before,
+    .section-label::after {
+      content: '';
+      width: 30px;
+      height: 1px;
+      background: var(--gold);
+      display: block;
+    }
+
+    .section-title {
+      font-family: var(--font-jp);
+      font-size: clamp(2rem, 5vw, 3.2rem);
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      line-height: 1.15;
+      color: var(--white);
+      margin-bottom: 1.5rem;
+    }
+
+    .section-title span { color: var(--gold); }
+
+    .section-body {
+      font-size: 1rem;
+      line-height: 1.85;
+      color: var(--light);
+      font-weight: 300;
+    }
+
+    /* ─── INTRO STRIP ─── */
+    .intro-strip {
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      padding: 2.5rem 24px;
+    }
+
+    .intro-strip-inner {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 2rem;
+      flex-wrap: wrap;
+    }
+
+    .strip-item {
+      display: flex;
+      align-items: center;
+      gap: 0.8rem;
+      color: var(--light);
+      font-size: 0.88rem;
+      letter-spacing: 0.04em;
+    }
+
+    .strip-icon {
+      font-size: 1.2rem;
+      color: var(--gold);
+    }
+
+    .strip-label {
+      font-size: 0.7rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--muted);
+      display: block;
+    }
+
+    .strip-value {
+      font-weight: 400;
+      color: var(--cream);
+    }
+
+    @media (max-width: 700px) {
+      .intro-strip-inner { flex-direction: column; align-items: flex-start; gap: 1.5rem; }
+    }
+
+    /* ─── ABOUT ─── */
+    .about {
+      background: var(--deep);
+    }
+
+    .about-inner {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6rem;
+      align-items: center;
+    }
+
+    .about-visual {
+      position: relative;
+    }
+
+    .about-kanji-display {
+      font-family: var(--font-jp);
+      font-size: clamp(10rem, 22vw, 16rem);
+      font-weight: 700;
+      color: transparent;
+      -webkit-text-stroke: 1px rgba(196,156,85,0.25);
+      line-height: 1;
+      text-align: center;
+      position: relative;
+    }
+
+    .about-kanji-display::after {
+      content: '和';
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-jp);
+      font-size: inherit;
+      color: rgba(196,156,85,0.04);
+      -webkit-text-stroke: 0;
+      text-shadow: 0 0 80px rgba(196,156,85,0.15);
+    }
+
+    .about-kanji-meaning {
+      text-align: center;
+      font-size: 0.75rem;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-top: -1rem;
+    }
+
+    .about-pillars {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+      margin-top: 2.5rem;
+    }
+
+    .pillar {
+      display: flex;
+      gap: 1.2rem;
+      align-items: flex-start;
+    }
+
+    .pillar-icon {
+      width: 36px;
+      height: 36px;
+      border: 1px solid var(--border-gold);
+      border-radius: var(--radius);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.1rem;
+      flex-shrink: 0;
+      margin-top: 0.2rem;
+    }
+
+    .pillar-text strong {
+      display: block;
+      font-size: 0.88rem;
+      font-weight: 500;
+      letter-spacing: 0.1em;
+      color: var(--cream);
+      margin-bottom: 0.25rem;
+    }
+
+    .pillar-text p {
+      font-size: 0.85rem;
+      line-height: 1.7;
+      color: var(--muted);
+    }
+
+    @media (max-width: 860px) {
+      .about-inner {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+      }
+      .about-kanji-display { font-size: 8rem; }
+    }
+
+    /* ─── MENU ─── */
+    .menu-section {
+      background: var(--void);
+    }
+
+    .menu-header {
+      text-align: center;
+      margin-bottom: 3.5rem;
+    }
+
+    .menu-tabs {
+      display: flex;
+      justify-content: center;
+      gap: 0;
+      flex-wrap: wrap;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      max-width: 800px;
+      margin: 0 auto 3rem;
+    }
+
+    .tab-btn {
+      flex: 1;
+      min-width: 120px;
+      padding: 0.75rem 1rem;
+      background: transparent;
+      border: none;
+      color: var(--muted);
+      font-family: var(--font-sans);
+      font-size: 0.72rem;
+      font-weight: 400;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: background 0.2s, color 0.2s;
+      border-right: 1px solid var(--border);
+    }
+
+    .tab-btn:last-child { border-right: none; }
+
+    .tab-btn.active {
+      background: var(--gold);
+      color: var(--void);
+      font-weight: 500;
+    }
+
+    .tab-btn:hover:not(.active) {
+      background: var(--surface);
+      color: var(--light);
+    }
+
+    .menu-panel { display: none; }
+    .menu-panel.active { display: block; }
+
+    .menu-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 1px;
+      background: var(--border);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+    }
+
+    .menu-item {
+      background: var(--card);
+      padding: 1.4rem 1.6rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 1rem;
+      transition: background 0.2s;
+    }
+
+    .menu-item:hover { background: var(--card-hover); }
+
+    .menu-item-info { flex: 1; }
+
+    .menu-item-name {
+      font-size: 0.95rem;
+      font-weight: 500;
+      color: var(--cream);
+      margin-bottom: 0.25rem;
+      letter-spacing: 0.03em;
+    }
+
+    .menu-item-name-jp {
+      font-family: var(--font-jp);
+      font-size: 0.78rem;
+      color: var(--gold);
+      margin-bottom: 0.4rem;
+      display: block;
+      letter-spacing: 0.1em;
+    }
+
+    .menu-item-desc {
+      font-size: 0.8rem;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+
+    .menu-item-price {
+      font-family: var(--font-jp);
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--gold-light);
+      flex-shrink: 0;
+      margin-top: 0.1rem;
+    }
+
+    .menu-note {
+      text-align: center;
+      margin-top: 1.5rem;
+      font-size: 0.8rem;
+      color: var(--muted);
+      letter-spacing: 0.05em;
+    }
+
+    @media (max-width: 600px) {
+      .tab-btn { min-width: 80px; font-size: 0.65rem; padding: 0.65rem 0.5rem; }
+      .menu-grid { grid-template-columns: 1fr; }
+    }
+
+    /* ─── EXPERIENCE ─── */
+    .experience {
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .experience-inner {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 5rem;
+      align-items: start;
+    }
+
+    .experience-quotes {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    .quote-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--gold);
+      border-radius: var(--radius-md);
+      padding: 1.4rem 1.6rem;
+    }
+
+    .quote-stars {
+      color: var(--gold);
+      font-size: 0.85rem;
+      letter-spacing: 0.15em;
+      margin-bottom: 0.6rem;
+    }
+
+    .quote-text {
+      font-size: 0.88rem;
+      line-height: 1.7;
+      color: var(--light);
+      font-style: italic;
+      margin-bottom: 0.75rem;
+    }
+
+    .quote-author {
+      font-size: 0.75rem;
+      letter-spacing: 0.12em;
+      color: var(--muted);
+      text-transform: uppercase;
+    }
+
+    .rating-badge {
+      background: var(--card);
+      border: 1px solid var(--border-gold);
+      border-radius: var(--radius-md);
+      padding: 1.8rem 2rem;
+      text-align: center;
+      margin-bottom: 1.5rem;
+    }
+
+    .rating-number {
+      font-family: var(--font-jp);
+      font-size: 4rem;
+      font-weight: 700;
+      color: var(--gold);
+      line-height: 1;
+      margin-bottom: 0.3rem;
+    }
+
+    .rating-stars-lg {
+      font-size: 1.2rem;
+      letter-spacing: 0.1em;
+      color: var(--gold);
+      margin-bottom: 0.5rem;
+    }
+
+    .rating-count {
+      font-size: 0.8rem;
+      color: var(--muted);
+      letter-spacing: 0.08em;
+    }
+
+    @media (max-width: 860px) {
+      .experience-inner {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+      }
+    }
+
+    /* ─── HOURS & LOCATION ─── */
+    .info-section {
+      background: var(--deep);
+    }
+
+    .info-inner {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 5rem;
+      align-items: start;
+    }
+
+    .hours-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 1.5rem;
+    }
+
+    .hours-table tr {
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hours-table tr:last-child { border-bottom: none; }
+
+    .hours-table td {
+      padding: 0.85rem 0;
+      font-size: 0.9rem;
+    }
+
+    .hours-table td:first-child {
+      color: var(--muted);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      font-size: 0.8rem;
+    }
+
+    .hours-table td:last-child {
+      text-align: right;
+      color: var(--cream);
+      font-weight: 400;
+    }
+
+    .hours-table .closed td:last-child {
+      color: var(--muted);
+      font-style: italic;
+    }
+
+    .hours-table .today td {
+      color: var(--gold);
+    }
+
+    .hours-table .today td:last-child {
+      color: var(--gold);
+    }
+
+    .hours-note {
+      margin-top: 1rem;
+      font-size: 0.78rem;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+
+    .location-info {
+      margin-top: 1.5rem;
+    }
+
+    .location-block {
+      display: flex;
+      flex-direction: column;
+      gap: 1.2rem;
+    }
+
+    .location-row {
+      display: flex;
+      gap: 1rem;
+      align-items: flex-start;
+    }
+
+    .location-icon {
+      font-size: 1.1rem;
+      color: var(--gold);
+      width: 24px;
+      flex-shrink: 0;
+      margin-top: 0.1rem;
+    }
+
+    .location-text {
+      font-size: 0.9rem;
+      color: var(--light);
+      line-height: 1.6;
+    }
+
+    .location-text a {
+      color: var(--gold);
+      transition: opacity 0.2s;
+    }
+
+    .location-text a:hover { opacity: 0.8; }
+
+    .map-embed {
+      margin-top: 1.8rem;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      border: 1px solid var(--border);
+    }
+
+    .map-embed iframe {
+      display: block;
+      width: 100%;
+      height: 240px;
+      filter: grayscale(80%) invert(90%) sepia(15%) brightness(0.85);
+    }
+
+    .directions-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      margin-top: 1rem;
+      background: transparent;
+      border: 1px solid var(--border-gold);
+      color: var(--gold);
+      padding: 0.7rem 1.5rem;
+      font-size: 0.78rem;
+      font-weight: 400;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      border-radius: var(--radius);
+      transition: background 0.25s, color 0.25s;
+      font-family: var(--font-sans);
+      cursor: pointer;
+    }
+
+    .directions-btn:hover {
+      background: var(--gold);
+      color: var(--void);
+    }
+
+    @media (max-width: 860px) {
+      .info-inner {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+      }
+    }
+
+    /* ─── RESERVE ─── */
+    .reserve-section {
+      background: var(--void);
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .reserve-bg {
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse 70% 60% at 50% 50%, rgba(196,156,85,0.05) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .reserve-jp {
+      font-family: var(--font-jp);
+      font-size: clamp(5rem, 15vw, 10rem);
+      font-weight: 700;
+      color: transparent;
+      -webkit-text-stroke: 1px rgba(196,156,85,0.1);
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      pointer-events: none;
+      white-space: nowrap;
+      letter-spacing: 0.3em;
+    }
+
+    .reserve-content {
+      position: relative;
+      z-index: 1;
+    }
+
+    .reserve-content p {
+      max-width: 520px;
+      margin: 0 auto 2.5rem;
+      font-size: 1rem;
+      color: var(--light);
+      line-height: 1.8;
+    }
+
+    .reserve-cta-group {
+      display: flex;
+      gap: 1rem;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    /* ─── FOOTER ─── */
+    footer {
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      padding: 3rem 24px 2rem;
+    }
+
+    .footer-inner {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      align-items: start;
+      gap: 2rem;
+    }
+
+    .footer-brand .footer-logo-en {
+      font-family: var(--font-jp);
+      font-size: 1.1rem;
+      font-weight: 700;
+      letter-spacing: 0.25em;
+      color: var(--gold);
+      text-transform: uppercase;
+    }
+
+    .footer-brand .footer-logo-jp {
+      font-family: var(--font-jp);
+      font-size: 1.6rem;
+      font-weight: 300;
+      color: rgba(196,156,85,0.3);
+      margin-top: 0.2rem;
+    }
+
+    .footer-brand p {
+      margin-top: 0.8rem;
+      font-size: 0.8rem;
+      color: var(--muted);
+      line-height: 1.65;
+    }
+
+    .footer-center {
+      text-align: center;
+    }
+
+    .footer-center-jp {
+      font-family: var(--font-jp);
+      font-size: 2.5rem;
+      font-weight: 700;
+      color: transparent;
+      -webkit-text-stroke: 1px rgba(196,156,85,0.2);
+      display: block;
+      letter-spacing: 0.1em;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+      align-items: flex-end;
+    }
+
+    .footer-links a {
+      font-size: 0.78rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--muted);
+      transition: color 0.2s;
+    }
+
+    .footer-links a:hover { color: var(--gold); }
+
+    .footer-bottom {
+      max-width: var(--max-w);
+      margin: 2rem auto 0;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .footer-bottom p {
+      font-size: 0.72rem;
+      color: var(--muted);
+      letter-spacing: 0.06em;
+    }
+
+    .footer-credit {
+      font-size: 0.72rem;
+      color: rgba(196,156,85,0.4);
+      letter-spacing: 0.08em;
+    }
+
+    .footer-credit a {
+      color: rgba(196,156,85,0.5);
+      transition: color 0.2s;
+    }
+
+    .footer-credit a:hover { color: var(--gold); }
+
+    @media (max-width: 700px) {
+      .footer-inner {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+      }
+      .footer-center { display: none; }
+      .footer-links { align-items: flex-start; }
+      .footer-bottom { flex-direction: column; align-items: flex-start; }
+    }
+
+    /* ─── DECORATIVE ELEMENTS ─── */
+    .kanji-watermark {
+      position: absolute;
+      right: -1rem;
+      top: 50%;
+      transform: translateY(-50%);
+      font-family: var(--font-jp);
+      font-size: 14rem;
+      font-weight: 700;
+      color: transparent;
+      -webkit-text-stroke: 1px rgba(196,156,85,0.05);
+      pointer-events: none;
+      line-height: 1;
+    }
+
+    .gold-rule {
+      width: 40px;
+      height: 1px;
+      background: var(--gold);
+      display: inline-block;
+    }
+
+    /* ─── SAKE BAR SPECIAL ─── */
+    .sake-highlight {
+      background: var(--card);
+      border: 1px solid var(--border-gold);
+      border-radius: var(--radius-md);
+      padding: 2rem;
+      margin-top: 2rem;
+      text-align: center;
+    }
+
+    .sake-highlight-title {
+      font-family: var(--font-jp);
+      font-size: 1.2rem;
+      font-weight: 700;
+      letter-spacing: 0.15em;
+      color: var(--gold);
+      margin-bottom: 0.5rem;
+    }
+
+    .sake-highlight-jp {
+      font-family: var(--font-jp);
+      font-size: 0.85rem;
+      color: rgba(196,156,85,0.5);
+      letter-spacing: 0.3em;
+      margin-bottom: 1rem;
+    }
+
+    .sake-highlight-desc {
+      font-size: 0.85rem;
+      color: var(--muted);
+      line-height: 1.7;
+    }
+
+    /* ─── UTILITIES ─── */
+    .text-center { text-align: center; }
+    .mt-xs { margin-top: 0.5rem; }
+    .mt-sm { margin-top: 1rem; }
+    .mt-md { margin-top: 1.5rem; }
+    .mt-lg { margin-top: 2.5rem; }
+  </style>
+</head>
+<body>
+
+  <!-- ─── MOBILE MENU ─── -->
+  <div class="mobile-menu" id="mobileMenu">
+    <button class="mobile-close" onclick="toggleMenu()">✕</button>
+    <a href="#about" onclick="toggleMenu()">Story</a>
+    <a href="#menu" onclick="toggleMenu()">Menu</a>
+    <a href="#experience" onclick="toggleMenu()">Reviews</a>
+    <a href="#hours" onclick="toggleMenu()">Hours</a>
+    <a href="#reserve" onclick="toggleMenu()">Reserve</a>
+  </div>
+
+  <!-- ─── NAV ─── -->
+  <nav id="nav">
+    <a href="#" class="nav-logo">
+      <span class="nav-logo-en">Izakaya Wa</span>
+      <span class="nav-logo-jp">居酒屋 和</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#about">Story</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#experience">Reviews</a></li>
+      <li><a href="#hours">Hours</a></li>
+    </ul>
+    <a href="#reserve" class="nav-cta">Reserve a Table</a>
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- ─── HERO ─── -->
+  <section class="hero" id="home">
+    <div class="hero-bg"></div>
+    <div class="hero-grid"></div>
+
+    <div class="hero-jp-deco left">
+      <span>居酒屋</span>
+      <span>和食</span>
+      <span>本物</span>
+    </div>
+    <div class="hero-jp-deco right">
+      <span>ヒューストン</span>
+      <span>日本料理</span>
+      <span>おもてなし</span>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-welcome">いらっしゃいませ</div>
+      <h1 class="hero-title">Izakaya <span>Wa</span></h1>
+      <p class="hero-subtitle-jp">居酒屋 和 · Houston, Texas · Est. 2014</p>
+      <div class="hero-divider"></div>
+      <p class="hero-tagline">
+        Houston's original authentic Japanese izakaya.<br />
+        Small plates, handcrafted drinks, and a spirit of <em>wa</em> — harmony.
+      </p>
+      <div class="hero-cta-group">
+        <a href="#reserve" class="btn-primary">Reserve a Table</a>
+        <a href="#menu" class="btn-ghost">View Menu</a>
+      </div>
+    </div>
+
+    <div class="hero-scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ─── INTRO STRIP ─── -->
+  <div class="intro-strip">
+    <div class="intro-strip-inner">
+      <div class="strip-item">
+        <span class="strip-icon">⭐</span>
+        <div>
+          <span class="strip-label">Google Rating</span>
+          <span class="strip-value">4.6 Stars · 561 Reviews</span>
+        </div>
+      </div>
+      <div class="strip-item">
+        <span class="strip-icon">📍</span>
+        <div>
+          <span class="strip-label">Montrose, Houston</span>
+          <span class="strip-value">2015 W Gray St, Ste J</span>
+        </div>
+      </div>
+      <div class="strip-item">
+        <span class="strip-icon">🕔</span>
+        <div>
+          <span class="strip-label">Open Today</span>
+          <span class="strip-value">5:00 PM – 10:00 PM</span>
+        </div>
+      </div>
+      <div class="strip-item">
+        <span class="strip-icon">📞</span>
+        <div>
+          <span class="strip-label">Reservations</span>
+          <span class="strip-value"><a href="tel:+18325481889" style="color:var(--gold)">(832) 548-1889</a></span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ─── ABOUT ─── -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-inner">
+
+        <!-- Left: Kanji visual -->
+        <div class="about-visual fade-up">
+          <div class="about-kanji-display">和</div>
+          <p class="about-kanji-meaning">Wa · 和 · Harmony</p>
+
+          <div class="about-pillars mt-lg">
+            <div class="pillar fade-up d1">
+              <div class="pillar-icon">🍶</div>
+              <div class="pillar-text">
+                <strong>Japanese-Owned &amp; Operated</strong>
+                <p>Founded and run by Akira Asano and Hajime Kubokawa, bringing the authentic izakaya spirit directly from Japan to Houston.</p>
+              </div>
+            </div>
+            <div class="pillar fade-up d2">
+              <div class="pillar-icon">🏮</div>
+              <div class="pillar-text">
+                <strong>Houston's Original Izakaya</strong>
+                <p>We opened as Houston's first authentic izakaya — a casual Japanese pub where food and drink flow freely and guests linger.</p>
+              </div>
+            </div>
+            <div class="pillar fade-up d3">
+              <div class="pillar-icon">✨</div>
+              <div class="pillar-text">
+                <strong>The Spirit of Wa</strong>
+                <p>The name means harmony in Japanese. We believe the best meals happen when good people, good food, and good drink come together.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Story text -->
+        <div class="fade-up d2">
+          <div class="section-label">Our Story</div>
+          <h2 class="section-title">Where Houston Meets <span>Japan</span></h2>
+          <p class="section-body">
+            An izakaya is Japan's answer to the corner pub — a place where salarymen, friends, and strangers gather after dark over yakitori, cold Sapporo, and whisky highballs. The food is meant to be shared. The hours run long. No one is in a hurry.
+          </p>
+          <p class="section-body mt-sm">
+            Akira Asano and Hajime Kubokawa brought that tradition to Houston's Montrose neighborhood, opening Izakaya Wa as the city's first authentic Japanese izakaya. Years later, it remains the standard by which all others are measured.
+          </p>
+          <p class="section-body mt-sm">
+            Our menu walks the full breadth of izakaya cuisine — from silky agedashi tofu and flame-kissed yakitori skewers to fresh sashimi, rich tonkotsu ramen, and a curated collection of Japanese whiskies and sake. Every dish is crafted with intention. Every glass is poured with care.
+          </p>
+          <p class="section-body mt-sm">
+            Arrive hungry. Stay late. That's the Izakaya Wa way.
+          </p>
+
+          <div class="mt-lg">
+            <a href="#reserve" class="btn-primary">Make a Reservation</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── MENU ─── -->
+  <section class="menu-section" id="menu">
+    <div class="container">
+      <div class="menu-header fade-up">
+        <div class="section-label">Food &amp; Drink</div>
+        <h2 class="section-title">The Menu</h2>
+        <p class="section-body" style="max-width:520px;margin:0 auto;">
+          Every dish is made to share. Order generously, eat slowly, and let the night unfold.
+        </p>
+      </div>
+
+      <!-- Tabs -->
+      <div class="menu-tabs fade-up d1">
+        <button class="tab-btn active" onclick="switchTab('small-plates', this)">Small Plates</button>
+        <button class="tab-btn" onclick="switchTab('sashimi', this)">Sashimi &amp; Sushi</button>
+        <button class="tab-btn" onclick="switchTab('ramen', this)">Ramen</button>
+        <button class="tab-btn" onclick="switchTab('rice', this)">Rice Dishes</button>
+        <button class="tab-btn" onclick="switchTab('drinks', this)">Drinks</button>
+      </div>
+
+      <!-- Small Plates -->
+      <div class="menu-panel active" id="tab-small-plates">
+        <div class="menu-grid">
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <span class="menu-item-name-jp">枝豆</span>
+              <div class="menu-item-name">Edamame</div>
+              <div class="menu-item-desc">Salted young soybeans, steamed to order</div>
+            </div>
+            <div class="menu-item-price">$6</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <span class="menu-item-name-jp">焼き鳥</span>
+              <div class="menu-item-name">Yakitori — Chicken Thigh</div>
+              <div class="menu-item-desc">Binchotan-grilled skewers, tare glaze or sea salt</div>
+            </div>
+            <div class="menu-item-price">$9</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <span class="menu-item-name-jp">つくね</span>
+              <div class="menu-item-name">Tsukune</div>
+              <div class="menu-item-desc">Ground chicken meatball skewers, sweet tare, raw egg yolk</div>
+            </div>
+            <div class="menu-item-price">$9</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <span class="menu-item-name-jp">餃子</span>
+              <div class="menu-item-name">Pan-Fried Gyoza</div>
+              <div class="menu-item-desc">Pork and cabbage dumplings, ponzu dipping sauce</div>
+            </div>
+            <div class="menu-item-price">$10</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <span class="menu-item-name-jp">揚げ出し豆腐</span>
+              <div class="menu-item-name">Agedashi Tofu</div>
+              <div class="menu-item-desc">Lightly fried silken tofu, dashi broth, grated daikon, bonito</div>
+            </div>
+            <div class="menu-item-price">$10</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <span class="menu-item-name-jp">唐揚げ</span>
+              <div class="menu-item-name">Karaage</div>
+              <div class="menu-item-desc">Japanese fried chicken, kewpie mayo, lemon, pickled daikon</div>
+            </div>
+            <div class="menu-item-price">$12</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <span class="menu-item-name-jp">豚角煮</span>
+              <div class="menu-item-name">Kakuni</div>
+              <div class="menu-item-desc">Braised pork belly, mirin-soy glaze, soft-boiled egg</div>
+            </div>
+            <div class="menu-item-price">$14</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <span class="menu-item-name-jp">たこわさ</span>
+              <div class="menu-item-name">Tako Wasa</div>
+              <div class="menu-item-desc">Marinated octopus, fresh wasabi, yuzu zest</div>
+            </div>
+            <div class="menu-item-price">$13</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <span class="menu-item-name-jp">焼きナス</span>
+              <div class="menu-item-name">Yaki Nasu</div>
+              <div class="menu-item-desc">Charred Japanese eggplant, ginger, bonito flakes, soy</div>
+            </div>
+            <div class="menu-item-price">$11</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <span class="menu-item-name-jp">串カツ</span>
+              <div class="menu-item-name">Kushikatsu Platter</div>
+              <div class="menu-item-desc">Mixed panko-fried skewers: pork, shrimp, lotus root, quail egg</div>
+            </div>
+            <div class="menu-item-price">$18</div>
+          </div>
+        </div>
+        <p class="menu-note">Menu rotates seasonally. Ask your server about nightly specials. 和</p>
+      </div>
+
+      <!-- Sashimi & Sushi -->
+      <div class="menu-panel" id="tab-sashimi">
+        <div class="menu-grid">
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <span class="menu-item-name-jp">刺身盛り合わせ</span>
+              <div class="menu-item-name">Sashimi Omakase (Chef's Selection)</div>
+              <div class="menu-item-desc">Daily selection of premium cuts — market fish, tuna, salmon, yellowtail</div>
+            </div>
+            <div class="menu-item-price">$24</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <span class="menu-item-name-jp">マグロ</span>
+              <div class="menu-item-name">Maguro Sashimi</div>
+              <div class="menu-item-desc">Bluefin tuna, 5 pieces, freshly sliced</div>
+            </div>
+            <div class="menu-item-price">$18</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <span class="menu-item-name-jp">サーモン</span>
+              <div class="menu-item-name">Salmon Sashimi</div>
+              <div class="menu-item-desc">Atlantic salmon, 5 pieces, yuzu kosho</div>
+            </div>
+            <div class="menu-item-price">$16</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <span class="menu-item-name-jp">ハマチ</span>
+              <div class="menu-item-name">Hamachi Sashimi</div>
+              <div class="menu-item-desc">Yellowtail, 5 pieces, sliced jalapeño, ponzu</div>
+            </div>
+            <div class="menu-item-price">$18</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <span class="menu-item-name-jp">炙りサーモン</span>
+              <div class="menu-item-name">Aburi Salmon Nigiri</div>
+              <div class="menu-item-desc">Torched salmon over hand-pressed rice, garlic soy (2 pcs)</div>
+            </div>
+            <div class="menu-item-price">$10</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <span class="menu-item-name-jp">スパイシーツナロール</span>
+              <div class="menu-item-name">Spicy Tuna Roll</div>
+              <div class="menu-item-desc">Tuna, spicy mayo, cucumber, sesame, 6 pieces</div>
+            </div>
+            <div class="menu-item-price">$14</div>
+          </div>
+        </div>
+        <p class="menu-note">All sashimi served with house-pickled ginger, wasabi, and ponzu. 和</p>
+      </div>
+
+      <!-- Ramen -->
+      <div class="menu-panel" id="tab-ramen">
+        <div class="menu-grid">
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <span class="menu-item-name-jp">豚骨ラーメン</span>
+              <div class="menu-item-name">Tonkotsu Ramen</div>
+              <div class="menu-item-desc">18-hour pork bone broth, chashu pork, soft-boiled egg, nori, menma, green onion</div>
+            </div>
+            <div class="menu-item-price">$17</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <span class="menu-item-name-jp">鶏白湯</span>
+              <div class="menu-item-name">Tori Paitan Ramen</div>
+              <div class="menu-item-desc">Creamy chicken broth, chicken chashu, yuzu, crispy shallots, white scallion</div>
+            </div>
+            <div class="menu-item-price">$17</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <span class="menu-item-name-jp">味噌ラーメン</span>
+              <div class="menu-item-name">Miso Ramen</div>
+              <div class="menu-item-desc">Blended red and white miso, ground pork, corn, butter, bamboo shoots</div>
+            </div>
+            <div class="menu-item-price">$16</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <span class="menu-item-name-jp">辛みそラーメン</span>
+              <div class="menu-item-name">Spicy Miso Ramen</div>
+              <div class="menu-item-desc">Togarashi-spiked miso broth, chashu, gochujang tare, sesame, scallion</div>
+            </div>
+            <div class="menu-item-price">$17</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <span class="menu-item-name-jp">醤油ラーメン</span>
+              <div class="menu-item-name">Shoyu Ramen</div>
+              <div class="menu-item-desc">Classic soy-tare clear chicken broth, chashu, menma, naruto, nori</div>
+            </div>
+            <div class="menu-item-price">$15</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <span class="menu-item-name-jp">冷やし中華</span>
+              <div class="menu-item-name">Hiyashi Chuka</div>
+              <div class="menu-item-desc">Cold ramen noodles, sesame-soy tare, cucumber, egg, crab, ham (seasonal)</div>
+            </div>
+            <div class="menu-item-price">$14</div>
+          </div>
+        </div>
+        <p class="menu-note">Add extra chashu +$4 · soft-boiled egg +$2 · noodle substitution available on request. 和</p>
+      </div>
+
+      <!-- Rice Dishes -->
+      <div class="menu-panel" id="tab-rice">
+        <div class="menu-grid">
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <span class="menu-item-name-jp">牛丼</span>
+              <div class="menu-item-name">Gyudon</div>
+              <div class="menu-item-desc">Thinly sliced beef and onion simmered in sweet soy, served over steamed rice, pickled ginger</div>
+            </div>
+            <div class="menu-item-price">$16</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <span class="menu-item-name-jp">鮭茶漬け</span>
+              <div class="menu-item-name">Sake Chazuke</div>
+              <div class="menu-item-desc">Grilled salmon over rice, poured with hot green tea dashi, umeboshi, nori, sesame</div>
+            </div>
+            <div class="menu-item-price">$14</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <span class="menu-item-name-jp">炒飯</span>
+              <div class="menu-item-name">Japanese Fried Rice</div>
+              <div class="menu-item-desc">Wok-tossed rice, egg, soy butter, scallion, pickled mustard greens</div>
+            </div>
+            <div class="menu-item-price">$13</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <span class="menu-item-name-jp">鶏そぼろ丼</span>
+              <div class="menu-item-name">Soboro Don</div>
+              <div class="menu-item-desc">Ground chicken seasoned with soy and ginger over rice, soft egg, pickled daikon</div>
+            </div>
+            <div class="menu-item-price">$15</div>
+          </div>
+        </div>
+        <p class="menu-note">All rice dishes include house miso soup and tsukemono. 和</p>
+      </div>
+
+      <!-- Drinks -->
+      <div class="menu-panel" id="tab-drinks">
+        <div class="menu-grid">
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <span class="menu-item-name-jp">サッポロビール</span>
+              <div class="menu-item-name">Sapporo Draft</div>
+              <div class="menu-item-desc">Japan's iconic lager on tap, clean and crisp</div>
+            </div>
+            <div class="menu-item-price">$8</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <span class="menu-item-name-jp">アサヒスーパードライ</span>
+              <div class="menu-item-name">Asahi Super Dry</div>
+              <div class="menu-item-desc">Bottled, Japan's best-selling lager — "Karakuchi" dry finish</div>
+            </div>
+            <div class="menu-item-price">$7</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <span class="menu-item-name-jp">ハイボール</span>
+              <div class="menu-item-name">Whisky Highball</div>
+              <div class="menu-item-desc">Suntory Toki, sparkling water, a squeeze of lemon — the izakaya classic</div>
+            </div>
+            <div class="menu-item-price">$12</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <span class="menu-item-name-jp">山崎 12年</span>
+              <div class="menu-item-name">Yamazaki 12 Year</div>
+              <div class="menu-item-desc">Suntory's flagship single malt, neat or on a large ice cube</div>
+            </div>
+            <div class="menu-item-price">$28</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <span class="menu-item-name-jp">日本酒 · 純米吟醸</span>
+              <div class="menu-item-name">Sake — Junmai Ginjo</div>
+              <div class="menu-item-desc">House premium sake selection, served chilled or warm; ask about seasonal bottles</div>
+            </div>
+            <div class="menu-item-price">$10 / glass</div>
+          </div>
+          <div class="menu-item">
+            <div class="menu-item-info">
+              <span class="menu-item-name-jp">梅酒ソーダ</span>
+              <div class="menu-item-name">Umeshu Soda</div>
+              <div class="menu-item-desc">Japanese plum wine, sparkling water, crushed ice, shiso leaf</div>
+            </div>
+            <div class="menu-item-price">$10</div>
+          </div>
+        </div>
+
+        <div class="sake-highlight fade-up">
+          <div class="sake-highlight-title">Japanese Whisky Bar</div>
+          <div class="sake-highlight-jp">ウイスキーバー</div>
+          <p class="sake-highlight-desc">
+            We carry an extensive selection of Japanese whiskies — Suntory, Nikka, Chichibu, and limited releases.<br />
+            Ask your server for tonight's whisky menu.
+          </p>
+        </div>
+        <p class="menu-note">Sake bottle service available. Non-alcoholic options include Calpico, Ramune, and seasonal teas. 和</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── EXPERIENCE / REVIEWS ─── -->
+  <section class="experience" id="experience">
+    <div class="container">
+      <div class="experience-inner">
+
+        <div>
+          <div class="section-label fade-up">Guest Reviews</div>
+          <h2 class="section-title fade-up d1">What Guests <span>Say</span></h2>
+          <p class="section-body fade-up d2" style="margin-bottom:2rem;">
+            With a 4.6-star rating and over 560 Google reviews, Izakaya Wa has earned its place as one of Houston's most beloved Japanese restaurants.
+          </p>
+
+          <div class="rating-badge fade-up d3">
+            <div class="rating-number">4.6</div>
+            <div class="rating-stars-lg">★★★★★</div>
+            <div class="rating-count">561 Reviews on Google</div>
+          </div>
+        </div>
+
+        <div class="experience-quotes fade-up d2">
+          <div class="quote-card">
+            <div class="quote-stars">★★★★★</div>
+            <p class="quote-text">"Hands down the best izakaya in Houston. The yakitori is perfectly charred, the sake list is impressive, and the staff genuinely cares. This is what Japanese pub dining is supposed to feel like."</p>
+            <div class="quote-author">— Google Reviewer</div>
+          </div>
+          <div class="quote-card">
+            <div class="quote-stars">★★★★★</div>
+            <p class="quote-text">"Agedashi tofu, tonkotsu ramen, and a Yamazaki highball — that's all you need here. Come with friends, share everything, and don't plan on leaving early."</p>
+            <div class="quote-author">— Google Reviewer</div>
+          </div>
+          <div class="quote-card">
+            <div class="quote-stars">★★★★☆</div>
+            <p class="quote-text">"Authentic in the best possible way. The karaage is crispy perfection and the whisky selection alone is worth the trip. This is my Houston date night spot, full stop."</p>
+            <div class="quote-author">— Google Reviewer</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── HOURS & LOCATION ─── -->
+  <section class="info-section" id="hours">
+    <div class="container">
+      <div class="info-inner">
+
+        <!-- Hours -->
+        <div>
+          <div class="section-label fade-up">Hours</div>
+          <h2 class="section-title fade-up d1">When We're <span>Open</span></h2>
+
+          <table class="hours-table fade-up d2">
+            <tbody>
+              <tr>
+                <td>Monday</td>
+                <td>5:00 PM – 10:00 PM</td>
+              </tr>
+              <tr>
+                <td>Tuesday</td>
+                <td>5:00 PM – 10:00 PM</td>
+              </tr>
+              <tr>
+                <td>Wednesday</td>
+                <td>5:00 PM – 10:00 PM</td>
+              </tr>
+              <tr>
+                <td>Thursday</td>
+                <td>5:00 PM – 10:00 PM</td>
+              </tr>
+              <tr>
+                <td>Friday</td>
+                <td>5:00 PM – 11:00 PM</td>
+              </tr>
+              <tr>
+                <td>Saturday</td>
+                <td>5:00 PM – 11:00 PM</td>
+              </tr>
+              <tr class="closed">
+                <td>Sunday</td>
+                <td>Closed</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <p class="hours-note fade-up d3">
+            Walk-ins welcome based on availability. Reservations strongly recommended on weekends. Kitchen closes 30 minutes before closing time.
+          </p>
+        </div>
+
+        <!-- Location -->
+        <div>
+          <div class="section-label fade-up">Location</div>
+          <h2 class="section-title fade-up d1">Find <span>Us</span></h2>
+
+          <div class="location-info fade-up d2">
+            <div class="location-block">
+              <div class="location-row">
+                <span class="location-icon">📍</span>
+                <div class="location-text">
+                  2015 W Gray St, Suite J<br />
+                  Houston, TX 77019<br />
+                  <em style="font-size:0.8rem;color:var(--muted);">Montrose neighborhood, street parking available</em>
+                </div>
+              </div>
+              <div class="location-row">
+                <span class="location-icon">📞</span>
+                <div class="location-text">
+                  <a href="tel:+18325481889">(832) 548-1889</a>
+                </div>
+              </div>
+              <div class="location-row">
+                <span class="location-icon">✉️</span>
+                <div class="location-text">
+                  Reservations preferred by phone or OpenTable
+                </div>
+              </div>
+            </div>
+
+            <div class="map-embed">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3464.2!2d-95.3978!3d29.7524!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8640c7b3bef1a7f9%3A0x1a2b3c4d5e6f7890!2s2015%20W%20Gray%20St%2C%20Houston%2C%20TX%2077019!5e0!3m2!1sen!2sus!4v1620000000000!5m2!1sen!2sus"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                title="Izakaya Wa Location">
+              </iframe>
+            </div>
+
+            <a href="https://maps.google.com/?q=2015+W+Gray+St+Houston+TX+77019" target="_blank" rel="noopener" class="directions-btn">
+              ↗ Get Directions
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── RESERVE ─── -->
+  <section class="reserve-section" id="reserve">
+    <div class="reserve-bg"></div>
+    <div class="reserve-jp">いらっしゃいませ</div>
+
+    <div class="container">
+      <div class="reserve-content">
+        <div class="section-label fade-up" style="justify-content:center;">Reservations</div>
+        <h2 class="section-title fade-up d1" style="font-size:clamp(2rem,5vw,3.5rem);">
+          Join Us for<br /><span>an Unforgettable Evening</span>
+        </h2>
+        <p class="fade-up d2">
+          Reserve your table at Houston's original izakaya. Weekends fill quickly — book ahead to secure your spot.
+        </p>
+
+        <div class="reserve-cta-group fade-up d3">
+          <a href="https://www.opentable.com/r/izakaya-wa-houston" target="_blank" rel="noopener" class="btn-primary">
+            Reserve on OpenTable
+          </a>
+          <a href="tel:+18325481889" class="btn-ghost">
+            Call (832) 548-1889
+          </a>
+        </div>
+
+        <p class="fade-up d4" style="margin-top:2rem;font-size:0.8rem;color:var(--muted);">
+          For parties of 8 or more, please call us directly to arrange a private dining experience.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── FOOTER ─── -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="footer-logo-en">Izakaya Wa</div>
+        <div class="footer-logo-jp">居酒屋 和</div>
+        <p>
+          Houston's original Japanese izakaya.<br />
+          2015 W Gray St, Suite J · Houston, TX 77019<br />
+          (832) 548-1889
+        </p>
+      </div>
+
+      <div class="footer-center">
+        <span class="footer-center-jp">和</span>
+      </div>
+
+      <nav class="footer-links">
+        <a href="#about">Our Story</a>
+        <a href="#menu">Menu</a>
+        <a href="#experience">Reviews</a>
+        <a href="#hours">Hours &amp; Location</a>
+        <a href="#reserve">Reserve a Table</a>
+        <a href="tel:+18325481889">(832) 548-1889</a>
+      </nav>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2024 Izakaya Wa · Houston, TX · All rights reserved</p>
+      <span class="footer-credit">Site by <a href="https://uplinkads.com" target="_blank" rel="noopener">Uplink Ads</a></span>
+    </div>
+  </footer>
+
+  <!-- ─── JAVASCRIPT ─── -->
+  <script>
+    // ── Sticky Nav
+    const nav = document.getElementById('nav');
+    window.addEventListener('scroll', () => {
+      nav.classList.toggle('scrolled', window.scrollY > 60);
+    });
+
+    // ── Mobile Menu
+    function toggleMenu() {
+      const menu = document.getElementById('mobileMenu');
+      menu.classList.toggle('open');
+    }
+
+    // ── Scroll Animations
+    const fadeEls = document.querySelectorAll('.fade-up');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+
+    fadeEls.forEach(el => observer.observe(el));
+
+    // ── Menu Tabs
+    function switchTab(tabId, btn) {
+      // Deactivate all panels and buttons
+      document.querySelectorAll('.menu-panel').forEach(p => p.classList.remove('active'));
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+
+      // Activate selected
+      const panel = document.getElementById('tab-' + tabId);
+      if (panel) panel.classList.add('active');
+      btn.classList.add('active');
+    }
+
+    // ── Highlight today's hours
+    (function() {
+      const days = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+      const today = days[new Date().getDay()];
+      const rows = document.querySelectorAll('.hours-table tr');
+      rows.forEach(row => {
+        if (row.cells[0] && row.cells[0].textContent.trim() === today) {
+          row.classList.add('today');
+        }
+      });
+    })();
+  </script>
+
+</body>
+</html>

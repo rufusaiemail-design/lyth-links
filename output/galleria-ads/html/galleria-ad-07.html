@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1080">
+<title>Galleria Aesthetics - AD 07</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  width: 1080px;
+  height: 1080px;
+  overflow: hidden;
+  font-family: 'Inter', sans-serif;
+  background: linear-gradient(145deg, #fefaf6 0%, #fdf3ec 50%, #f8ebe0 100%);
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+/* Decorative large circle */
+.bg-circle {
+  position: absolute;
+  width: 700px;
+  height: 700px;
+  border-radius: 50%;
+  border: 1px solid rgba(200,162,138,0.12);
+  top: 50%;
+  right: -200px;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+
+.bg-circle-2 {
+  position: absolute;
+  width: 480px;
+  height: 480px;
+  border-radius: 50%;
+  border: 1px solid rgba(200,162,138,0.08);
+  top: 50%;
+  right: -80px;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+
+/* Top bar */
+.top-bar {
+  width: 100%;
+  height: 6px;
+  background: linear-gradient(90deg, #c9a28a, #e0c0a8, #c9a28a);
+  flex-shrink: 0;
+}
+
+/* Main content */
+.main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 56px 80px 48px;
+  position: relative;
+  z-index: 10;
+}
+
+/* Free consultation heading */
+.free-tag {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+  color: #c9a28a;
+  background: rgba(201,162,138,0.1);
+  padding: 8px 20px;
+  border-radius: 2px;
+  margin-bottom: 28px;
+  align-self: flex-start;
+}
+
+.headline {
+  font-family: 'Playfair Display', serif;
+  font-size: 90px;
+  font-weight: 700;
+  line-height: 1.0;
+  color: #1a1a1a;
+  margin-bottom: 6px;
+  letter-spacing: -2px;
+}
+
+.headline-accent {
+  font-family: 'Playfair Display', serif;
+  font-size: 90px;
+  font-weight: 700;
+  font-style: italic;
+  line-height: 1.0;
+  color: #c9816a;
+  margin-bottom: 40px;
+  letter-spacing: -2px;
+}
+
+/* Subtext */
+.subtext {
+  font-size: 22px;
+  font-weight: 300;
+  color: #5a4a40;
+  line-height: 1.65;
+  max-width: 720px;
+  margin-bottom: 44px;
+}
+
+.subtext strong {
+  font-weight: 600;
+  color: #2a1f1a;
+}
+
+/* Services pill row */
+.services-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 44px;
+}
+
+.service-pill {
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: #6a4a40;
+  background: rgba(201,162,138,0.15);
+  border: 1px solid rgba(201,162,138,0.25);
+  padding: 8px 20px;
+  border-radius: 40px;
+}
+
+/* Divider */
+.divider {
+  width: 100%;
+  height: 1px;
+  background: linear-gradient(90deg, rgba(201,162,138,0.3), transparent);
+  margin-bottom: 36px;
+}
+
+/* CTA section */
+.cta-section {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  flex-wrap: wrap;
+}
+
+.cta-btn {
+  display: inline-block;
+  background: #1e2a3a;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  padding: 20px 48px;
+  border-radius: 2px;
+}
+
+.cta-separator {
+  font-size: 14px;
+  color: #c0b0a8;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.cta-phone {
+  font-size: 28px;
+  font-weight: 700;
+  color: #1e2a3a;
+  letter-spacing: 1px;
+}
+
+/* Bottom bar */
+.bottom-bar {
+  border-top: 1px solid #ece0d8;
+  padding: 20px 80px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: rgba(255,255,255,0.8);
+  flex-shrink: 0;
+  position: relative;
+  z-index: 10;
+}
+
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 20px;
+  font-weight: 600;
+  color: #1a1a1a;
+  letter-spacing: 1px;
+}
+
+.url {
+  font-size: 15px;
+  color: #8a6055;
+}
+
+.tagline {
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #b0907a;
+}
+</style>
+</head>
+<body>
+  <div class="bg-circle"></div>
+  <div class="bg-circle-2"></div>
+  <div class="top-bar"></div>
+
+  <div class="main">
+    <div class="free-tag">Complimentary · No Obligation</div>
+
+    <div class="headline">FREE</div>
+    <div class="headline-accent">Consultation</div>
+
+    <p class="subtext">
+      Not sure which treatment is right for you?<br>
+      Come in, meet our experts, and leave with a<br>
+      <strong>personalized treatment plan.</strong>
+    </p>
+
+    <div class="services-row">
+      <div class="service-pill">Botox</div>
+      <div class="service-pill">Lip Filler</div>
+      <div class="service-pill">Dermal Filler</div>
+      <div class="service-pill">Morpheus8</div>
+      <div class="service-pill">Body Sculpting</div>
+      <div class="service-pill">+ More</div>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="cta-section">
+      <div class="cta-btn">Book Online</div>
+      <div class="cta-separator">or</div>
+      <div class="cta-phone">713-552-1112</div>
+    </div>
+  </div>
+
+  <div class="bottom-bar">
+    <div class="logo">Galleria Aesthetics</div>
+    <div class="tagline">Houston's Med Spa</div>
+    <div class="url">galleriaesthetics.com</div>
+  </div>
+</body>
+</html>

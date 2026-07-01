@@ -1,0 +1,32 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Dependencies
+node_modules/
+
+# Python virtual environment
+.venv/
+
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment secrets
+.env
+.env.local
+.env.*.local
+
+# Editor state
+.cursor/
+.vscode/
+
+# Backup artifacts (managed separately)
+backups/savepoints/sp_*/
+
+# Project repos (each has its own .git, deployed via GitHub+Vercel)
+paul-richard-electric/
+cutpayroll-deploy-final/
+cutpayroll-deploy/
+cutpayroll-deploy-with-daniel/

@@ -1,0 +1,1 @@
+{"_schema":"dbf_brokerage_pipeline_v1","_created":"2026-06-02","_description":"DBF brokerage deal pipeline. Route A. Each deal: buyer matched, seller confirmed, capital partner committed, est spread, stage."}
