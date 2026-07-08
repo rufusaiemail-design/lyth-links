@@ -1,0 +1,40 @@
+{
+  "client_name": "King Steak HTX",
+  "customer_id": "5752134903",
+  "login_customer_id": "5752134903",
+  "account_id_display": "575-213-4903",
+  "oauth_env_prefix": "GADS_KING_STEAK_HTX_",
+  "env_prefix": "KING_STEAK_HTX",
+  "campaign_ids": [
+    "23939225181",
+    "23949162397"
+  ],
+  "ad_group_ids": [],
+  "monthly_budget_total_usd": 2500,
+  "monthly_budget_google_usd": 2100,
+  "monthly_budget_meta_usd": 400,
+  "daily_budget_override": 60.0,
+  "mode": "read_only",
+  "dry_run_default": true,
+  "allowed_actions": [
+    "pull_campaign_performance",
+    "pull_keyword_performance",
+    "pull_search_terms",
+    "pull_conversion_data",
+    "pull_spend_cpc_cpa_ctr",
+    "recommend_changes",
+    "draft_negative_keywords",
+    "draft_bid_budget_changes",
+    "draft_search_term_exclusions",
+    "draft_keyword_additions"
+  ],
+  "require_approval_before": [
+    "apply_negative_keywords",
+    "apply_bid_changes",
+    "apply_budget_changes",
+    "apply_keyword_additions",
+    "apply_keyword_pauses",
+    "apply_ad_changes"
+  ],
+  "notes": "OAuth refresh token generated 2026-06-26 for kingsteak@uplinkads.com via gads_oauth_multi.py. Account is self-managed (no MCC). Refresh token stored as GADS_KING_STEAK_HTX_REFRESH_TOKEN in .env. JULY 2026 PLAN (Lyth-approved 2026-07-06): $2,500/mo total both platforms, ~$2,100 Google ($30/day Search 23939225181 + $30/day PMax 23949162397), ~$400 reserved for Meta launch. Applied 2026-07-06 via google-ads/july-2026-optimization.py: Search geo US->Houston presence-only, display+partners off, Maximize Conversions tCPA $12, 5 competitor phrase negatives added. PMax geo set presence-only."
+}
